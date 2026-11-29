@@ -1,747 +1,747 @@
 {
-  "updated": "2026-11-29",
-  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
-  "plugins": {
-    "lmg-translator/lmg-translator.php": {
-      "name": "LMG Translator",
-      "version": "2.22.0",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.22.0.zip",
-      "sha256": "3423c908ee280377ee48fd3489995f313e92a427d78207c3ee1ca3489fe76423",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-      "summary": "Notes for the editor (picture plans, Til redaktionen) move out of the text into a side box and stay deleted; steps save your edits first; advice follows the site (wine, sport, think).",
-      "built_from": "github.com-new 953f45c",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "lmg-leisure-family/lmg-leisure-family.php": {
-      "name": "LMG Leisure Family",
-      "version": "1.3",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.3.zip",
-      "sha256": "2c2fcdd61be05d2c00d77888bdc5a55e7a2173ce865edacb29e05db415208b57",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
-      "summary": "The family block is always last under an article.",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "lmg-concierge/lmg-concierge.php": {
-      "name": "LMG Concierge (Aianna)",
-      "version": "0.9.2",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-concierge/lmg-concierge-0.9.2.zip",
-      "sha256": "fd427d84527ebad3f1112a53c1cfc84834fcf33119c7d61a49a66ad471496b45",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-concierge/RELEASE-NOTES.md",
-      "summary": "The Aianna box in the text moves to the end of the article, above the Family block.",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "lmg-updater/lmg-updater.php": {
-      "name": "LMG Updater",
-      "version": "1.2.1",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-updater/lmg-updater-1.2.1.zip",
-      "sha256": "ceebb0d47dedfe34c6c8ce9273361a2f972b678e1720a1e790f0092372180ce6",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-updater/RELEASE-NOTES.md",
-      "summary": "After an update, a third link goes to the site's front page.",
-      "built_from": "github.com-new be2a88c",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Match": {
-      "name": "LMG Match",
-      "version": "0.3.1",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-match/lmg-match-0.3.1.zip",
-      "sha256": "aea053dd5c524bd2108cf4ce66cee5e07aa13f5c04d8450ea78b15df1fb76280",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-match/RELEASE-NOTES.md",
-      "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
-      "built_from": "github.com-new d918332",
-      "sites": [
-        "traveltalk.dk"
-      ]
-    },
-    "name:LMG Post Grid": {
-      "name": "LMG Post Grid",
-      "version": "1.0.2",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-post-grid/lmg-post-grid-1.0.2.zip",
-      "sha256": "3ac04898106dd15f8bb188c5cd4429fbf72ddd87e5bd96beec49b448601bf6b6",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-post-grid/RELEASE-NOTES.md",
-      "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
-      "built_from": "github.com-new 1b4d0e7",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel"
-      ]
-    },
-    "name:LMG Rank Math Keywords": {
-      "name": "LMG Rank Math Keywords",
-      "version": "1.0.0",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-rankmath-keywords/lmg-rankmath-keywords-1.0.0.zip",
-      "sha256": "75dfbe4a859c7287730b6aa38f8cdb77ddfc850158e32ceaf8468666d9020ca3",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-rankmath-keywords/RELEASE-NOTES.md",
-      "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
-      "built_from": "github.com-new 444296b",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel"
-      ]
-    },
-    "name:LMG .dk Image Bank": {
-      "name": "LMG .dk Image Bank",
-      "version": "1.0.0",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-dk-image-bank/lmg-dk-image-bank-1.0.0.zip",
-      "sha256": "95f0d8a6893db61832e4c572f2d98356182f4754c18b0e02e23db84584e893e2",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-dk-image-bank/RELEASE-NOTES.md",
-      "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
-      "built_from": "github.com-new ab1a995",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel"
-      ]
-    },
-    "name:LMG DK Language Redirects": {
-      "name": "LMG DK Language Redirects",
-      "version": "1.1.0",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-dk-lang-redirects/lmg-dk-lang-redirects-1.1.0.zip",
-      "sha256": "31fdc673ff85c6817833fbea3ed2fe74164aae6da080a716114da7a05b08ee47",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-dk-lang-redirects/RELEASE-NOTES.md",
-      "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
-      "built_from": "github.com-new 7e2d16f",
-      "sites": [
-        "traveltalk.dk"
-      ]
-    },
-    "name:LMG Rejsetilbud": {
-      "name": "LMG Rejsetilbud",
-      "version": "1.0.0",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-rejsetilbud/lmg-rejsetilbud-1.0.0.zip",
-      "sha256": "18e221ad0b59666a18f66d7f8b439e6fb6999fd0eaec566d600cbd33a3d8e2d2",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-rejsetilbud/RELEASE-NOTES.md",
-      "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
-      "built_from": "github.com-new a753f7a",
-      "sites": [
-        "traveltalk.travel"
-      ]
-    },
-    "name:TT Admin Speed Fix": {
-      "name": "TT Admin Speed Fix",
-      "version": "1.2",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-admin-speed/tt-admin-speed-1.2.zip",
-      "sha256": "6ba8ec228ab0018fb5b570a878badfc0f2ff5939bef22738e5d162e632cd3e90",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/tt-admin-speed/RELEASE-NOTES.md",
-      "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
-      "built_from": "github.com-new d3ef66d",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:TT Travel Destinations Menu": {
-      "name": "TT Travel Destinations Menu",
-      "version": "1.4",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-travel-destinations-menu/tt-travel-destinations-menu-1.4.zip",
-      "sha256": "f5392dd4e0af7e02e2d2e1d165169e7840f07312a11418955b3b1cba3d5dc9ec",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/tt-travel-destinations-menu/RELEASE-NOTES.md",
-      "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
-      "built_from": "github.com-new 83da6e1",
-      "sites": [
-        "traveltalk.travel"
-      ]
-    },
-    "name:LeisureHealth": {
-      "name": "LeisureHealth",
-      "version": "1.4.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LeisureIntel": {
-      "name": "LeisureIntel",
-      "version": "3.7.2",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.7.2.zip",
-      "sha256": "8c4b41a43e7cb67955790632e4e8ad16a882bbe40034d9aadb1925665ac6ca6a",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-      "summary": "Publishing-rhythm warning counts translations too. Built on the live 3.7.0; replaces withdrawn 3.7.1. Live on traveltalk.travel since 28 Nov.",
-      "built_from": "github.com-new bea8963",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "lmg-ga4-key/lmg-ga4-key.php": {
-      "name": "LMG GA4 Key",
-      "version": "1.0.0",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-ga4-key/lmg-ga4-key-1.0.0.zip",
-      "sha256": "18cbb15b26bc701edda924deefc8e0a5b730edfcdaea883b70d6b79ad837c8e2",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-ga4-key/RELEASE-NOTES.md",
-      "summary": "Upload the GA4 key for LeisureIntel from wp-admin; stored outside the web root; shows GA4 aktiv after a live read.",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk"
-      ]
-    },
-    "name:LeisureMaps": {
-      "name": "LeisureMaps",
-      "version": "1.3.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LeisureRelate Satellite": {
-      "name": "LeisureRelate Satellite",
-      "version": "1.0.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LeisureSocial": {
-      "name": "LeisureSocial",
-      "version": "2.0.4",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisuresocial/leisuresocial-2.0.4.zip",
-      "sha256": "18b785dd3962c2eb5986a94615f90db652d736e5413c6d34c79cc630643ef0e0",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/leisuresocial/RELEASE-NOTES.md",
-      "summary": "Captions follow the site language: English on traveltalk.travel and other English sites, Danish on Danish sites.",
-      "built_from": "github.com-new c3cb2e2",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Aianna Sidebar": {
-      "name": "LMG Aianna Sidebar",
-      "version": "1.0.1",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Brevo Bridge": {
-      "name": "LMG Brevo Bridge",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Cadence Status": {
-      "name": "LMG Cadence Status",
-      "version": "1.0.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Code Guard": {
-      "name": "LMG Code Guard",
-      "version": "1.0.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Competitors": {
-      "name": "LMG Competitors",
-      "version": "0.6.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Eager Above-Fold": {
-      "name": "LMG Eager Above-Fold",
-      "version": "1.2",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Faktabokse": {
-      "name": "LMG Faktabokse",
-      "version": "1.3.0",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.3.0.zip",
-      "sha256": "01ab384a34461d391d5da29f9c0430f8f6a7372d2b71e4be53f44d00ecfc98e8",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-faktabokse/RELEASE-NOTES.md",
-      "summary": "Wine facts on winetalk, sport facts on worldsporttalk; travel sites unchanged.",
-      "built_from": "github.com-new 520d0d0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Favorites GA4 Bridge": {
-      "name": "LMG Favorites GA4 Bridge",
-      "version": "1.0.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Fly There": {
-      "name": "LMG Fly There",
-      "version": "1.2.0",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-flythere/lmg-flythere-1.2.0.zip",
-      "sha256": "e2bd36d93e34005e9f292bc48d02b91f401c8a2a6c85c2034ea67211fe96867b",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-flythere/RELEASE-NOTES.md",
-      "summary": "Handed out earlier, not yet installed everywhere; in the list since 25 Nov 2026 (G).",
-      "built_from": "github.com-new 3d39d12",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Ghost Block Fix": {
-      "name": "LMG Ghost Block Fix",
-      "version": "1.3",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Inline Newsletter": {
-      "name": "LMG Inline Newsletter",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG LiteSpeed Config Guard": {
-      "name": "LMG LiteSpeed Config Guard",
-      "version": "1.1",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Load Shield": {
-      "name": "LMG Load Shield",
-      "version": "1.1",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Plumbing": {
-      "name": "LMG Plumbing",
-      "version": "0.1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Positions": {
-      "name": "LMG Positions",
-      "version": "0.4.0",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-positions/lmg-positions-0.4.0.zip",
-      "sha256": "36ea42a76d1005dc08682f2a12b0e71d2889b590025e28c39fb3ac35c61e06d4",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-positions/RELEASE-NOTES.md",
-      "summary": "Handed out earlier, not yet installed everywhere; in the list since 25 Nov 2026 (G).",
-      "built_from": "github.com-new d918332",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Publishing Stats": {
-      "name": "LMG Publishing Stats",
-      "version": "1.1",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-publishing-stats/lmg-publishing-stats-1.1.zip",
-      "sha256": "31bd6953e557e0bda1c29855c6274cb4d5d54d0096125f0a82fedd0793ab9393",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-publishing-stats/RELEASE-NOTES.md",
-      "summary": "Publishing Overview counts LMG Translator translations (with languages), not only articles.",
-      "built_from": "github.com-new 0c2dbd6",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Rejsefilm": {
-      "name": "LMG Rejsefilm",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Rejseinteresser Redirects": {
-      "name": "LMG Rejseinteresser Redirects",
-      "version": "1.0.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG REST Auth": {
-      "name": "LMG REST Auth",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Search Suggest": {
-      "name": "LMG Search Suggest",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Signup Popup": {
-      "name": "LMG Signup Popup",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Versions": {
-      "name": "LMG Versions",
-      "version": "1.4.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Weekly Link Sweep": {
-      "name": "LMG Weekly Link Sweep",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG WST Speed": {
-      "name": "LMG WST Speed",
-      "version": "1.1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG — Block LiteSpeed Image-Optimizer Cron": {
-      "name": "LMG — Block LiteSpeed Image-Optimizer Cron",
-      "version": "1.0.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG — Find din rejse (leverer)": {
-      "name": "LMG — Find din rejse (leverer)",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG — Menu Auto-add": {
-      "name": "LMG — Menu Auto-add",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:TravelTalkBook Offers": {
-      "name": "TravelTalkBook Offers",
-      "version": "4.1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:TravelTalk Performance Hints": {
-      "name": "TravelTalk Performance Hints",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:TT Front Hero": {
-      "name": "TT Front Hero",
-      "version": "1.5.1",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.5.1.zip",
-      "sha256": "cb28486b989b6310c42af8372c62d427dee914b2c478639500fa51e1b7d2a209",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
-      "summary": "Slider headline + category links exactly like the article hero (40/28px); 44px tap targets; article heroes untouched (26 Nov 2026).",
-      "built_from": "github.com-new aed397e",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:TT Nordic hreflang": {
-      "name": "TT Nordic hreflang",
-      "version": "1.0.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:TT Nordic Link Resolver": {
-      "name": "TT Nordic Link Resolver",
-      "version": "1.1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Ads": {
-      "name": "LMG Ads",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Complianz Guard": {
-      "name": "LMG Complianz Guard",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Site Monitor": {
-      "name": "LMG Site Monitor",
-      "version": "1.0.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG UCSS Drawer Guard": {
-      "name": "LMG UCSS Drawer Guard",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG Video Grid": {
-      "name": "LMG Video Grid",
-      "version": "1.0.1",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-video-grid/lmg-video-grid-1.0.1.zip",
-      "sha256": "44d436f467d268757f69f9a15c441ee8c1629f17b496896525b73ab6559c492a",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-video-grid/RELEASE-NOTES.md",
-      "summary": "Handed out earlier, not yet installed everywhere; in the list since 25 Nov 2026 (G).",
-      "built_from": "github.com-new 1b4d0e7",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:LMG — No 404 URL Guessing": {
-      "name": "LMG — No 404 URL Guessing",
-      "version": "1.0.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:TravelTalk.travel Performance Hints": {
-      "name": "TravelTalk.travel Performance Hints",
-      "version": "1.0",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "name:Traveltalk 404 Logger & Redirect": {
-      "name": "Traveltalk 404 Logger & Redirect",
-      "version": "1.1",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "lmg-link-repair/lmg-link-repair.php": {
-      "name": "LMG Link Repair",
-      "version": "1.2.1",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-link-repair/lmg-link-repair-1.2.1.zip",
-      "sha256": "233972650fbb20e879dd85155520136fdaa50b2a8a01cba10ec5966f9f4af0ab",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-link-repair/RELEASE-NOTES.md",
-      "summary": "Apply now runs in small batches with a progress line, so big sites like traveltalk.dk finish; plus real hub pages for orphans (1.2.0).",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel",
-        "winetalk.dk",
-        "worldsporttalk.com",
-        "think-smarter.net"
-      ]
-    },
-    "lmg-image-credits/lmg-image-credits.php": {
-      "name": "LMG Image Credits",
-      "version": "1.0.0",
-      "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.0.0.zip",
-      "sha256": "f53aff1772f00996a35984a3eee250005548a633a8a8496eedd36d3059e5752f",
-      "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-image-credits/RELEASE-NOTES.md",
-      "summary": "Photo credit field on every picture, Missing-credit filter in Media, check on publish, credit shown under pictures (also in translations), Image check page fixing old pictures in daily batches.",
-      "built_from": "github.com-new 534649e",
-      "sites": [
-        "traveltalk.dk",
-        "traveltalk.travel"
-      ]
-    }
+ "updated": "2026-11-29",
+ "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
+ "plugins": {
+  "lmg-translator/lmg-translator.php": {
+   "name": "LMG Translator",
+   "version": "2.22.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.22.0.zip",
+   "sha256": "3423c908ee280377ee48fd3489995f313e92a427d78207c3ee1ca3489fe76423",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
+   "summary": "Notes for the editor (picture plans, Til redaktionen) move out of the text into a side box and stay deleted; steps save your edits first; advice follows the site (wine, sport, think).",
+   "built_from": "github.com-new 953f45c",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "lmg-leisure-family/lmg-leisure-family.php": {
+   "name": "LMG Leisure Family",
+   "version": "1.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.3.zip",
+   "sha256": "2c2fcdd61be05d2c00d77888bdc5a55e7a2173ce865edacb29e05db415208b57",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
+   "summary": "The family block is always last under an article.",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "lmg-concierge/lmg-concierge.php": {
+   "name": "LMG Concierge (Aianna)",
+   "version": "0.9.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-concierge/lmg-concierge-0.9.2.zip",
+   "sha256": "fd427d84527ebad3f1112a53c1cfc84834fcf33119c7d61a49a66ad471496b45",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-concierge/RELEASE-NOTES.md",
+   "summary": "The Aianna box in the text moves to the end of the article, above the Family block.",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "lmg-updater/lmg-updater.php": {
+   "name": "LMG Updater",
+   "version": "1.2.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-updater/lmg-updater-1.2.1.zip",
+   "sha256": "ceebb0d47dedfe34c6c8ce9273361a2f972b678e1720a1e790f0092372180ce6",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-updater/RELEASE-NOTES.md",
+   "summary": "After an update, a third link goes to the site's front page.",
+   "built_from": "github.com-new be2a88c",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Match": {
+   "name": "LMG Match",
+   "version": "0.3.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-match/lmg-match-0.3.1.zip",
+   "sha256": "aea053dd5c524bd2108cf4ce66cee5e07aa13f5c04d8450ea78b15df1fb76280",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-match/RELEASE-NOTES.md",
+   "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
+   "built_from": "github.com-new d918332",
+   "sites": [
+    "traveltalk.dk"
+   ]
+  },
+  "name:LMG Post Grid": {
+   "name": "LMG Post Grid",
+   "version": "1.0.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-post-grid/lmg-post-grid-1.0.2.zip",
+   "sha256": "3ac04898106dd15f8bb188c5cd4429fbf72ddd87e5bd96beec49b448601bf6b6",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-post-grid/RELEASE-NOTES.md",
+   "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
+   "built_from": "github.com-new 1b4d0e7",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel"
+   ]
+  },
+  "name:LMG Rank Math Keywords": {
+   "name": "LMG Rank Math Keywords",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-rankmath-keywords/lmg-rankmath-keywords-1.0.0.zip",
+   "sha256": "75dfbe4a859c7287730b6aa38f8cdb77ddfc850158e32ceaf8468666d9020ca3",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-rankmath-keywords/RELEASE-NOTES.md",
+   "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
+   "built_from": "github.com-new 444296b",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel"
+   ]
+  },
+  "name:LMG .dk Image Bank": {
+   "name": "LMG .dk Image Bank",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-dk-image-bank/lmg-dk-image-bank-1.0.0.zip",
+   "sha256": "95f0d8a6893db61832e4c572f2d98356182f4754c18b0e02e23db84584e893e2",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-dk-image-bank/RELEASE-NOTES.md",
+   "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
+   "built_from": "github.com-new ab1a995",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel"
+   ]
+  },
+  "name:LMG DK Language Redirects": {
+   "name": "LMG DK Language Redirects",
+   "version": "1.1.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-dk-lang-redirects/lmg-dk-lang-redirects-1.1.0.zip",
+   "sha256": "31fdc673ff85c6817833fbea3ed2fe74164aae6da080a716114da7a05b08ee47",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-dk-lang-redirects/RELEASE-NOTES.md",
+   "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
+   "built_from": "github.com-new 7e2d16f",
+   "sites": [
+    "traveltalk.dk"
+   ]
+  },
+  "name:LMG Rejsetilbud": {
+   "name": "LMG Rejsetilbud",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-rejsetilbud/lmg-rejsetilbud-1.0.0.zip",
+   "sha256": "18e221ad0b59666a18f66d7f8b439e6fb6999fd0eaec566d600cbd33a3d8e2d2",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-rejsetilbud/RELEASE-NOTES.md",
+   "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
+   "built_from": "github.com-new a753f7a",
+   "sites": [
+    "traveltalk.travel"
+   ]
+  },
+  "name:TT Admin Speed Fix": {
+   "name": "TT Admin Speed Fix",
+   "version": "1.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-admin-speed/tt-admin-speed-1.2.zip",
+   "sha256": "6ba8ec228ab0018fb5b570a878badfc0f2ff5939bef22738e5d162e632cd3e90",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/tt-admin-speed/RELEASE-NOTES.md",
+   "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
+   "built_from": "github.com-new d3ef66d",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:TT Travel Destinations Menu": {
+   "name": "TT Travel Destinations Menu",
+   "version": "1.4",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-travel-destinations-menu/tt-travel-destinations-menu-1.4.zip",
+   "sha256": "f5392dd4e0af7e02e2d2e1d165169e7840f07312a11418955b3b1cba3d5dc9ec",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/tt-travel-destinations-menu/RELEASE-NOTES.md",
+   "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
+   "built_from": "github.com-new 83da6e1",
+   "sites": [
+    "traveltalk.travel"
+   ]
+  },
+  "name:LeisureHealth": {
+   "name": "LeisureHealth",
+   "version": "1.4.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LeisureIntel": {
+   "name": "LeisureIntel",
+   "version": "3.7.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.7.2.zip",
+   "sha256": "8c4b41a43e7cb67955790632e4e8ad16a882bbe40034d9aadb1925665ac6ca6a",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
+   "summary": "Publishing-rhythm warning counts translations too. Built on the live 3.7.0; replaces withdrawn 3.7.1. Live on traveltalk.travel since 28 Nov.",
+   "built_from": "github.com-new bea8963",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "lmg-ga4-key/lmg-ga4-key.php": {
+   "name": "LMG GA4 Key",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-ga4-key/lmg-ga4-key-1.0.0.zip",
+   "sha256": "18cbb15b26bc701edda924deefc8e0a5b730edfcdaea883b70d6b79ad837c8e2",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-ga4-key/RELEASE-NOTES.md",
+   "summary": "Upload the GA4 key for LeisureIntel from wp-admin; stored outside the web root; shows GA4 aktiv after a live read.",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk"
+   ]
+  },
+  "name:LeisureMaps": {
+   "name": "LeisureMaps",
+   "version": "1.3.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LeisureRelate Satellite": {
+   "name": "LeisureRelate Satellite",
+   "version": "1.0.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LeisureSocial": {
+   "name": "LeisureSocial",
+   "version": "2.0.4",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisuresocial/leisuresocial-2.0.4.zip",
+   "sha256": "18b785dd3962c2eb5986a94615f90db652d736e5413c6d34c79cc630643ef0e0",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/leisuresocial/RELEASE-NOTES.md",
+   "summary": "Captions follow the site language: English on traveltalk.travel and other English sites, Danish on Danish sites.",
+   "built_from": "github.com-new c3cb2e2",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Aianna Sidebar": {
+   "name": "LMG Aianna Sidebar",
+   "version": "1.0.1",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Brevo Bridge": {
+   "name": "LMG Brevo Bridge",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Cadence Status": {
+   "name": "LMG Cadence Status",
+   "version": "1.0.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Code Guard": {
+   "name": "LMG Code Guard",
+   "version": "1.0.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Competitors": {
+   "name": "LMG Competitors",
+   "version": "0.6.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Eager Above-Fold": {
+   "name": "LMG Eager Above-Fold",
+   "version": "1.2",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Faktabokse": {
+   "name": "LMG Faktabokse",
+   "version": "1.3.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.3.0.zip",
+   "sha256": "01ab384a34461d391d5da29f9c0430f8f6a7372d2b71e4be53f44d00ecfc98e8",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-faktabokse/RELEASE-NOTES.md",
+   "summary": "Wine facts on winetalk, sport facts on worldsporttalk; travel sites unchanged.",
+   "built_from": "github.com-new 520d0d0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Favorites GA4 Bridge": {
+   "name": "LMG Favorites GA4 Bridge",
+   "version": "1.0.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Fly There": {
+   "name": "LMG Fly There",
+   "version": "1.2.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-flythere/lmg-flythere-1.2.0.zip",
+   "sha256": "e2bd36d93e34005e9f292bc48d02b91f401c8a2a6c85c2034ea67211fe96867b",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-flythere/RELEASE-NOTES.md",
+   "summary": "Handed out earlier, not yet installed everywhere; in the list since 25 Nov 2026 (G).",
+   "built_from": "github.com-new 3d39d12",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Ghost Block Fix": {
+   "name": "LMG Ghost Block Fix",
+   "version": "1.3",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Inline Newsletter": {
+   "name": "LMG Inline Newsletter",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG LiteSpeed Config Guard": {
+   "name": "LMG LiteSpeed Config Guard",
+   "version": "1.1",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Load Shield": {
+   "name": "LMG Load Shield",
+   "version": "1.1",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Plumbing": {
+   "name": "LMG Plumbing",
+   "version": "0.1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Positions": {
+   "name": "LMG Positions",
+   "version": "0.4.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-positions/lmg-positions-0.4.0.zip",
+   "sha256": "36ea42a76d1005dc08682f2a12b0e71d2889b590025e28c39fb3ac35c61e06d4",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-positions/RELEASE-NOTES.md",
+   "summary": "Handed out earlier, not yet installed everywhere; in the list since 25 Nov 2026 (G).",
+   "built_from": "github.com-new d918332",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Publishing Stats": {
+   "name": "LMG Publishing Stats",
+   "version": "1.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-publishing-stats/lmg-publishing-stats-1.1.zip",
+   "sha256": "31bd6953e557e0bda1c29855c6274cb4d5d54d0096125f0a82fedd0793ab9393",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-publishing-stats/RELEASE-NOTES.md",
+   "summary": "Publishing Overview counts LMG Translator translations (with languages), not only articles.",
+   "built_from": "github.com-new 0c2dbd6",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Rejsefilm": {
+   "name": "LMG Rejsefilm",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Rejseinteresser Redirects": {
+   "name": "LMG Rejseinteresser Redirects",
+   "version": "1.0.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG REST Auth": {
+   "name": "LMG REST Auth",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Search Suggest": {
+   "name": "LMG Search Suggest",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Signup Popup": {
+   "name": "LMG Signup Popup",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Versions": {
+   "name": "LMG Versions",
+   "version": "1.4.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Weekly Link Sweep": {
+   "name": "LMG Weekly Link Sweep",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG WST Speed": {
+   "name": "LMG WST Speed",
+   "version": "1.1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG — Block LiteSpeed Image-Optimizer Cron": {
+   "name": "LMG — Block LiteSpeed Image-Optimizer Cron",
+   "version": "1.0.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG — Find din rejse (leverer)": {
+   "name": "LMG — Find din rejse (leverer)",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG — Menu Auto-add": {
+   "name": "LMG — Menu Auto-add",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:TravelTalkBook Offers": {
+   "name": "TravelTalkBook Offers",
+   "version": "4.1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:TravelTalk Performance Hints": {
+   "name": "TravelTalk Performance Hints",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:TT Front Hero": {
+   "name": "TT Front Hero",
+   "version": "1.5.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.5.1.zip",
+   "sha256": "cb28486b989b6310c42af8372c62d427dee914b2c478639500fa51e1b7d2a209",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
+   "summary": "Slider headline + category links exactly like the article hero (40/28px); 44px tap targets; article heroes untouched (26 Nov 2026).",
+   "built_from": "github.com-new aed397e",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:TT Nordic hreflang": {
+   "name": "TT Nordic hreflang",
+   "version": "1.0.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:TT Nordic Link Resolver": {
+   "name": "TT Nordic Link Resolver",
+   "version": "1.1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Ads": {
+   "name": "LMG Ads",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Complianz Guard": {
+   "name": "LMG Complianz Guard",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Site Monitor": {
+   "name": "LMG Site Monitor",
+   "version": "1.0.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG UCSS Drawer Guard": {
+   "name": "LMG UCSS Drawer Guard",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG Video Grid": {
+   "name": "LMG Video Grid",
+   "version": "1.0.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-video-grid/lmg-video-grid-1.0.1.zip",
+   "sha256": "44d436f467d268757f69f9a15c441ee8c1629f17b496896525b73ab6559c492a",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-video-grid/RELEASE-NOTES.md",
+   "summary": "Handed out earlier, not yet installed everywhere; in the list since 25 Nov 2026 (G).",
+   "built_from": "github.com-new 1b4d0e7",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:LMG — No 404 URL Guessing": {
+   "name": "LMG — No 404 URL Guessing",
+   "version": "1.0.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:TravelTalk.travel Performance Hints": {
+   "name": "TravelTalk.travel Performance Hints",
+   "version": "1.0",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "name:Traveltalk 404 Logger & Redirect": {
+   "name": "Traveltalk 404 Logger & Redirect",
+   "version": "1.1",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "lmg-link-repair/lmg-link-repair.php": {
+   "name": "LMG Link Repair",
+   "version": "1.2.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-link-repair/lmg-link-repair-1.2.1.zip",
+   "sha256": "233972650fbb20e879dd85155520136fdaa50b2a8a01cba10ec5966f9f4af0ab",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-link-repair/RELEASE-NOTES.md",
+   "summary": "Apply now runs in small batches with a progress line, so big sites like traveltalk.dk finish; plus real hub pages for orphans (1.2.0).",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "lmg-image-credits/lmg-image-credits.php": {
+   "name": "LMG Image Credits",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.0.0.zip",
+   "sha256": "f53aff1772f00996a35984a3eee250005548a633a8a8496eedd36d3059e5752f",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-image-credits/RELEASE-NOTES.md",
+   "summary": "Photo credit field on every picture, Missing-credit filter in Media, check on publish, credit shown under pictures (also in translations), Image check page fixing old pictures in daily batches.",
+   "built_from": "github.com-new 534649e",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel"
+   ]
   }
+ }
 }
