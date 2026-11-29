@@ -2,6 +2,17 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.23.0 – 29 Nov 2026
+Link suggestions now build a strong cluster instead of grabbing whatever shares a word or a category.
+- **One relevance test for every suggestion**: supporting posts for a pillar, "Propose links to this page" (incoming) and "Propose links" / new sections (outgoing).
+- **Same place first** (the country's category, a place inside it, the country's own page, or the country in the title or 3+ times in the text). These are ticked.
+- **Same region + same interest next** (Africa + safari: Serengeti, Uganda gorillas for Kenya). Offered, not ticked.
+- **Never offered**: the site's own posts (about Traveltalk, copyright, social media, likes, languages, nuggets), provider profiles (agencies, airlines, hotels: the fact boxes show those), passing mentions, and posts that only share a top category such as Rejsemål.
+- A category left at the top (Kenya on traveltalk.dk) still counts as a place when its page sits under a continent page.
+- Declared supporting posts are checked too; one on another subject or language is no longer put first.
+- Each suggestion says why it fits. Settings: an extra "never suggest" word list.
+- Nothing changes in any text until you press Accept, as before. Includes 2.22.3 (Tone step).
+
 ## 2.22.0 – 26 Nov 2026
 
 ### New
