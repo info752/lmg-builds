@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -728,6 +728,19 @@
     "winetalk.dk",
     "worldsporttalk.com",
     "think-smarter.net"
+   ]
+  },
+  "lmg-image-credits/lmg-image-credits.php": {
+   "name": "LMG Image Credits",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.0.0.zip",
+   "sha256": "f53aff1772f00996a35984a3eee250005548a633a8a8496eedd36d3059e5752f",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-image-credits/RELEASE-NOTES.md",
+   "summary": "Photo credit field on every picture, Missing-credit filter in Media, check on publish, credit shown under pictures (also in translations), Image check page fixing old pictures in daily batches.",
+   "built_from": "github.com-new 534649e",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel"
    ]
   }
  }
