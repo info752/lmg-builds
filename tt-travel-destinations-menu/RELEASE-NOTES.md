@@ -1,5 +1,17 @@
 # TT Travel Destinations Menu – release notes
 
+## 1.5 – 1 December 2026
+
+**Fixed**
+- On traveltalk.travel the country list (for example Europe, three columns) ran past the right edge of the screen. It now opens to the left of the continent list when there is no room on the right; on wide screens it still opens to the right.
+
+**What you do differently**
+- Nothing. Clear the LiteSpeed cache after updating.
+
+**Good to know**
+- Tested against the live .travel page at 1100, 1280, 1440 and 1920 px wide (Europe, Asia, Africa). Not tested on staging.
+- Includes everything in 1.4 (Caribbean placement).
+
 ## 1.4 – 16 November 2026
 
 **New**

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -157,12 +157,12 @@
   },
   "name:TT Travel Destinations Menu": {
    "name": "TT Travel Destinations Menu",
-   "version": "1.4",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-travel-destinations-menu/tt-travel-destinations-menu-1.4.zip",
-   "sha256": "f5392dd4e0af7e02e2d2e1d165169e7840f07312a11418955b3b1cba3d5dc9ec",
+   "version": "1.5",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-travel-destinations-menu/tt-travel-destinations-menu-1.5.zip",
+   "sha256": "acdfca35e7de0e16f45d1cdaab09a92be607a7bac4f3b1dc1bb7ea7ed239602e",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-travel-destinations-menu/RELEASE-NOTES.md",
-   "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
-   "built_from": "github.com-new 83da6e1",
+   "summary": "Country list no longer runs past the right screen edge; opens left when there is no room. Includes 1.4.",
+   "built_from": "1.4 (lmg-builds) + dropdown overflow fix, 1 Dec 2026",
    "sites": [
     "traveltalk.travel"
    ]
@@ -728,6 +728,17 @@
     "winetalk.dk",
     "worldsporttalk.com",
     "think-smarter.net"
+   ]
+  },
+  "lmg-consent-keeper/lmg-consent-keeper.php": {
+   "name": "LMG Consent Keeper",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-consent-keeper/lmg-consent-keeper-1.0.0.zip",
+   "sha256": "afb3d1a1d9ca0c23947102bf4c9f161d19113976239465b0b5dca81ff3854492",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-consent-keeper/RELEASE-NOTES.md",
+   "summary": "Keeps the Complianz consent banner loading on traveltalk.dk (first install by zip upload).",
+   "sites": [
+    "traveltalk.dk"
    ]
   }
  }
