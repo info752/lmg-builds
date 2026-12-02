@@ -2,6 +2,38 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.24.0 – 2 Dec 2026
+
+### New
+- **Each proposal is in one place: its own step.** The new structure (what it changes), the Yes/No for headline and intro and the Publish button now sit in the Structure and Publish steps. The boxes further down only point there. You no longer have to look both in the step and in the sidebar or a box lower down.
+- **"Show me" takes you there.** Every step that waits has a **Show me** button. It opens anything folded around the proposal, scrolls to it and outlines it for a moment. The orange "Next" box at the top has one too. Before, "Go to the sections" did nothing when that part of the panel was folded shut.
+- **After a step has run, the page opens at that step**, not at the top.
+- **Clearer words.** Statuses are now Review, To do, Edit by hand, Done and Not needed (hover over one for what it means). Buttons say Accept and Reject everywhere. Messages say what happened, then what to do next. "2 flag(s)" is now "2 flags", "1 flag".
+- **Coloured result bar.** Green when something was done, amber when nothing changed, red when it was not done.
+- **A clearer "Your text changed after this proposal was made" screen** (it used to say "Not accepted – your edits would be lost"). It now says that nothing has happened yet. The buttons come in this order: Make a new proposal from my current text (keeps your changes), Cancel, and then Use the old proposal anyway, which says what you lose and that Revisions has it. Times are in Danish time.
+- **Fewer false "your text changed" warnings.** The warning now only counts changes to the words, links or pictures. A save that only tidies the markup no longer counts, for example closing headings, moving notes for the editor out of the text or changing spaces.
+- **Work list for long runs.** **Open** goes straight to the step that waits. You can filter by step and by language, so you can, for example, do all Links proposals in one go. The top shows the counts ("37 posts wait for you · 812 translations are not published yet"). On a post where everything is done, **Next waiting post** opens the next one.
+- **Tidier menu.** The Translator menu keeps the daily pages: Queue, Work list, Translate everything, Review, Translate later, Tools and Settings. Repair and one-off pages (Heading check, Alt texts, Image texts, Bridge, Clusters, Pilot, Release notes and others) are under **Translator → Tools**, each with one line on what it is for. Nothing was removed.
+- **English labels throughout.** The traveltalk.dk box "Oversæt til engelsk?" is now "Translate to English (traveltalk.travel)?" with Yes / No, never / Later. "Afventer oversættelse" is now "Translate later". The stored choices are unchanged.
+
+### What you do differently
+- Nothing. Click **Show me** where a step waits for you.
+
+### Good to know
+- On traveltalk.dk this version also brings 2.22.3 (Tone) and 2.23.0 (relevant link suggestions only), which were not installed there yet. The live site ran 2.22.2.
+- Tested outside WordPress: the step rows, the jumps, the Work list and the new screen were rendered with a test setup, and the page scripts were run in a test browser. Not yet tested inside WordPress itself, so install it on traveltalk.dk first.
+
+## 2.23.0 – 29 Nov 2026
+Link suggestions now build a strong cluster instead of grabbing whatever shares a word or a category.
+- **One relevance test for every suggestion**: supporting posts for a pillar, "Propose links to this page" (incoming) and "Propose links" / new sections (outgoing).
+- **Same place first** (the country's category, a place inside it, the country's own page, or the country in the title or 3+ times in the text). These are ticked.
+- **Same region + same interest next** (Africa + safari: Serengeti, Uganda gorillas for Kenya). Offered, not ticked.
+- **Never offered**: the site's own posts (about Traveltalk, copyright, social media, likes, languages, nuggets), provider profiles (agencies, airlines, hotels: the fact boxes show those), passing mentions, and posts that only share a top category such as Rejsemål.
+- A category left at the top (Kenya on traveltalk.dk) still counts as a place when its page sits under a continent page.
+- Declared supporting posts are checked too; one on another subject or language is no longer put first.
+- Each suggestion says why it fits. Settings: an extra "never suggest" word list.
+- Nothing changes in any text until you press Accept, as before. Includes 2.22.3 (Tone step).
+
 ## 2.22.0 – 26 Nov 2026
 
 ### New
