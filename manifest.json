@@ -726,6 +726,18 @@
     "worldsporttalk.com",
     "think-smarter.net"
    ]
+  },
+  "lmg-menu-langs/lmg-menu-langs.php": {
+   "name": "LMG Menu Languages",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-menu-langs/lmg-menu-langs-1.0.0.zip",
+   "sha256": "cc49ddc41b413a1c851b2bd96f3d32956f77ff28e9a6dee5b307702081f21cb4",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-menu-langs/RELEASE-NOTES.md",
+   "summary": "Small NO/SV/FI/EN links after each translated destination in the .dk top menu.",
+   "built_from": "github.com-new 376e1de",
+   "sites": [
+    "traveltalk.dk"
+   ]
   }
  }
 }
