@@ -1,21 +1,18 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-02",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.22.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.22.0.zip",
-   "sha256": "3423c908ee280377ee48fd3489995f313e92a427d78207c3ee1ca3489fe76423",
+   "version": "2.24.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.1.zip",
+   "sha256": "8e3c1d24deedebb86aac2e0ed226dbf1509ddd4aa67d143de63388418338691f",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Notes for the editor (picture plans, Til redaktionen) move out of the text into a side box and stay deleted; steps save your edits first; advice follows the site (wine, sport, think).",
-   "built_from": "github.com-new 953f45c",
+   "summary": "Every proposal has Accept/Reject right under it; suggested sections can be rejected; history and Publish say clearly what is proposed vs in the text. Includes 2.24.0 (one place per proposal, Show me, Work list, Tools), 2.22.3 and 2.23.0.",
+   "built_from": "live traveltalk.dk 2.22.2 + 2.22.3 + 2.23.0 (lmg-builds PR #11)",
    "sites": [
     "traveltalk.dk",
-    "traveltalk.travel",
-    "winetalk.dk",
-    "worldsporttalk.com",
-    "think-smarter.net"
+    "traveltalk.travel"
    ]
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
