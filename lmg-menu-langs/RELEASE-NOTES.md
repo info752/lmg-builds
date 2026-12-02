@@ -17,7 +17,7 @@
 - Only Norwegian, Swedish, Finnish and English are shown, to keep the menu short. German, French, Spanish and Italian are on traveltalk.travel and reachable from there.
 - Only for traveltalk.dk. On traveltalk.travel the plugin does nothing.
 - When a translation is published or withdrawn, the page cache is cleared (at most once every 10 minutes) so every page shows the updated menu.
-- Tested by laying the links into the live traveltalk.dk menu in a browser at 1440, 1100 and 375 px wide (Europa and Asien columns), and by running the plugin's code outside WordPress. Not yet run inside a real WordPress install.
+- Tested in a local WordPress with LMG Translator 2.24.1: activated, menu checked with and without translations at 1440, 1100 and 375 px, a new translation appeared by itself, the cache clear fired once, it stays off on traveltalk.travel, and deactivating removes everything. Also laid into the live traveltalk.dk menu in a browser at the same widths. The local test used a stand-in for the Kadence header, so take one look at the real menu after activating.
 
 **Older content**
 - Applies automatically from installation on to every translation already published. No catch-up needed.
