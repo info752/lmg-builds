@@ -4,11 +4,11 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.24.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.0.zip",
-   "sha256": "1e1338f4f16179a0fa0257ab3c205952d9f76b497c5b28e20d2adef4fed4757a",
+   "version": "2.24.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.1.zip",
+   "sha256": "8e3c1d24deedebb86aac2e0ed226dbf1509ddd4aa67d143de63388418338691f",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Each proposal in one place (its step) with Show me jumps; clearer statuses, buttons and messages; clearer 'Your text changed' screen; Work list filters and Next waiting post; Tools page; English labels. Includes 2.22.3 and 2.23.0.",
+   "summary": "Every proposal has Accept/Reject right under it; suggested sections can be rejected; history and Publish say clearly what is proposed vs in the text. Includes 2.24.0 (one place per proposal, Show me, Work list, Tools), 2.22.3 and 2.23.0.",
    "built_from": "live traveltalk.dk 2.22.2 + 2.22.3 + 2.23.0 (lmg-builds PR #11)",
    "sites": [
     "traveltalk.dk"
