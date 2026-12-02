@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -157,12 +157,12 @@
   },
   "name:TT Travel Destinations Menu": {
    "name": "TT Travel Destinations Menu",
-   "version": "1.5",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-travel-destinations-menu/tt-travel-destinations-menu-1.5.zip",
-   "sha256": "acdfca35e7de0e16f45d1cdaab09a92be607a7bac4f3b1dc1bb7ea7ed239602e",
+   "version": "1.6",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-travel-destinations-menu/tt-travel-destinations-menu-1.6.zip",
+   "sha256": "8ec4a659836fcaaf993cd5fea44c8088080d9212b4d4ab8ee1470b9ff3a425ac",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-travel-destinations-menu/RELEASE-NOTES.md",
-   "summary": "Country list no longer runs past the right screen edge; opens left when there is no room. Includes 1.4.",
-   "built_from": "1.4 (lmg-builds) + dropdown overflow fix, 1 Dec 2026",
+   "summary": "Dropdown stays inside the screen, read left to right like traveltalk.dk. Includes 1.4.",
+   "built_from": "1.4 (lmg-builds) + dropdown fit fix, 2 Dec 2026",
    "sites": [
     "traveltalk.travel"
    ]
