@@ -11,7 +11,8 @@
    "summary": "Every proposal has Accept/Reject right under it; suggested sections can be rejected; history and Publish say clearly what is proposed vs in the text. Includes 2.24.0 (one place per proposal, Show me, Work list, Tools), 2.22.3 and 2.23.0.",
    "built_from": "live traveltalk.dk 2.22.2 + 2.22.3 + 2.23.0 (lmg-builds PR #11)",
    "sites": [
-    "traveltalk.dk"
+    "traveltalk.dk",
+    "traveltalk.travel"
    ]
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
