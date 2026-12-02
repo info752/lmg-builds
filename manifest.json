@@ -4,15 +4,14 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.24.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.1.zip",
-   "sha256": "8e3c1d24deedebb86aac2e0ed226dbf1509ddd4aa67d143de63388418338691f",
+   "version": "2.24.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.2.zip",
+   "sha256": "2ea98ddf0aa92b7782205a3c73db64f18ba1fd96425e83d2ed7d707138440dda",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Every proposal has Accept/Reject right under it; suggested sections can be rejected; history and Publish say clearly what is proposed vs in the text. Includes 2.24.0 (one place per proposal, Show me, Work list, Tools), 2.22.3 and 2.23.0.",
-   "built_from": "live traveltalk.dk 2.22.2 + 2.22.3 + 2.23.0 (lmg-builds PR #11)",
+   "summary": "Language button shows every published version of a page (Norsk, Svenska, Suomi…), also when English only is on; Finnish/Swedish/Norwegian pages at /fi/, /sv/, /no/ tick their own language. Includes 2.24.1.",
+   "built_from": "2.24.1 (lmg-builds PR #15, sha 8e3c1d24)",
    "sites": [
-    "traveltalk.dk",
-    "traveltalk.travel"
+    "traveltalk.dk"
    ]
   },
   "lmg-leisure-family/lmg-leisure-family.php": {

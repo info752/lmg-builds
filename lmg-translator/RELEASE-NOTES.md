@@ -2,6 +2,17 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.24.2 – 2 Dec 2026
+
+The language button (lower left) now shows every language a page really has.
+
+- **Finished translations are always listed.** "English only" hid Norsk, Svenska and Suomi from the button, even when the page had a published translation (Golf i Indien had all three, the button showed Dansk and English). English only now only stops new translations; every published version is listed, on .dk and on .travel.
+- **New translations show at once.** On traveltalk.dk the button also lists translations published after the page's language set was last saved.
+- **Pages written in Finnish, Swedish or Norwegian** at /fi/, /sv/ or /no/ (for example "Matkusta Suomesta") now tick their own language instead of Dansk, and the button lists each language's own page.
+- On the front page, a language whose page lives at /fi/, /sv/ or /no/ links to that page.
+
+Walked through in a local WordPress before delivery, old vs new: a post with Norwegian, Swedish and Finnish (from the original and from each translation), a post with only Swedish, a post with English on .travel, a post with no translation, the front page, /fi/ and a page under it, /sv/, and a .dk translation on .travel.
+
 ## 2.24.1 – 2 Dec 2026
 
 Every proposal now has its own decision right under it, and the status says clearly what is waiting and what is in the text.
