@@ -2,6 +2,20 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.24.1 – 2 Dec 2026
+
+Every proposal now has its own decision right under it, and the status says clearly what is waiting and what is in the text.
+
+- **Accept / Reject under each proposal.** Links, links to this page, Tone, Structure, the new translation (Check) and each box (map, fact box, questions) end with a yellow "Not in the text yet" bar holding Accept and Reject. Nothing sits in the right-hand column any more.
+- **Deepen:** suggested sections can now be rejected ("Reject the suggestions"); before, the list stayed "Review" for ever unless you wrote them. Written sections show in the step with "Add the ticked sections" / "Reject all".
+- **Proposed is not done.** The history says "(not in the text until accepted)" for proposals, "rejected" for rejects, and "not put in, see the message" when an Accept could not be done. The "Your text changed" screen no longer logs an Accept that did not happen.
+- **Publish** lists proposals still waiting, before and after publishing: they are not on the live page until accepted.
+- **Accept all waiting:** says "Not all accepted" (red) when one of them could not be done, and no longer repeats the step name.
+- Accepting a new translation now shows the green result bar. Accepting a box no longer resets Tone to "To do".
+- Plurals ("1 place", "1 page now links here"); the Next box no longer ends with a colon.
+
+Walked through in a local WordPress before delivery: Check (accept, changed-text screen, accept anyway, reject), Deepen (reject suggestions, write, add ticked, reject), Structure (accept, changed-text screen, cancel, reject), Tone (accept ticked, reject all), Links out (untick, accept ticked, reject), Links in (accept), Boxes (accept map/facts/questions, reject), Publish (approve intro, publish), Accept all waiting, Work list, Tools.
+
 ## 2.24.0 – 2 Dec 2026
 
 ### New
