@@ -2,6 +2,27 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.24.7 – 5 Dec 2026
+
+A new step, AI answers, helps ChatGPT, Perplexity and Google's AI answers quote your pages. A new page, Translator → AI visibility, shows what they send you.
+
+### New
+- **AI answers step** on every edit screen, after Boxes. It checks six things: the opening answers the question, some headings are questions people ask, concrete facts (numbers, dates), a questions-and-answers box, an author with a bio, and an update in the last 18 months. It shows how many are met.
+- **Make it answer-ready.** Claude reads the opening and the headings. If the opening does not give the answer first, it proposes a new one. It proposes up to 3 headings as questions, with a short answer sentence under each where the section does not already answer it. Only facts already in the text are used; a proposal with a new number is dropped. Nothing changes until you press Accept, and you can untick each part.
+- **Visits from AI assistants.** Visits from ChatGPT, Perplexity, Gemini, Copilot, Claude and others are counted per page, also when the page comes from cache. The step shows the last 3 months for the page; Translator → AI visibility shows every month and the top pages.
+- **Can the AI bots read the site?** Translator → AI visibility reads robots.txt and says which AI bots may read the site, and which of them matter for being quoted.
+- **Put the keyword in also works on classic-editor texts** (text without paragraph tags, as on worldsporttalk.com). Before, it found no first paragraph there.
+- **llms.txt.** The site gets a /llms.txt with its main guides, sections and latest 30 articles. It can be switched off on the AI visibility page. Translator leaves it alone when Rank Math or a file on the server already makes one.
+
+### What you do differently
+- In the AI answers step, click Make it answer-ready, read now and new, untick what you do not want, then Accept.
+- Author bio and old updates are done by hand; the step says where.
+
+### Good to know
+- Scores, advice and visit counts stay in the admin. Nothing of it goes into the post text.
+- Visits through Google's AI Overviews look like ordinary Google visits and cannot be counted apart.
+- Prepare all and Accept all waiting include the AI answers step.
+
 ## 2.24.6 – 5 Dec 2026
 
 Every site gets the link fixes. The Links step says where each link goes, and SEO puts the keyword in for you.
