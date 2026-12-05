@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.24.6",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.6.zip",
-   "sha256": "62e14592eb10a215bd27ba71d5be00a34993ec570148c973e0c35ee4d7cff7f7",
+   "version": "2.24.7",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.7.zip",
+   "sha256": "65d86819991d86d9825af3c28680754b9c8472a4c303ae23fbc6a1ba70ac99d8",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.24.5 for every site, plus: accepted links checked in the saved page; each proposed link names the page and sentence; links-in count without end slash; SEO \"Put the keyword in\" (meta description + first paragraph, with Accept).",
-   "built_from": "2.24.5 (lmg-builds) + github.com-new commit bf476cb",
+   "summary": "New step AI answers: opening and question headings proposed for AI answer engines (Accept first); Translator → AI visibility: visits from ChatGPT/Perplexity/Gemini etc., robots.txt check, llms.txt. Put the keyword in now also works on classic-editor texts.",
+   "built_from": "2.24.6 + AI answers (lmg-builds)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
