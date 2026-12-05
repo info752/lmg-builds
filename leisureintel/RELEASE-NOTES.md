@@ -1,5 +1,27 @@
 # LeisureIntel – release notes
 
+## 3.7.3 – 5 Dec 2026
+
+**New**
+- All admin screens are in English on every site: tabs, buttons, labels, notices, alerts, error messages and notification emails ("Indstillinger" is now "Settings", "Opdatér nu" is "Update now", "Stagnations-varsel" is "Stagnation alert").
+- Settings → **Output language**: the same ten languages as LMG Translator (Danish, English, German, French, Spanish, Italian, Swedish, Norwegian, Portuguese, Finnish). Suggestions, insights and analyses are written in the chosen language.
+- Settings → **Site profile**: traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com or think-smarter.net. It decides the editorial standards and topics. If no profile has been saved, the site's own domain picks it. A red warning shows if the profile doesn't match the site.
+- Cluster insights and "Ask LeisureIntel" no longer talk about TravelTalk and travel on sites that aren't TravelTalk. This is where think-smarter.net got its travel insights.
+
+**What you do differently**
+- On each site, open LeisureIntel → Settings once, check Output language and Site profile, and press Save settings.
+- think-smarter.net: choose English and think-smarter.net.
+
+**Good to know**
+- Nothing stored is changed: option names, tables and schedules are the same, and stored values are kept. A site that had Norwegian ("no") stored reads it as Norwegian.
+- New installs no longer get traveltalk.dk's GA4 property or key path as defaults. traveltalk.dk keeps its own values.
+- The travel-agency list and default competitors exist only for Danish, Swedish, Norwegian and Finnish. Other languages get none, never the Danish list.
+- Partner analysis and competitor analysis are still travel tools; they make sense on the TravelTalk sites only.
+- Prompts for Danish output are unchanged.
+
+**Older content**
+- Nothing is deleted or unpublished. Earlier suggestions, insights and reports stay as they are.
+
 ## 3.7.2 – 28 Nov 2026
 
 **New**
