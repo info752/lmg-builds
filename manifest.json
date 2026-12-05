@@ -180,12 +180,12 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.7.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.7.2.zip",
-   "sha256": "8c4b41a43e7cb67955790632e4e8ad16a882bbe40034d9aadb1925665ac6ca6a",
+   "version": "3.7.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.7.3.zip",
+   "sha256": "d23bb2eb250209e8d2199f58b2d8916e86518304374d33e4099a57c7062197d7",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "Publishing-rhythm warning counts translations too. Built on the live 3.7.0; replaces withdrawn 3.7.1. Live on traveltalk.travel since 28 Nov.",
-   "built_from": "github.com-new bea8963",
+   "summary": "Admin in English on every site; new Output language (10 languages) and Site profile settings; no traveltalk.dk defaults on other sites; keeps complete suggestions when a reply is cut off. Built on 3.7.2.",
+   "built_from": "lmg-builds leisureintel-3.7.2.zip + 3.7.3 changes",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
