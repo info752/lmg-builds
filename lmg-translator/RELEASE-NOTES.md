@@ -2,6 +2,20 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.24.5 – 5 Dec 2026
+
+All link work now happens in the Links step, and long texts get the right number of links.
+
+- **One place for links.** Step 1 (Goal) no longer has Propose links buttons. It shows → with a **Go to Links** button, or ✓ when the link is in. The Links step names the goal's links at the top (up to the pillar, up to the interest hub, the pillar linking down).
+- **Right number of links.** About one link to our own pages per 175 words, counting the links already in the text. The best are ticked: the pillar first, then the interest hub, then pages about the same place, then the same region and interest. A page is never linked twice.
+- **Use these / Use all.** "Use these" puts in the ticked links, "Use all" puts in every one. The line above the buttons says when "all" would go over the number that fits.
+- **Interest hub.** A supporting post can also link up to an interest page (e.g. Mad og vin). The best fit is preset in step 1, with "If you want to add more, these are the candidates" and a Save button. It can also be chosen under Change the goal.
+- **Wrong pillar warning.** Step 1 shows ✗ "this pillar may be the wrong one" when the post isn't about the pillar's place, its region or its interest (e.g. a Sicily post under Puglia).
+- **Links out and links in can wait side by side.** Neither hides the other.
+- **Fewer failed tries.** A phrase is still found when the text has a non-breaking space, &amp;, curly quotes or another letter case. http/https, www and a missing end slash no longer drop a good link. External sources are checked all at once (they used to be checked one at a time, up to 8 s each). The list of candidate pages is built faster and kept for 30 minutes.
+
+Walked through in a local WordPress before delivery: interest hub (preset, add a candidate, save), wrong pillar warning, Propose links (cap, best first, pillar and hub notes), links out and links in waiting together, text changed by another step before Use these, Use these, Reject.
+
 ## 2.24.1 – 2 Dec 2026
 
 Every proposal now has its own decision right under it, and the status says clearly what is waiting and what is in the text.
