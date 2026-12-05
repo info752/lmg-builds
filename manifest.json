@@ -196,11 +196,11 @@
   },
   "lmg-ga4-key/lmg-ga4-key.php": {
    "name": "LMG GA4 Key",
-   "version": "1.0.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-ga4-key/lmg-ga4-key-1.0.0.zip",
-   "sha256": "18cbb15b26bc701edda924deefc8e0a5b730edfcdaea883b70d6b79ad837c8e2",
+   "version": "1.0.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-ga4-key/lmg-ga4-key-1.0.1.zip",
+   "sha256": "fce1abfca6760e4420677173d5e07c9ff49d900d916b22e90abf145c02470c8f",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-ga4-key/RELEASE-NOTES.md",
-   "summary": "Upload the GA4 key for LeisureIntel from wp-admin; stored outside the web root; shows GA4 aktiv after a live read.",
+   "summary": "Back to the GA4 key page after upload (no more \"not allowed\"); says why a key file is refused; Property ID saved even if the key is refused; no traveltalk.dk ID shown by default.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
