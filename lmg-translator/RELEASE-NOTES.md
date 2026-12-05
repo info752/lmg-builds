@@ -2,6 +2,33 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.24.6 – 5 Dec 2026
+
+Every site gets the link fixes. The Links step says where each link goes, and SEO puts the keyword in for you.
+
+### New
+- **For all sites.** 2.24.5 was listed for traveltalk.dk only. Other sites (such as worldsporttalk.com) ran an older version, where an accepted link could be thrown away. This one is meant for every site.
+- **Links are checked after saving.** When you accept links, Translator reads the saved page back. If a link did not stay (for example because another plugin changed the text on save), the message names it.
+- **Where each link goes.** A proposed link to this page names the page that gets the link, with View and Edit links to it. It shows the sentence on that page with the linked words underlined. A proposed link out shows its sentence in this text and the page it leads to.
+- **"To do: links in" explains itself.** Links in sit in other pages and point here, so you never place them in this text. Use these puts them into those pages.
+- **Show the links** says what each list is: "Out – this text links to" and "In – pages whose text links here".
+- **"Pages link here" also counts links written without the closing slash.**
+- **SEO: Put the keyword in.** When the focus keyword is missing from the meta description or the first paragraph, or the meta description is shorter than 120 or longer than 160 characters, a new button has Claude write a meta description of 120–160 characters with the keyword. It also rewrites the first paragraph as little as possible so the keyword is in it. Old and new are shown with the keyword highlighted. Nothing changes until you press Accept, and you can untick either part.
+
+### What you do differently
+- Links: click Propose links to this page, read which pages get a link, untick what you do not want, then Use these.
+- SEO: click Put the keyword in, read old and new, press Accept, then press Update once so Rank Math works out its score again.
+
+### Good to know
+- A meta description or first paragraph changed after the proposal is left alone at Accept; the message says so.
+- Links in the first paragraph stay as they are; a proposal that drops one is not shown.
+- The keyword in the title, a subheading and the address are still done by hand.
+- Accept all waiting also puts in a waiting keyword proposal.
+- Live test on worldsporttalk.com: see the handback.
+
+### Older translations
+- Not affected until you use the steps. Applies to every post, page and translation from installation on, on all sites.
+
 ## 2.24.5 – 5 Dec 2026
 
 All link work now happens in the Links step, and long texts get the right number of links.

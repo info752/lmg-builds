@@ -4,14 +4,18 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.24.5",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.5.zip",
-   "sha256": "a2309610468cca040c45ce2aacd9293d64e59650e5035c56d520559e0480e17a",
+   "version": "2.24.6",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.6.zip",
+   "sha256": "62e14592eb10a215bd27ba71d5be00a34993ec570148c973e0c35ee4d7cff7f7",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "All link work in the Links step; about 1 link per 175 words, best pre-ticked, Use these / Use all; optional interest hub (preset) besides the pillar; wrong-pillar warning; fewer failed link tries.",
-   "built_from": "live traveltalk.dk 2.24.4 (fetched 5 Dec 2026)",
+   "summary": "2.24.5 for every site, plus: accepted links checked in the saved page; each proposed link names the page and sentence; links-in count without end slash; SEO \"Put the keyword in\" (meta description + first paragraph, with Accept).",
+   "built_from": "2.24.5 (lmg-builds) + github.com-new commit bf476cb",
    "sites": [
-    "traveltalk.dk"
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
