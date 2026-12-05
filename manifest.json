@@ -1,18 +1,17 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-05",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.24.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.1.zip",
-   "sha256": "8e3c1d24deedebb86aac2e0ed226dbf1509ddd4aa67d143de63388418338691f",
+   "version": "2.24.5",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.5.zip",
+   "sha256": "a2309610468cca040c45ce2aacd9293d64e59650e5035c56d520559e0480e17a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Every proposal has Accept/Reject right under it; suggested sections can be rejected; history and Publish say clearly what is proposed vs in the text. Includes 2.24.0 (one place per proposal, Show me, Work list, Tools), 2.22.3 and 2.23.0.",
-   "built_from": "live traveltalk.dk 2.22.2 + 2.22.3 + 2.23.0 (lmg-builds PR #11)",
+   "summary": "All link work in the Links step; about 1 link per 175 words, best pre-ticked, Use these / Use all; optional interest hub (preset) besides the pillar; wrong-pillar warning; fewer failed link tries.",
+   "built_from": "live traveltalk.dk 2.24.4 (fetched 5 Dec 2026)",
    "sites": [
-    "traveltalk.dk",
-    "traveltalk.travel"
+    "traveltalk.dk"
    ]
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
