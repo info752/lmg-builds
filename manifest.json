@@ -507,7 +507,12 @@
   },
   "name:LMG Weekly Link Sweep": {
    "name": "LMG Weekly Link Sweep",
-   "version": "1.0",
+   "version": "1.1.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.1.0.zip",
+   "sha256": "b31e77b69171937db86f26a823389cff2a48f2af5b5deea0d7853c31e6571bb3",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-weekly-link-sweep/RELEASE-NOTES.md",
+   "summary": "Also checks every menu link (dead or detour), and shows menu and content link reports under Tools → Link sweep.",
+   "built_from": "github.com-new f8eeeea",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
