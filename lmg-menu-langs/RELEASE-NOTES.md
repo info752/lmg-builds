@@ -1,5 +1,22 @@
 # LMG Menu Languages – release notes
 
+## 1.1.1 – 6 December 2026
+
+### New
+- Rows that open a further list (for example the continents Europe, Asia and Africa under Travel Destinations) no longer show language codes. Their arrow stays at the right edge, so all arrows in a dropdown line up again.
+- Countries and other rows without a further list keep their codes, as before.
+
+### What you do differently
+- Nothing. Update from Tools → LMG Updates on each site that has the plugin.
+
+### Good to know
+- A continent's own translations are still reachable from the language button on the continent page itself.
+- A country that has its own sub-list in the menu (for example regions under it) also shows no codes in the menu.
+- Tested in a local copy of each site's menu layout at desktop, laptop and phone widths. Not yet tested on the live sites before release.
+
+### Older content
+- Applies automatically from the update on; nothing to catch up.
+
 ## 1.1.0 – 6 December 2026
 
 **New**
