@@ -1,0 +1,28 @@
+# LMG Trends – release notes
+
+## 1.0.0 – 6 December 2026
+
+### New
+- A "Lige nu" list of the destinations and travel interests people in one country search for most, based on Google Trends for that country over the last 30 days.
+- Two Top 10 lists (destinations and interests), and for an interest such as ski, the top 3 destinations inside it.
+- A small dated badge at the top of every page in the Top 10, in three levels: "Lige nu topper …" for number one, "Lige nu i top 3 …" and "Lige nu i top 10 …". Each badge names the source and period and links to the list page.
+- Arrows show the movement since the last update, and a "På vej op" line names the fastest risers.
+- A table of earlier number ones on the list page, plus a short method box saying it is search interest, not bookings.
+- An overview for you and sales: the Top 10 with our own Search Console impressions for each page (from Rank Math), optional Bing search counts, and ready-made sales lines to copy.
+- Markets are settings: Denmark is set up; Norway, Sweden, Finland and others can be added with their own country code, texts and lists.
+
+### What you do differently
+- Where to find it: LeisureIntel → Trends (Lige nu). On a site without LeisureIntel it is under LMG SEO, or Tools.
+- Once: create a page (for example "Danskernes rejsemål og rejseinteresser lige nu"), put `[lmg_trends]` in it, and choose it under Settings → List page. Then check the rows under Lists and press "Find missing pages" to connect each name to our page.
+- Every two weeks: Updates → "Start a new update". Click each suggested comparison, download the Google Trends file ("Interest over time", the download arrow), upload it under the right list and press "Read files". Check the ranking, then press "Approve and publish".
+- Nothing shows on the site before you press "Approve and publish". "Take back to draft" removes it again.
+
+### Good to know
+- Google Trends has no open data access yet, so the files are downloaded by hand. Every comparison must include the list's anchor term, so the groups can be put on one scale. The plugin warns when a file lacks it.
+- Badges disappear by themselves 21 days after publishing unless a new update is published. You can change the number of days under Settings.
+- Paid partners have no influence on the list or the badges.
+- Bing numbers and our Search Console numbers are shown only in the admin, never on the site.
+- Tested on a local test site (WordPress 6.8 with test pages and test data). Not yet tested on traveltalk.dk itself.
+
+### Older content
+- Not affected. Badges appear only on pages connected to a row in a list, and only after an update is published.
