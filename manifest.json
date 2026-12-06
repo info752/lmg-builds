@@ -731,6 +731,17 @@
     "worldsporttalk.com",
     "think-smarter.net"
    ]
+  },
+  "lmg-backlinks/lmg-backlinks.php": {
+   "name": "LMG Backlinks",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-backlinks/lmg-backlinks-1.0.0.zip",
+   "sha256": "702fc779d60acded61b6eae7f3e08009c82f853ff05776a678f105472f42ad21",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-backlinks/RELEASE-NOTES.md",
+   "summary": "New: simple backlinks monitor (LMG SEO → Backlinks). Lists sites that link to us from visits, Search Console imports and a daily link check; shows new, lost and links landing on our 404s, grouped by section. First install is a zip upload.",
+   "sites": [
+    "traveltalk.dk"
+   ]
   }
  }
 }
