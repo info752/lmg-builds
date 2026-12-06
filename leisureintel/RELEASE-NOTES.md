@@ -1,5 +1,20 @@
 # LeisureIntel – release notes
 
+## 3.8.0 – 6 Dec 2026
+
+**New**
+- **LeisureIntel → Backlinks**: a backlinks insight that reads the data LMG Backlinks collects. It shows linking sites, new sites this week (against the week before) and in 30 days, lost links, links that land on our dead pages, and visits from links.
+- **What to do next**: the most valuable steps first (redirect dead pages, ask lost sites for the link back, sections with many posts but no links, an overdue Search Console import), each with a link to the place in LMG Backlinks where it is done.
+- **By section**: published posts and linking sites per top category, with sections that have 10+ posts and no links in red.
+- **Link magnets** (our pages most sites link to) and **Sites that send readers**.
+- Analysis tab: a small Backlinks box in the side column.
+- Alerts: one LeisureIntel alert a week when links are lost or land on dead pages, with an Open button straight to Backlinks → To fix.
+
+**Good to know**
+- Read-only. The work itself (import, check, fix) stays in LMG Backlinks for now.
+- Without LMG Backlinks active, the page says so and nothing else changes.
+- Built from the live traveltalk.dk copy (identical to 3.7.3, file by file). Nothing stored is changed.
+
 ## 3.7.3 – 5 Dec 2026
 
 **New**
