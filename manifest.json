@@ -738,6 +738,21 @@
    "sites": [
     "traveltalk.dk"
    ]
+  },
+  "lmg-menu-langs/lmg-menu-langs.php": {
+   "name": "LMG Menu Languages",
+   "version": "1.1.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-menu-langs/lmg-menu-langs-1.1.0.zip",
+   "sha256": "ffba2db1f7860c249905b0416e6546c9b84f2d022f7a01518ec2c023c9632fc5",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-menu-langs/RELEASE-NOTES.md",
+   "summary": "Small language links after each translated destination in the top menu dropdowns, on all four sites. First install is a zip upload.",
+   "built_from": "github.com-new 9b63303",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com"
+   ]
   }
  }
 }
