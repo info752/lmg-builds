@@ -2,6 +2,68 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.24.7 – 6 Dec 2026
+
+The Links step now shows which links Translator put in, and when.
+
+### New
+- **A record of every link put in.** Each time you click Use these or Use all, Translator writes down every link that is really in the saved page: the date, who clicked, the linked words and the page it goes to. For links to this page, it also names the page that got the link. Links that could not go in are listed as "not put in", with the reason.
+- **"Added by Translator" in the Links step.** Under the goal list: "Added by Translator: N links, last on [date]". Show list opens the record (✓ put in / ✗ not put in, words → page). With nothing yet, it says "No links added by Translator yet."
+- **A tag in Show the links.** In "Out – this text links to" and "In – pages whose text links here", links Translator put in carry a small grey tag "added by Translator, [date]". Other links have no tag.
+- **The two clicks are spelled out.** Before a proposal: "Click Propose links. Nothing goes into the text until you click Use these on the list it shows." While a proposal waits, the step says "Waiting for you" and "N links proposed, not in the text yet. Tick, then Use these, or Reject."
+
+### What you do differently
+- Nothing new. Propose links, tick, then Use these. Then open Show list under "Added by Translator" to see what went in.
+
+### Good to know
+- Reject logs nothing and leaves the text as it was.
+- The record keeps the latest 50 entries per post.
+- No links are removed or changed by this version; it only adds the record and the labels.
+
+### Older content
+- Links added before 6 Dec 2026 are not in the record and get no tag. The list says so.
+
+## 2.24.6 – 5 Dec 2026
+
+Every site gets the link fixes. The Links step says where each link goes, and SEO puts the keyword in for you.
+
+### New
+- **For all sites.** 2.24.5 was listed for traveltalk.dk only. Other sites (such as worldsporttalk.com) ran an older version, where an accepted link could be thrown away. This one is meant for every site.
+- **Links are checked after saving.** When you accept links, Translator reads the saved page back. If a link did not stay (for example because another plugin changed the text on save), the message names it.
+- **Where each link goes.** A proposed link to this page names the page that gets the link, with View and Edit links to it. It shows the sentence on that page with the linked words underlined. A proposed link out shows its sentence in this text and the page it leads to.
+- **"To do: links in" explains itself.** Links in sit in other pages and point here, so you never place them in this text. Use these puts them into those pages.
+- **Show the links** says what each list is: "Out – this text links to" and "In – pages whose text links here".
+- **"Pages link here" also counts links written without the closing slash.**
+- **SEO: Put the keyword in.** When the focus keyword is missing from the meta description or the first paragraph, or the meta description is shorter than 120 or longer than 160 characters, a new button has Claude write a meta description of 120–160 characters with the keyword. It also rewrites the first paragraph as little as possible so the keyword is in it. Old and new are shown with the keyword highlighted. Nothing changes until you press Accept, and you can untick either part.
+
+### What you do differently
+- Links: click Propose links to this page, read which pages get a link, untick what you do not want, then Use these.
+- SEO: click Put the keyword in, read old and new, press Accept, then press Update once so Rank Math works out its score again.
+
+### Good to know
+- A meta description or first paragraph changed after the proposal is left alone at Accept; the message says so.
+- Links in the first paragraph stay as they are; a proposal that drops one is not shown.
+- The keyword in the title, a subheading and the address are still done by hand.
+- Accept all waiting also puts in a waiting keyword proposal.
+- Live test on worldsporttalk.com: see the handback.
+
+### Older translations
+- Not affected until you use the steps. Applies to every post, page and translation from installation on, on all sites.
+
+## 2.24.5 – 5 Dec 2026
+
+All link work now happens in the Links step, and long texts get the right number of links.
+
+- **One place for links.** Step 1 (Goal) no longer has Propose links buttons. It shows → with a **Go to Links** button, or ✓ when the link is in. The Links step names the goal's links at the top (up to the pillar, up to the interest hub, the pillar linking down).
+- **Right number of links.** About one link to our own pages per 175 words, counting the links already in the text. The best are ticked: the pillar first, then the interest hub, then pages about the same place, then the same region and interest. A page is never linked twice.
+- **Use these / Use all.** "Use these" puts in the ticked links, "Use all" puts in every one. The line above the buttons says when "all" would go over the number that fits.
+- **Interest hub.** A supporting post can also link up to an interest page (e.g. Mad og vin). The best fit is preset in step 1, with "If you want to add more, these are the candidates" and a Save button. It can also be chosen under Change the goal.
+- **Wrong pillar warning.** Step 1 shows ✗ "this pillar may be the wrong one" when the post isn't about the pillar's place, its region or its interest (e.g. a Sicily post under Puglia).
+- **Links out and links in can wait side by side.** Neither hides the other.
+- **Fewer failed tries.** A phrase is still found when the text has a non-breaking space, &amp;, curly quotes or another letter case. http/https, www and a missing end slash no longer drop a good link. External sources are checked all at once (they used to be checked one at a time, up to 8 s each). The list of candidate pages is built faster and kept for 30 minutes.
+
+Walked through in a local WordPress before delivery: interest hub (preset, add a candidate, save), wrong pillar warning, Propose links (cap, best first, pillar and hub notes), links out and links in waiting together, text changed by another step before Use these, Use these, Reject.
+
 ## 2.24.1 – 2 Dec 2026
 
 Every proposal now has its own decision right under it, and the status says clearly what is waiting and what is in the text.
