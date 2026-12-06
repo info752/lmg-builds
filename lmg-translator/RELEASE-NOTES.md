@@ -2,6 +2,26 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.24.8 – 6 Dec 2026
+
+Links to and from a pillar now follow Google traffic.
+
+### New
+- **Strong posts link up.** On a pillar, "Propose links to this page" asks the posts with the most Google traffic first. A post is strong with 10 or more clicks in the last 90 days, or an average position better than 8 with 100 or more impressions. A post that already links up to 3 other pillars is not asked again, so the same strong post is not used by every pillar.
+- **80/20 down.** On a pillar, "Propose links" puts pages that are almost there first: average position 8 to 30 with 30 or more impressions, most impressions first. For every four of those comes one page with little traffic, for variety. Strong pages come last, because they need the help least. The best are ticked as before.
+- **Traffic shown on each proposal.** Every proposed link names the page's Google figures, e.g. "almost there in Google: 400 impressions, position 12, last 90 days".
+
+### What you do differently
+- Nothing. Propose links, tick, then Use these. The order and the ticks now follow traffic on pillars.
+
+### Good to know
+- Relevance still decides which pages may be linked. Traffic only changes the order of the pages that pass.
+- The figures come from the Search Console data Rank Math already keeps on the site, refreshed every 12 hours. A site without that data keeps the order by relevance.
+- Supporting posts (not pillars) work as before.
+
+### Older content
+- Not affected until you use the Links step on a pillar.
+
 ## 2.24.7 – 6 Dec 2026
 
 The Links step now shows which links Translator put in, and when.
