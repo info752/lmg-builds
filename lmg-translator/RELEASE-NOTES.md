@@ -2,6 +2,27 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.24.7 – 6 Dec 2026
+
+The Links step now shows which links Translator put in, and when.
+
+### New
+- **A record of every link put in.** Each time you click Use these or Use all, Translator writes down every link that is really in the saved page: the date, who clicked, the linked words and the page it goes to. For links to this page, it also names the page that got the link. Links that could not go in are listed as "not put in", with the reason.
+- **"Added by Translator" in the Links step.** Under the goal list: "Added by Translator: N links, last on [date]". Show list opens the record (✓ put in / ✗ not put in, words → page). With nothing yet, it says "No links added by Translator yet."
+- **A tag in Show the links.** In "Out – this text links to" and "In – pages whose text links here", links Translator put in carry a small grey tag "added by Translator, [date]". Other links have no tag.
+- **The two clicks are spelled out.** Before a proposal: "Click Propose links. Nothing goes into the text until you click Use these on the list it shows." While a proposal waits, the step says "Waiting for you" and "N links proposed, not in the text yet. Tick, then Use these, or Reject."
+
+### What you do differently
+- Nothing new. Propose links, tick, then Use these. Then open Show list under "Added by Translator" to see what went in.
+
+### Good to know
+- Reject logs nothing and leaves the text as it was.
+- The record keeps the latest 50 entries per post.
+- No links are removed or changed by this version; it only adds the record and the labels.
+
+### Older content
+- Links added before 6 Dec 2026 are not in the record and get no tag. The list says so.
+
 ## 2.24.6 – 5 Dec 2026
 
 Every site gets the link fixes. The Links step says where each link goes, and SEO puts the keyword in for you.

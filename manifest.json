@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.24.6",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.6.zip",
-   "sha256": "62e14592eb10a215bd27ba71d5be00a34993ec570148c973e0c35ee4d7cff7f7",
+   "version": "2.24.7",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.7.zip",
+   "sha256": "6c811a9ac7ff7252998eb535ba0be7e9b84962b9fdffad3d87495572ce3c3545",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.24.5 for every site, plus: accepted links checked in the saved page; each proposed link names the page and sentence; links-in count without end slash; SEO \"Put the keyword in\" (meta description + first paragraph, with Accept).",
-   "built_from": "2.24.5 (lmg-builds) + github.com-new commit bf476cb",
+   "summary": "Links step shows what Translator added and when: a record of every link put in (links out and links in), \"Added by Translator: N links, last on [date]\" with Show list, grey \"added by Translator\" tags in Show the links, and the two-click flow spelled out.",
+   "built_from": "2.24.6 (lmg-builds)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
