@@ -180,18 +180,14 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.7.3",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.7.3.zip",
-   "sha256": "d23bb2eb250209e8d2199f58b2d8916e86518304374d33e4099a57c7062197d7",
+   "version": "3.8.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.8.0.zip",
+   "sha256": "5562ae1e744a321e030707f9a194befecdef190ac739c499ed43b5cab899c51b",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "Admin in English on every site; new Output language (10 languages) and Site profile settings; no traveltalk.dk defaults on other sites; keeps complete suggestions when a reply is cut off. Built on 3.7.2.",
-   "built_from": "lmg-builds leisureintel-3.7.2.zip + 3.7.3 changes",
+   "summary": "New LeisureIntel → Backlinks insight reading LMG Backlinks data: linking sites, new/lost, dead-page links, by section, link magnets, weekly alert. Read-only; the work stays in LMG Backlinks.",
+   "built_from": "live traveltalk.dk copy (identical to lmg-builds 3.7.3) + 3.8.0 changes",
    "sites": [
-    "traveltalk.dk",
-    "traveltalk.travel",
-    "winetalk.dk",
-    "worldsporttalk.com",
-    "think-smarter.net"
+    "traveltalk.dk"
    ]
   },
   "lmg-ga4-key/lmg-ga4-key.php": {
