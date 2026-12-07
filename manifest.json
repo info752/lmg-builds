@@ -1,21 +1,17 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.24.7",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.7.zip",
-   "sha256": "6c811a9ac7ff7252998eb535ba0be7e9b84962b9fdffad3d87495572ce3c3545",
+   "version": "2.24.9",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.9.zip",
+   "sha256": "6b1c9e64ccd38db5f6ea6c50dadea57507d244d8228d079840ac6c20019b0ed8",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Links step shows what Translator added and when: a record of every link put in (links out and links in), \"Added by Translator: N links, last on [date]\" with Show list, grey \"added by Translator\" tags in Show the links, and the two-click flow spelled out.",
-   "built_from": "2.24.6 (lmg-builds)",
+   "summary": "Front pages: no destination template sections (Find content gaps is off, no practical part demanded), and traveltalk.dk and traveltalk.travel front pages point at each other with hreflang (da / en). Includes 2.24.8 (pillar links follow Google traffic).",
+   "built_from": "2.24.8 (PR #21, built from live 2.24.7)",
    "sites": [
-    "traveltalk.dk",
-    "traveltalk.travel",
-    "winetalk.dk",
-    "worldsporttalk.com",
-    "think-smarter.net"
+    "traveltalk.dk"
    ]
   },
   "lmg-leisure-family/lmg-leisure-family.php": {

@@ -2,6 +2,27 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.24.9 – 7 Dec 2026
+
+Front pages stay about Traveltalk, and the two front pages point at each other for Google.
+
+### New
+- **No destination template on the front page.** On the site's front page, Deepen says "Front page: no destination sections here" and offers no Find content gaps. Structure no longer asks for a practical part (getting there, when to go, where to stay) there.
+- **traveltalk.dk and traveltalk.travel front pages are linked for Google.** Both front pages now carry the same hreflang pair: Danish = www.traveltalk.dk, English = traveltalk.travel, x-default = traveltalk.travel. Google treats them as sister sites in two languages, not as rivals.
+- Includes 2.24.8: pillar links follow Google traffic.
+
+### What you do differently
+- Nothing. Update on traveltalk.dk first, then on traveltalk.travel so both sides print the pair.
+
+### Good to know
+- The front-page link pair only counts for Google once both sites run 2.24.9. Update traveltalk.travel after traveltalk.dk looks right.
+- Tested on a local test copy of WordPress (both site roles), not yet on the live sites.
+- Language front pages (/sv/, /de/ and so on) are not part of the pair; they work as before.
+
+### Older translations
+- Not affected. Front pages that already had destination sections keep them until an editor removes them; the change only stops new ones being suggested.
+
+
 ## 2.24.7 – 6 Dec 2026
 
 The Links step now shows which links Translator put in, and when.
