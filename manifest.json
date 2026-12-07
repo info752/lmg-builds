@@ -12,7 +12,10 @@
    "built_from": "2.24.8 (PR #21, built from live 2.24.7)",
    "sites": [
     "traveltalk.dk",
-    "traveltalk.travel"
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
