@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-07",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.22.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.22.0.zip",
-   "sha256": "3423c908ee280377ee48fd3489995f313e92a427d78207c3ee1ca3489fe76423",
+   "version": "2.24.9",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.9.zip",
+   "sha256": "6b1c9e64ccd38db5f6ea6c50dadea57507d244d8228d079840ac6c20019b0ed8",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Notes for the editor (picture plans, Til redaktionen) move out of the text into a side box and stay deleted; steps save your edits first; advice follows the site (wine, sport, think).",
-   "built_from": "github.com-new 953f45c",
+   "summary": "Front pages: no destination template sections (Find content gaps is off, no practical part demanded), and traveltalk.dk and traveltalk.travel front pages point at each other with hreflang (da / en). Includes 2.24.8 (pillar links follow Google traffic).",
+   "built_from": "2.24.8 (PR #21, built from live 2.24.7)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -180,31 +180,29 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.7.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.7.2.zip",
-   "sha256": "8c4b41a43e7cb67955790632e4e8ad16a882bbe40034d9aadb1925665ac6ca6a",
+   "version": "3.8.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.8.0.zip",
+   "sha256": "5562ae1e744a321e030707f9a194befecdef190ac739c499ed43b5cab899c51b",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "Publishing-rhythm warning counts translations too. Built on the live 3.7.0; replaces withdrawn 3.7.1. Live on traveltalk.travel since 28 Nov.",
-   "built_from": "github.com-new bea8963",
+   "summary": "New LeisureIntel → Backlinks insight reading LMG Backlinks data: linking sites, new/lost, dead-page links, by section, link magnets, weekly alert. Read-only; the work stays in LMG Backlinks.",
+   "built_from": "live traveltalk.dk copy (identical to lmg-builds 3.7.3) + 3.8.0 changes",
+   "sites": [
+    "traveltalk.dk"
+   ]
+  },
+  "lmg-ga4-key/lmg-ga4-key.php": {
+   "name": "LMG GA4 Key",
+   "version": "1.0.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-ga4-key/lmg-ga4-key-1.0.1.zip",
+   "sha256": "fce1abfca6760e4420677173d5e07c9ff49d900d916b22e90abf145c02470c8f",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-ga4-key/RELEASE-NOTES.md",
+   "summary": "Back to the GA4 key page after upload (no more \"not allowed\"); says why a key file is refused; Property ID saved even if the key is refused; no traveltalk.dk ID shown by default.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
     "think-smarter.net"
-   ]
-  },
-  "lmg-ga4-key/lmg-ga4-key.php": {
-   "name": "LMG GA4 Key",
-   "version": "1.0.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-ga4-key/lmg-ga4-key-1.0.0.zip",
-   "sha256": "18cbb15b26bc701edda924deefc8e0a5b730edfcdaea883b70d6b79ad837c8e2",
-   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-ga4-key/RELEASE-NOTES.md",
-   "summary": "Upload the GA4 key for LeisureIntel from wp-admin; stored outside the web root; shows GA4 aktiv after a live read.",
-   "sites": [
-    "traveltalk.dk",
-    "traveltalk.travel",
-    "winetalk.dk"
    ]
   },
   "name:LeisureMaps": {
@@ -724,6 +722,32 @@
     "winetalk.dk",
     "worldsporttalk.com",
     "think-smarter.net"
+   ]
+  },
+  "lmg-backlinks/lmg-backlinks.php": {
+   "name": "LMG Backlinks",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-backlinks/lmg-backlinks-1.0.0.zip",
+   "sha256": "702fc779d60acded61b6eae7f3e08009c82f853ff05776a678f105472f42ad21",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-backlinks/RELEASE-NOTES.md",
+   "summary": "New: simple backlinks monitor (LMG SEO → Backlinks). Lists sites that link to us from visits, Search Console imports and a daily link check; shows new, lost and links landing on our 404s, grouped by section. First install is a zip upload.",
+   "sites": [
+    "traveltalk.dk"
+   ]
+  },
+  "lmg-menu-langs/lmg-menu-langs.php": {
+   "name": "LMG Menu Languages",
+   "version": "1.1.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-menu-langs/lmg-menu-langs-1.1.1.zip",
+   "sha256": "ab5ebbae9d549d8c941edfbc596c69ff8ab9f087b47352169b83762eff57f0ee",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-menu-langs/RELEASE-NOTES.md",
+   "summary": "Continent rows no longer show language codes, so dropdown arrows line up; countries keep their codes.",
+   "built_from": "github.com-new 8cd7203",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com"
    ]
   }
  }

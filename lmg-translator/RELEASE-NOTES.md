@@ -2,6 +2,135 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.24.9 – 7 Dec 2026
+
+Front pages stay about Traveltalk, and the two front pages point at each other for Google.
+
+### New
+- **No destination template on the front page.** On the site's front page, Deepen says "Front page: no destination sections here" and offers no Find content gaps. Structure no longer asks for a practical part (getting there, when to go, where to stay) there.
+- **traveltalk.dk and traveltalk.travel front pages are linked for Google.** Both front pages now carry the same hreflang pair: Danish = www.traveltalk.dk, English = traveltalk.travel, x-default = traveltalk.travel. Google treats them as sister sites in two languages, not as rivals.
+- Includes 2.24.8: pillar links follow Google traffic.
+
+### What you do differently
+- Nothing. Update on traveltalk.dk first, then on traveltalk.travel so both sides print the pair.
+
+### Good to know
+- The front-page link pair only counts for Google once both sites run 2.24.9. Update traveltalk.travel after traveltalk.dk looks right.
+- Tested on a local test copy of WordPress (both site roles), not yet on the live sites.
+- Language front pages (/sv/, /de/ and so on) are not part of the pair; they work as before.
+
+### Older translations
+- Not affected. Front pages that already had destination sections keep them until an editor removes them; the change only stops new ones being suggested.
+
+
+## 2.24.7 – 6 Dec 2026
+
+The Links step now shows which links Translator put in, and when.
+
+### New
+- **A record of every link put in.** Each time you click Use these or Use all, Translator writes down every link that is really in the saved page: the date, who clicked, the linked words and the page it goes to. For links to this page, it also names the page that got the link. Links that could not go in are listed as "not put in", with the reason.
+- **"Added by Translator" in the Links step.** Under the goal list: "Added by Translator: N links, last on [date]". Show list opens the record (✓ put in / ✗ not put in, words → page). With nothing yet, it says "No links added by Translator yet."
+- **A tag in Show the links.** In "Out – this text links to" and "In – pages whose text links here", links Translator put in carry a small grey tag "added by Translator, [date]". Other links have no tag.
+- **The two clicks are spelled out.** Before a proposal: "Click Propose links. Nothing goes into the text until you click Use these on the list it shows." While a proposal waits, the step says "Waiting for you" and "N links proposed, not in the text yet. Tick, then Use these, or Reject."
+
+### What you do differently
+- Nothing new. Propose links, tick, then Use these. Then open Show list under "Added by Translator" to see what went in.
+
+### Good to know
+- Reject logs nothing and leaves the text as it was.
+- The record keeps the latest 50 entries per post.
+- No links are removed or changed by this version; it only adds the record and the labels.
+
+### Older content
+- Links added before 6 Dec 2026 are not in the record and get no tag. The list says so.
+
+## 2.24.6 – 5 Dec 2026
+
+Every site gets the link fixes. The Links step says where each link goes, and SEO puts the keyword in for you.
+
+### New
+- **For all sites.** 2.24.5 was listed for traveltalk.dk only. Other sites (such as worldsporttalk.com) ran an older version, where an accepted link could be thrown away. This one is meant for every site.
+- **Links are checked after saving.** When you accept links, Translator reads the saved page back. If a link did not stay (for example because another plugin changed the text on save), the message names it.
+- **Where each link goes.** A proposed link to this page names the page that gets the link, with View and Edit links to it. It shows the sentence on that page with the linked words underlined. A proposed link out shows its sentence in this text and the page it leads to.
+- **"To do: links in" explains itself.** Links in sit in other pages and point here, so you never place them in this text. Use these puts them into those pages.
+- **Show the links** says what each list is: "Out – this text links to" and "In – pages whose text links here".
+- **"Pages link here" also counts links written without the closing slash.**
+- **SEO: Put the keyword in.** When the focus keyword is missing from the meta description or the first paragraph, or the meta description is shorter than 120 or longer than 160 characters, a new button has Claude write a meta description of 120–160 characters with the keyword. It also rewrites the first paragraph as little as possible so the keyword is in it. Old and new are shown with the keyword highlighted. Nothing changes until you press Accept, and you can untick either part.
+
+### What you do differently
+- Links: click Propose links to this page, read which pages get a link, untick what you do not want, then Use these.
+- SEO: click Put the keyword in, read old and new, press Accept, then press Update once so Rank Math works out its score again.
+
+### Good to know
+- A meta description or first paragraph changed after the proposal is left alone at Accept; the message says so.
+- Links in the first paragraph stay as they are; a proposal that drops one is not shown.
+- The keyword in the title, a subheading and the address are still done by hand.
+- Accept all waiting also puts in a waiting keyword proposal.
+- Live test on worldsporttalk.com: see the handback.
+
+### Older translations
+- Not affected until you use the steps. Applies to every post, page and translation from installation on, on all sites.
+
+## 2.24.5 – 5 Dec 2026
+
+All link work now happens in the Links step, and long texts get the right number of links.
+
+- **One place for links.** Step 1 (Goal) no longer has Propose links buttons. It shows → with a **Go to Links** button, or ✓ when the link is in. The Links step names the goal's links at the top (up to the pillar, up to the interest hub, the pillar linking down).
+- **Right number of links.** About one link to our own pages per 175 words, counting the links already in the text. The best are ticked: the pillar first, then the interest hub, then pages about the same place, then the same region and interest. A page is never linked twice.
+- **Use these / Use all.** "Use these" puts in the ticked links, "Use all" puts in every one. The line above the buttons says when "all" would go over the number that fits.
+- **Interest hub.** A supporting post can also link up to an interest page (e.g. Mad og vin). The best fit is preset in step 1, with "If you want to add more, these are the candidates" and a Save button. It can also be chosen under Change the goal.
+- **Wrong pillar warning.** Step 1 shows ✗ "this pillar may be the wrong one" when the post isn't about the pillar's place, its region or its interest (e.g. a Sicily post under Puglia).
+- **Links out and links in can wait side by side.** Neither hides the other.
+- **Fewer failed tries.** A phrase is still found when the text has a non-breaking space, &amp;, curly quotes or another letter case. http/https, www and a missing end slash no longer drop a good link. External sources are checked all at once (they used to be checked one at a time, up to 8 s each). The list of candidate pages is built faster and kept for 30 minutes.
+
+Walked through in a local WordPress before delivery: interest hub (preset, add a candidate, save), wrong pillar warning, Propose links (cap, best first, pillar and hub notes), links out and links in waiting together, text changed by another step before Use these, Use these, Reject.
+
+## 2.24.1 – 2 Dec 2026
+
+Every proposal now has its own decision right under it, and the status says clearly what is waiting and what is in the text.
+
+- **Accept / Reject under each proposal.** Links, links to this page, Tone, Structure, the new translation (Check) and each box (map, fact box, questions) end with a yellow "Not in the text yet" bar holding Accept and Reject. Nothing sits in the right-hand column any more.
+- **Deepen:** suggested sections can now be rejected ("Reject the suggestions"); before, the list stayed "Review" for ever unless you wrote them. Written sections show in the step with "Add the ticked sections" / "Reject all".
+- **Proposed is not done.** The history says "(not in the text until accepted)" for proposals, "rejected" for rejects, and "not put in, see the message" when an Accept could not be done. The "Your text changed" screen no longer logs an Accept that did not happen.
+- **Publish** lists proposals still waiting, before and after publishing: they are not on the live page until accepted.
+- **Accept all waiting:** says "Not all accepted" (red) when one of them could not be done, and no longer repeats the step name.
+- Accepting a new translation now shows the green result bar. Accepting a box no longer resets Tone to "To do".
+- Plurals ("1 place", "1 page now links here"); the Next box no longer ends with a colon.
+
+Walked through in a local WordPress before delivery: Check (accept, changed-text screen, accept anyway, reject), Deepen (reject suggestions, write, add ticked, reject), Structure (accept, changed-text screen, cancel, reject), Tone (accept ticked, reject all), Links out (untick, accept ticked, reject), Links in (accept), Boxes (accept map/facts/questions, reject), Publish (approve intro, publish), Accept all waiting, Work list, Tools.
+
+## 2.24.0 – 2 Dec 2026
+
+### New
+- **Each proposal is in one place: its own step.** The new structure (what it changes), the Yes/No for headline and intro and the Publish button now sit in the Structure and Publish steps. The boxes further down only point there. You no longer have to look both in the step and in the sidebar or a box lower down.
+- **"Show me" takes you there.** Every step that waits has a **Show me** button. It opens anything folded around the proposal, scrolls to it and outlines it for a moment. The orange "Next" box at the top has one too. Before, "Go to the sections" did nothing when that part of the panel was folded shut.
+- **After a step has run, the page opens at that step**, not at the top.
+- **Clearer words.** Statuses are now Review, To do, Edit by hand, Done and Not needed (hover over one for what it means). Buttons say Accept and Reject everywhere. Messages say what happened, then what to do next. "2 flag(s)" is now "2 flags", "1 flag".
+- **Coloured result bar.** Green when something was done, amber when nothing changed, red when it was not done.
+- **A clearer "Your text changed after this proposal was made" screen** (it used to say "Not accepted – your edits would be lost"). It now says that nothing has happened yet. The buttons come in this order: Make a new proposal from my current text (keeps your changes), Cancel, and then Use the old proposal anyway, which says what you lose and that Revisions has it. Times are in Danish time.
+- **Fewer false "your text changed" warnings.** The warning now only counts changes to the words, links or pictures. A save that only tidies the markup no longer counts, for example closing headings, moving notes for the editor out of the text or changing spaces.
+- **Work list for long runs.** **Open** goes straight to the step that waits. You can filter by step and by language, so you can, for example, do all Links proposals in one go. The top shows the counts ("37 posts wait for you · 812 translations are not published yet"). On a post where everything is done, **Next waiting post** opens the next one.
+- **Tidier menu.** The Translator menu keeps the daily pages: Queue, Work list, Translate everything, Review, Translate later, Tools and Settings. Repair and one-off pages (Heading check, Alt texts, Image texts, Bridge, Clusters, Pilot, Release notes and others) are under **Translator → Tools**, each with one line on what it is for. Nothing was removed.
+- **English labels throughout.** The traveltalk.dk box "Oversæt til engelsk?" is now "Translate to English (traveltalk.travel)?" with Yes / No, never / Later. "Afventer oversættelse" is now "Translate later". The stored choices are unchanged.
+
+### What you do differently
+- Nothing. Click **Show me** where a step waits for you.
+
+### Good to know
+- On traveltalk.dk this version also brings 2.22.3 (Tone) and 2.23.0 (relevant link suggestions only), which were not installed there yet. The live site ran 2.22.2.
+- Tested outside WordPress: the step rows, the jumps, the Work list and the new screen were rendered with a test setup, and the page scripts were run in a test browser. Not yet tested inside WordPress itself, so install it on traveltalk.dk first.
+
+## 2.23.0 – 29 Nov 2026
+Link suggestions now build a strong cluster instead of grabbing whatever shares a word or a category.
+- **One relevance test for every suggestion**: supporting posts for a pillar, "Propose links to this page" (incoming) and "Propose links" / new sections (outgoing).
+- **Same place first** (the country's category, a place inside it, the country's own page, or the country in the title or 3+ times in the text). These are ticked.
+- **Same region + same interest next** (Africa + safari: Serengeti, Uganda gorillas for Kenya). Offered, not ticked.
+- **Never offered**: the site's own posts (about Traveltalk, copyright, social media, likes, languages, nuggets), provider profiles (agencies, airlines, hotels: the fact boxes show those), passing mentions, and posts that only share a top category such as Rejsemål.
+- A category left at the top (Kenya on traveltalk.dk) still counts as a place when its page sits under a continent page.
+- Declared supporting posts are checked too; one on another subject or language is no longer put first.
+- Each suggestion says why it fits. Settings: an extra "never suggest" word list.
+- Nothing changes in any text until you press Accept, as before. Includes 2.22.3 (Tone step).
+
 ## 2.22.0 – 26 Nov 2026
 
 ### New
