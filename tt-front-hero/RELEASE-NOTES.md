@@ -1,5 +1,43 @@
 # TT Front Hero – release notes
 
+## 1.5.3 – 8 December 2026
+
+**New**
+- traveltalk.travel: new country guides (Saudi Arabia, Israel, Egypt and the like) now go into the top slider too, newest first. Until now the slider only took translated articles, never translated guide pages, so it stood still while the news grid below filled up.
+- The slider and the news grid now pick from the same content. The slider takes the 5 newest, the grid shows the ones after them, so nothing appears twice.
+
+**What you do differently**
+- Update from the list on traveltalk.travel, then LiteSpeed Cache → Toolbox → Purge All, and look at the front page.
+- "Everything About Camping Holidays" is pinned (Stick to the top of the blog), so it stays as slide 1. Unpin it if the newest guide should lead.
+
+**Good to know**
+- 5 seconds per slide, as on traveltalk.dk.
+- Contact, About, Privacy and similar pages never go into the slider. Pages without a featured image are skipped.
+- Tested against the plugin code with a stand-in for WordPress. Not tested on a real WordPress install.
+- To go back: reinstall 1.5.1 from the list and purge the cache.
+
+**Older content**
+- Applies automatically from installation on. Nothing in posts, pages or settings is changed.
+
+## 1.5.2 – 2 December 2026
+
+**Fixed**
+- traveltalk.travel: the front-page slider shows new content again. Since 1.4.0 it only looked at ordinary posts, and almost everything new on .travel is an English translation, so the same old posts (the forest fire post, Travel Trends 2026) stayed in the slider for weeks. Translations are back in the slider, newest first, as they were in 1.1.0.
+- The "Seneste rejsenyt" / latest news grid again shows the newest posts and pages (and English translations on .travel), and the front page is cleared from the cache when something is published or updated. Both came with 1.2.0 and were lost in 1.4.0.
+- The Latest / Most seen choice is back on Appearance → Forsidens hero.
+- If a reader tabs into the slider with the keyboard, it starts turning again when they leave it. Before, it stopped for good.
+
+**Speed**
+- 5 seconds per slide on both traveltalk.dk and traveltalk.travel (unchanged; checked on the live .travel front page).
+
+**What you do differently**
+- Update from the list on traveltalk.travel, then LiteSpeed Cache → Toolbox → Purge All, and look at the front page.
+- "Everything About Camping Holidays" is pinned (Stick to the top of the blog), so it stays as slide 1. Unpin it if the newest article should lead.
+
+**Good to know**
+- Tested against the plugin code with a stand-in for WordPress and on the live slider timing. Not tested on a real WordPress install.
+- To go back: reinstall 1.5.1 from the list and purge the cache.
+
 ## 1.5.1 – 26 November 2026
 
 **New**

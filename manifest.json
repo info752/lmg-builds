@@ -584,18 +584,14 @@
   },
   "name:TT Front Hero": {
    "name": "TT Front Hero",
-   "version": "1.5.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.5.1.zip",
-   "sha256": "cb28486b989b6310c42af8372c62d427dee914b2c478639500fa51e1b7d2a209",
+   "version": "1.5.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.5.3.zip",
+   "sha256": "05e930fbf10c6a645e5f9bf1f275a3ae3cd8a84ce241cc01341983c6c851f415",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
-   "summary": "Slider headline + category links exactly like the article hero (40/28px); 44px tap targets; article heroes untouched (26 Nov 2026).",
-   "built_from": "github.com-new aed397e",
+   "summary": "traveltalk.travel slider takes new translated guides and articles again, same pool as the news grid; 5 s per slide (8 Dec 2026).",
+   "built_from": "github.com-new 94b6b97",
    "sites": [
-    "traveltalk.dk",
-    "traveltalk.travel",
-    "winetalk.dk",
-    "worldsporttalk.com",
-    "think-smarter.net"
+    "traveltalk.travel"
    ]
   },
   "name:TT Nordic hreflang": {
