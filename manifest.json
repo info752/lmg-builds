@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.25.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.25.0.zip",
-   "sha256": "2411646f29c62b994e7d302f313633e8e3532f2a7886d2a98bdf5bc5cb655ba9",
+   "version": "2.25.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.25.1.zip",
+   "sha256": "3e0ff513d163a195f6b289ba8e58ed54b4755742bf89fc4eb56131812eeaecc5",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Each translation speaks to its own market: departure from the readers' own airports and trains, kroner converted to approximate local currency, no \"Danish traveller\" (Translator → Markets). Published translations get sentence fixes in small batches, each with Accept/Reject. Menu labels translated on /de/ /fr/ … pages. Includes 2.24.10 (.dk language button shows sv/no/fi again).",
+   "summary": "Translations written by Sonnet (new setting \"Claude model for translating\", preset claude-sonnet-5-5; checks stay on Haiku). Includes 2.25.0: each translation speaks to its own market (departure, currency, no \"Danish traveller\"), batch fixes with Accept/Reject, menu labels on /de/ /fr/ … pages; and 2.24.10 (.dk language button shows sv/no/fi).",
    "built_from": "live 2.24.9 + the 2.24.10 switcher diff (hot-patched on traveltalk.dk 7 Dec)",
    "sites": [
     "traveltalk.dk",

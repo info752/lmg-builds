@@ -2,6 +2,20 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.25.1 – 8 Dec 2026
+
+Translations are written by Sonnet.
+
+### New
+- **Claude model for translating** (Translator → Settings), preset to claude-sonnet-5-5. It writes the translation itself (translate and polish) and the market fixes from 2.25.0. Checks, back-translation, Tone, links, boxes and image texts keep the Claude model above (Haiku).
+- The translation check now names both: "Claude (claude-sonnet-5-5), checks claude-haiku-5-5".
+
+### What you do differently
+- Nothing. Translations made from now on use Sonnet. Translations made earlier stay as they are; the Markets page fixes their Denmark leftovers a few at a time.
+
+### Good to know
+- Sonnet costs about 20 times as much as Haiku per word. The cost of each translation still shows in the Pilot list.
+
 ## 2.25.0 – 7 Dec 2026
 
 Each translation now speaks to its own readers. Found in a Google review of a German wine-travel page about France: flights only from Copenhagen, the drive from Zealand, a daily budget in Danish kroner, "für den dänischen Weinreisenden", and English menus on /de/ pages.
