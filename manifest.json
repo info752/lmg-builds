@@ -4,11 +4,11 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.25.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.25.1.zip",
-   "sha256": "3e0ff513d163a195f6b289ba8e58ed54b4755742bf89fc4eb56131812eeaecc5",
+   "version": "2.25.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.25.2.zip",
+   "sha256": "4bdb3acd577a79b1ee31dc9fe60228637dbb6240a48662b35168da04b64c6529",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Translations written by Sonnet (new setting \"Claude model for translating\", preset claude-sonnet-5-5; checks stay on Haiku). Includes 2.25.0: each translation speaks to its own market (departure, currency, no \"Danish traveller\"), batch fixes with Accept/Reject, menu labels on /de/ /fr/ … pages; and 2.24.10 (.dk language button shows sv/no/fi).",
+   "summary": "Stage work is kept: saving the edit screen no longer wipes what a Translator step saved meanwhile (SEO title, description, keyword). Links step: Tick all box + clear text on what a second run does. Includes 2.25.1 (translations by Sonnet, checks on Haiku) and 2.25.0 (each translation speaks to its own market, menu labels).",
    "built_from": "live 2.24.9 + the 2.24.10 switcher diff (hot-patched on traveltalk.dk 7 Dec)",
    "sites": [
     "traveltalk.dk",
@@ -425,12 +425,12 @@
   },
   "name:LMG Publishing Stats": {
    "name": "LMG Publishing Stats",
-   "version": "1.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-publishing-stats/lmg-publishing-stats-1.1.zip",
-   "sha256": "31bd6953e557e0bda1c29855c6274cb4d5d54d0096125f0a82fedd0793ab9393",
+   "version": "1.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-publishing-stats/lmg-publishing-stats-1.2.zip",
+   "sha256": "c5c3563575044ee1cf30cf084024d608e96114fd7fc283eddabc698f73bce90f",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-publishing-stats/RELEASE-NOTES.md",
-   "summary": "Publishing Overview counts LMG Translator translations (with languages), not only articles.",
-   "built_from": "github.com-new 0c2dbd6",
+   "summary": "Publishing Overview also shows translations that arrived in the last 7 days but are not published yet (all languages), so daily arrivals from .dk are visible.",
+   "built_from": "1.1 + arrivals line (8 Dec 2026)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

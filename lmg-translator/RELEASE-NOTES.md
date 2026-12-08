@@ -2,6 +2,20 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.25.2 – 8 Dec 2026
+
+Work saved in one step is no longer lost when you go on with another, and the Links step says what a second "Propose links" does.
+
+### Fixed
+- **A step's saved work stayed only until the next Update.** Steps that run while the edit screen stays open (SEO, keyword and others in the background, or a second tab) saved their result on the server, but the open screen still held the old values in its form: Rank Math's keyword and meta description, the excerpt, the title, the address. The next Update, or the save Translator does before another step, sent those old values back and wiped the step's result. Now Translator notes every field a step writes; when the screen is saved, a field that comes back with its old value gets the step's value again, and the green bar names what was kept. A field you changed yourself in the form keeps your value. Reproduced before the fix (keyword and meta description came back empty) and checked after it (kept).
+
+### New
+- **Links: Tick all.** Over each list of proposed links (links out, and links to this page) there is a "Tick all" box. It ticks or unticks every link, and the Use these button counts along. Ticking single links still works as before.
+- **Links: what Propose links does again.** The Links step now says it: a second run looks only for new links, to pages this text does not link to yet, in sentences it already has. Links already in the text stay; nothing is replaced. It keeps to about one link per 175 words, so only the best up to that number come ticked. Count again only counts the links and checks that they work; it changes nothing.
+
+### What you do differently
+- Nothing.
+
 ## 2.25.1 – 8 Dec 2026
 
 Translations are written by Sonnet.
