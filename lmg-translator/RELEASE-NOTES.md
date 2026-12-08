@@ -2,6 +2,20 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.25.3 – 8 Dec 2026
+
+Fact boxes and practical details in a translation now speak to the readers of that language, not to Danes.
+
+### New
+- **Money: local currency first, the readers' in brackets.** A price in the destination's own currency (baht, euros in France) stays as it is. A kroner figure next to it, or a price only in kroner, becomes the readers' currency in brackets, marked as approximate. English on .travel shows euros and US dollars side by side ("about €25 / $27"); German, French, Spanish, Italian and Finnish show euros; Swedish and Norwegian their own kroner. Translator never converts a local price on its own.
+- **Practical facts aimed at Danes**, in the text and in every box (fact box, "at a glance", tables, Know before you go, captions): a flight time from Copenhagen becomes "about X hours from Europe" only on long-haul flights over 6 hours, otherwise it goes. Visa rules for Danish citizens become "depends on your nationality, check your foreign ministry or the official site". The Danish embassy becomes your embassy. The yellow/blue Danish health card becomes the European Health Insurance Card or travel insurance. Danish phone and plug comparisons become the destination's own facts. A row that only makes sense for someone living in Denmark is dropped, not translated word for word.
+- **English departure points include North America:** "London, Amsterdam, Frankfurt, Paris; from North America New York or Toronto".
+- **Markets page:** two new columns, "Also show" and its rate (English: USD at 6.60 DKK). Departure points can list more regions, so other continents can be added later without a new version.
+- **Market check on published translations** also proposes to drop a box row that only makes sense in Denmark (Accept or Reject as before).
+
+### What you do differently
+- Nothing. Check the USD rate under Translator → Markets now and then.
+
 ## 2.25.2 – 8 Dec 2026
 
 Work saved in one step is no longer lost when you go on with another, and the Links step says what a second "Propose links" does.

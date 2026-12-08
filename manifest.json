@@ -4,11 +4,11 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.25.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.25.2.zip",
-   "sha256": "4bdb3acd577a79b1ee31dc9fe60228637dbb6240a48662b35168da04b64c6529",
+   "version": "2.25.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.25.3.zip",
+   "sha256": "88d563731a72e1b40a4ba34bb2d7ea38c7dc8bdaf4c89bb1bc7c92b7da4eae3a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Stage work is kept: saving the edit screen no longer wipes what a Translator step saved meanwhile (SEO title, description, keyword). Links step: Tick all box + clear text on what a second run does. Includes 2.25.1 (translations by Sonnet, checks on Haiku) and 2.25.0 (each translation speaks to its own market, menu labels).",
+   "summary": "Fact boxes and practical details speak to each market: local currency first with the readers' currency in brackets (English: EUR and USD), no flight times from Copenhagen, visa/embassy/health card for Danes made general or dropped; English departures add New York/Toronto. Includes 2.25.2 (stage work kept, Links Tick all), 2.25.1 (Sonnet translates) and 2.25.0 (markets, menu labels).",
    "built_from": "live 2.24.9 + the 2.24.10 switcher diff (hot-patched on traveltalk.dk 7 Dec)",
    "sites": [
     "traveltalk.dk",
