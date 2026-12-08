@@ -1,5 +1,24 @@
 # TT Front Hero – release notes
 
+## 1.5.3 – 8 December 2026
+
+**New**
+- traveltalk.travel: new country guides (Saudi Arabia, Israel, Egypt and the like) now go into the top slider too, newest first. Until now the slider only took translated articles, never translated guide pages, so it stood still while the news grid below filled up.
+- The slider and the news grid now pick from the same content. The slider takes the 5 newest, the grid shows the ones after them, so nothing appears twice.
+
+**What you do differently**
+- Update from the list on traveltalk.travel, then LiteSpeed Cache → Toolbox → Purge All, and look at the front page.
+- "Everything About Camping Holidays" is pinned (Stick to the top of the blog), so it stays as slide 1. Unpin it if the newest guide should lead.
+
+**Good to know**
+- 5 seconds per slide, as on traveltalk.dk.
+- Contact, About, Privacy and similar pages never go into the slider. Pages without a featured image are skipped.
+- Tested against the plugin code with a stand-in for WordPress. Not tested on a real WordPress install.
+- To go back: reinstall 1.5.1 from the list and purge the cache.
+
+**Older content**
+- Applies automatically from installation on. Nothing in posts, pages or settings is changed.
+
 ## 1.5.2 – 2 December 2026
 
 **Fixed**

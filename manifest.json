@@ -584,12 +584,12 @@
   },
   "name:TT Front Hero": {
    "name": "TT Front Hero",
-   "version": "1.5.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.5.2.zip",
-   "sha256": "d0080309d09b19502ad793eace86fec99b60a7510ba3297cd1b2d4e3b61fb3f1",
+   "version": "1.5.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.5.3.zip",
+   "sha256": "05e930fbf10c6a645e5f9bf1f275a3ae3cd8a84ce241cc01341983c6c851f415",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
-   "summary": "traveltalk.travel slider shows new English translations again (lost in 1.4.0); news grid newest posts+pages + front-page cache purge restored; 5 s per slide (2 Dec 2026).",
-   "built_from": "github.com-new 8fd8018",
+   "summary": "traveltalk.travel slider takes new translated guides and articles again, same pool as the news grid; 5 s per slide (8 Dec 2026).",
+   "built_from": "github.com-new 94b6b97",
    "sites": [
     "traveltalk.travel"
    ]
