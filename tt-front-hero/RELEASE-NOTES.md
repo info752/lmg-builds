@@ -2,21 +2,22 @@
 
 ## 1.6.0 – 9 December 2026
 
-**New (trial)**
-- The front-page slider now shows 10 slides, 5 seconds each, on every site that runs it (traveltalk.dk, traveltalk.travel, worldsporttalk.com). On worldsporttalk the page's own first section stays as slide 1, followed by 9 articles, so 10 in total there too. Worldsporttalk goes from 6 to 5 seconds.
-- Set once, automatically, when the update is installed. The settings before the trial are remembered and shown on Appearance → Forsidens hero.
-
-**Speed**
-- The page does not get heavier. Until now the browser downloaded every slide picture as soon as the page opened (5 pictures, measured 9 Dec 2026: 622 KB on traveltalk.dk, 354 KB on traveltalk.travel, 384 KB on worldsporttalk). From 1.6.0 only the first two pictures come with the page; each further picture is fetched five seconds before its slide shows. On a test WordPress: 5 slides on 1.5.3 = 5 pictures, 1,091 KB at page load; 10 slides on 1.6.0 = 2 pictures, 647 KB.
-- Saving the settings now clears the front page from the LiteSpeed cache at once.
+**New**
+- Trial: the front-page slider shows 10 slides, 5 seconds each, on every site that runs it (traveltalk.dk, traveltalk.travel, worldsporttalk.com). On worldsporttalk the page's own first section stays as slide 1, followed by 9 articles, so 10 in total there too. Worldsporttalk goes from 6 to 5 seconds.
+- The page gets lighter, not heavier. Until now the browser downloaded every slide picture as soon as the page opened (5 pictures, measured 9 Dec 2026: 622 KB on traveltalk.dk, 354 KB on traveltalk.travel, 384 KB on worldsporttalk). Now only the first two pictures come with the page; each further picture is fetched five seconds before its slide shows. On a test WordPress: 5 slides on 1.5.3 = 5 pictures, 1,091 KB at page load; 10 slides on 1.6.0 = 2 pictures, 647 KB.
+- Saving the settings on Appearance → Forsidens hero now clears the front page from the LiteSpeed cache at once.
 
 **What you do differently**
 - Update from the list, then look at the front page. Nothing to set.
-- traveltalk.dk and traveltalk.travel: the news grid under the slider skips whatever the slider shows, so it now starts with article number 11 instead of number 6.
-- To end the trial: Appearance → Forsidens hero → Antal slides → 5 (worldsporttalk: 4, and 6 seconds) → Save. Do not go back by reinstalling 1.5.3: it would keep 10 slides but load all 10 pictures at once.
+- To end the trial: Appearance → Forsidens hero → Antal slides → 5 (worldsporttalk: 4, and 6 seconds) → Save. The box at the top of that screen shows the values from before the trial.
 
-**Tested**
-- On a local WordPress 6.9: hero mode and carousel mode, upgrade from 1.5.3 settings, all 10 slides turning at 5 s with each picture loaded before it shows, dots, arrows, keyboard arrows, reduced-motion (no turning, dots still work), phone width, settings screen save and back. Not yet tested behind LiteSpeed/ShortPixel on the live sites; check the front page after updating.
+**Good to know**
+- traveltalk.dk and traveltalk.travel: the news grid under the slider skips whatever the slider shows, so it now starts with article number 11 instead of number 6.
+- Do not go back by reinstalling 1.5.3: it would keep 10 slides but load all 10 pictures at once.
+- Tested on a local WordPress 6.9: hero and carousel types, upgrade from 1.5.3 settings, all 10 slides turning at 5 s with each picture loaded before it shows, dots, arrows, keyboard arrows, reduced motion (no turning, dots still work), phone width, settings screen save and back. Not tested behind LiteSpeed and ShortPixel on the live sites: look at the front page after updating.
+
+**Older content**
+- Applies automatically from installation on. The number of slides and seconds are set once per site at the update; posts and pages are not changed.
 
 ## 1.5.3 – 8 December 2026
 
