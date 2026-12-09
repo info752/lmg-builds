@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Optimator",
-   "version": "2.26.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.26.0.zip",
-   "sha256": "e6004473b880f19a3e929fa83b20b7c41251c46ef1e7854e203f3183c854f87a",
+   "version": "2.26.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.26.2.zip",
+   "sha256": "df4bd75fdb747504f5089451a3a7a4f46a187553c71014504db32f45e86b9a15",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Translator renamed Optimator (display name only: menu, headings, messages, plugin list; folder, settings, data and addresses unchanged). Includes 2.25.4: Put the keyword in works on translations and also writes the title, own SEO title and one subheading. Includes 2.25.0-2.25.3.",
-   "built_from": "2.25.4 (PR #29); only display strings changed",
+   "summary": "Regret button per step (puts back what the step's last run changed, keeps later steps' work and hand edits); finished steps fold to one line; keep-log no longer shares a field with the bridge. Includes 2.26.1 (category page in Pillar list, back to the step, shorter SEO list), 2.26.0 (renamed from Translator) and 2.25.4.",
+   "built_from": "2.26.1 (PR #33); new includes/class-lmgt-undo.php, steps/keep changed",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

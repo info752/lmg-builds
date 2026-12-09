@@ -2,6 +2,35 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.26.2 – 9 Dec 2026
+
+A Regret button for each step, and finished steps fold away.
+
+### New
+- **↶ Regret on each step.** When a step has put something into the page (Accept, Use these, Put the keyword in, Accept the questions …), the step gets a Regret button. It puts back what that step changed: the text, the title, the meta description and other SEO fields, and for "Links to this page" the other pages it added links to. Then you can run the step again. Only the last run of each step is kept. A later step's work stays: Regret undoes only this step's own changes. If you have edited the same spot by hand since, that spot is left as it is and the message says so (Revisions still has every version).
+- **Finished steps fold to one line.** A step that is Done shows its first line; click "(show)" to read the rest. Your work in a finished step stays as it is until you change it or press Regret.
+
+### Fixed
+- 2.25.2's "keep what a step saved" note used the same hidden field as the traveltalk.dk → .travel bridge, so a .travel draft could wait as "new version arrived" instead of being updated. They now use separate fields.
+
+### What you do differently
+- Nothing. Regret is there when you need it.
+
+## 2.26.1 – 9 Dec 2026
+
+Easier to pick a pillar, and easier to find your way back in the long step list.
+
+### Fixed
+- **A post's own category page was missing from the Pillar list** (WorldSportTalk: "Formula 1" for the F1 season recap). The list only showed pages already marked as pillar. Now the top of the list shows the pages that belong to the post's own categories ("Fits this post"). Pick one and save the goal: it is linked as the pillar and marked as pillar too (Optimator goal and Rank Math's pillar switch), unless that page already has a goal of its own.
+
+### Changed
+- **Back to the step you were in.** After any button in a step (Put the keyword in, Accept, Reject, Save the goal, Propose links, …) the page opens at that step again, marked yellow for a moment, instead of at the top.
+- **"↑ Optimator steps" button** at the bottom right when you are far down in the step list; it takes you to the top of the list.
+- **Shorter SEO list.** What Put the keyword in can fix is marked "⚙ Put the keyword in", and how it works is said once above the list. Passed checks fold into one grey line ("✓ 5 passed: …").
+
+### What you do differently
+- Nothing.
+
 ## 2.26.0 – 9 Dec 2026
 
 Translator is now called **Optimator**: the name says what it does, from translating to SEO, links and fact boxes.
