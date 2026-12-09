@@ -1,6 +1,18 @@
-# LMG Translator – release notes
+# LMG Optimator (formerly LMG Translator) – release notes
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
+
+## 2.26.0 – 9 Dec 2026
+
+Translator is now called **Optimator**: the name says what it does, from translating to SEO, links and fact boxes.
+
+### Changed
+- The menu, every page heading, the box on the edit screen, messages and the plugin list say Optimator (plugin name: LMG Optimator).
+- Nothing else moves: the plugin folder, settings, translations, their addresses, the Work list and your other LMG plugins all work as before. LMG Updater finds it as before.
+- Includes 2.25.4 (Put the keyword in works on translations and also does the title and a subheading).
+
+### What you do differently
+- Look for **Optimator** in the left menu where Translator was.
 
 ## 2.25.4 – 9 Dec 2026
 

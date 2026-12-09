@@ -3,13 +3,13 @@
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
-   "name": "LMG Translator",
-   "version": "2.25.4",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.25.4.zip",
-   "sha256": "a1c02a51045a17f88b2d4c8a2def76ba713f1186221a504852f1ed994dad0b4d",
+   "name": "LMG Optimator",
+   "version": "2.26.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.26.0.zip",
+   "sha256": "e6004473b880f19a3e929fa83b20b7c41251c46ef1e7854e203f3183c854f87a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "SEO step: Put the keyword in works on translations (exact keyword form kept, e.g. German 'Großer Preis…'; classic-editor paragraphs found) and also writes the title, the own SEO title and one subheading. Includes 2.25.3 (fact boxes per market), 2.25.2, 2.25.1 and 2.25.0.",
-   "built_from": "2.25.3 (PR #29, same zip as delivered 8 Dec); only includes/class-lmgt-steps.php changed",
+   "summary": "Translator renamed Optimator (display name only: menu, headings, messages, plugin list; folder, settings, data and addresses unchanged). Includes 2.25.4: Put the keyword in works on translations and also writes the title, own SEO title and one subheading. Includes 2.25.0-2.25.3.",
+   "built_from": "2.25.4 (PR #29); only display strings changed",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
