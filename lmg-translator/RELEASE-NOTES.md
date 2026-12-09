@@ -1,6 +1,20 @@
-# LMG Optimator (formerly LMG Translator) – release notes
+# LMG Generator (formerly LMG Translator / LMG Optimator) – release notes
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
+
+## 2.26.4 – 9 Dec 2026
+
+Links in a "Good to know" answer stay, Tone fixes on translations go in without review, and the plugin is now called Generator.
+
+### Fixed
+- **A link you added in a question's answer disappeared when you saved** (WorldSportTalk: the traveltalk.travel link under "Mix F1 and travel?" on the Las Vegas GP post). The heading repair that tidies the "Good to know" box on every save rebuilt each answer as plain text, so links, bold and italics in answers were removed, both in the saved text and on the page. Answers now keep their links, bold and italics. The repair still splits questions that were folded into one heading, as before.
+
+### Changed
+- **Tone puts in what you cannot be asked to judge.** On a translation (Finnish, German, …) every Tone fix that adds no new fact goes into the text by itself when the tone is checked, also in the automatic background check; ideas and new facts are left out there. On an original, language fixes (grammar, spelling, wording) go in by themselves; tone, fact and idea items still wait for your tick. The step says how many went in, and **↶ Regret** takes them all out again.
+- **Name: LMG Generator** (menu and on-screen text only). Folder, settings, addresses and everything stored stay the same, so nothing has to be set up again.
+
+### What you do differently
+- Add the link again on posts where it vanished (WST Las Vegas GP: "traveltalk.travel" in "Mix F1 and travel?") and save. It stays now.
 
 ## 2.26.3 – 9 Dec 2026
 
