@@ -2,6 +2,20 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.26.3 – 9 Dec 2026
+
+Tone now comes with a ready fix for every flag.
+
+### Changed
+- **Every Tone item has its fix.** Each flag shows the new wording (or, for an idea, the sentence to add) with a tick box, and Accept puts the ticked ones into the text. Flags that only said "Needs a concrete detail", "No rewrite proposed" or "change it by hand in the editor" are gone.
+- **Claude gets one more try.** When a fix is missing, names a place or number the text does not have, or cannot be put in place, Optimator sends that flag back to Claude once with the reason. If there is still no safe fix, the flag is left out, and one grey line says how many.
+- **Fixes across links and bold text.** A passage with a link inside it is rewritten in place and the link stays on the same words. Bold or italics on words that changed go in as plain text.
+- **Ideas go in after the whole sentence**, also when the flagged words are only part of a sentence; a missing full stop is added.
+- **Tick all / Untick all** above the list.
+
+### What you do differently
+- Check the tone, read the list, Accept. A list saved by an older version is replaced: click Check the tone again.
+
 ## 2.26.2 – 9 Dec 2026
 
 A Regret button for each step, and finished steps fold away.
