@@ -584,12 +584,12 @@
   },
   "name:TT Front Hero": {
    "name": "TT Front Hero",
-   "version": "1.6.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.6.2.zip",
-   "sha256": "e84ad95ae5a23b156822f7c48aa8e64210d312fd1b7389b442644650b6d66fbe",
+   "version": "1.6.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.6.3.zip",
+   "sha256": "a38490dceb97be5182a9c04fe01545e68fc77002ad70ffe1d2a55e036032cab8",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
-   "summary": "Slider line \"Verden er vores legeplads\" / \"The world is our playground\" as plain text, not 20 headings (9 Dec 2026).",
-   "built_from": "github.com-new 3219f7d",
+   "summary": "Slider line \"Din næste rejse til [sted]\" / \"Your next trip to [place]\", plain text (9 Dec 2026).",
+   "built_from": "github.com-new 923a9d1",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

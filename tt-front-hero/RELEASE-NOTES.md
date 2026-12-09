@@ -1,5 +1,24 @@
 # TT Front Hero – release notes
 
+## 1.6.3 – 9 December 2026
+
+**New**
+- The line over each slide title now names the place: "Din næste rejse til Japan" on traveltalk.dk, "Your next trip to Saudi Arabia" on traveltalk.travel and worldsporttalk.com. It replaces "Verden er vores legeplads" / "The world is our playground" from 1.6.2.
+- The place comes from, in this order: the slide's hero tail without "i"/"på" ("i Japan" becomes "Japan"), the slide's destination category (Rejsemål tree on traveltalk.dk), or the post title when it is a short place name such as "Saudi Arabia". When none fits, the line simply reads "Din næste rejse" / "Your next trip".
+- Still plain text, not a heading.
+
+**What you do differently**
+- Nothing. Update from the list and purge the cache (LiteSpeed Cache → Toolbox → Purge All).
+- A slide that shows only "Din næste rejse": give its category a hero tail under Posts → Categories (for example "i Japan"), or set the post's own hero tail.
+- To change the wording: Appearance → Forsidens hero → Overskriftens stamme. End it with "til" or "to" and the place is added after it.
+
+**Good to know**
+- The earlier lines (Rejser med sjæl, Travel with soul and the playground lines) are replaced once at the update. A line someone typed by hand is kept.
+- Tested on a local WordPress 6.9: place from tail, from destination category and from a short title; a long title such as "Rejser til Piemonte" is not used as a place; one H1 on the page; slider turns at 5 s. Not tested behind LiteSpeed on the live sites.
+
+**Older content**
+- Applies automatically from installation on. Posts, pages and category settings are not changed.
+
 ## 1.6.2 – 9 December 2026
 
 **New**
