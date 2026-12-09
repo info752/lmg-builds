@@ -1,21 +1,18 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Translator",
-   "version": "2.25.3",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.25.3.zip",
-   "sha256": "88d563731a72e1b40a4ba34bb2d7ea38c7dc8bdaf4c89bb1bc7c92b7da4eae3a",
+   "version": "2.25.4",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.25.4.zip",
+   "sha256": "a1c02a51045a17f88b2d4c8a2def76ba713f1186221a504852f1ed994dad0b4d",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Fact boxes and practical details speak to each market: local currency first with the readers' currency in brackets (English: EUR and USD), no flight times from Copenhagen, visa/embassy/health card for Danes made general or dropped; English departures add New York/Toronto. Includes 2.25.2 (stage work kept, Links Tick all), 2.25.1 (Sonnet translates) and 2.25.0 (markets, menu labels).",
-   "built_from": "live 2.24.9 + the 2.24.10 switcher diff (hot-patched on traveltalk.dk 7 Dec)",
+   "summary": "SEO step: Put the keyword in works on translations (exact keyword form kept, e.g. German 'Großer Preis…'; classic-editor paragraphs found) and also writes the title, the own SEO title and one subheading. Includes 2.25.3 (fact boxes per market), 2.25.2, 2.25.1 and 2.25.0.",
+   "built_from": "2.25.3 (PR #29, same zip as delivered 8 Dec); only includes/class-lmgt-steps.php changed",
    "sites": [
     "traveltalk.dk",
-    "traveltalk.travel",
-    "winetalk.dk",
-    "worldsporttalk.com",
-    "think-smarter.net"
+    "traveltalk.travel"
    ]
   },
   "lmg-leisure-family/lmg-leisure-family.php": {

@@ -2,6 +2,25 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.25.4 – 9 Dec 2026
+
+"Put the keyword in" now works on translations and does the title and a subheading too.
+
+### Fixed
+- **The keyword was not accepted (Abu Dhabi Grand Prix in German).** Two causes, both reproduced before the fix:
+  1. Claude bent the keyword to fit the sentence ("beim Großen Preis von Abu Dhabi 2026"). Rank Math only counts the exact words, so Translator threw the whole proposal away. Now Claude is told to keep the exact form and build the sentence around it (start of the sentence, after a colon, as a name). If it still misses, Translator asks once more and says what was wrong. What did work is proposed anyway, and the green bar names what was not managed.
+  2. A text saved in the classic editor has no paragraph tags, so Translator found no "first paragraph" and gave up with the same message. Those paragraphs are found now.
+- **Keyword check:** "Abu&nbsp;Dhabi" (a hard space) and similar no longer hide the keyword from the checks.
+- **A published page stayed at "To do"** only because the keyword is not in its address, which the step itself says to leave alone. That line is now grey (–) and no longer counts.
+
+### New
+- **Put the keyword in also writes the title** (starting with the keyword) and, if the page has its own Rank Math SEO title, that too. A published page keeps its address.
+- **…and one subheading:** Claude picks the section heading where the keyword fits best and rewrites only that one.
+- Each proposal (title, meta description, first paragraph, subheading) has its own tick box, Accept/Reject as before. Nothing changes until Accept.
+
+### What you do differently
+- Nothing. On a page with a red SEO score: Put the keyword in → read → Accept → Update once, so Rank Math works out the score again.
+
 ## 2.25.3 – 8 Dec 2026
 
 Fact boxes and practical details in a translation now speak to the readers of that language, not to Danes.
