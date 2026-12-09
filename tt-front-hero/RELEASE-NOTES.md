@@ -1,5 +1,24 @@
 # TT Front Hero – release notes
 
+## 1.6.2 – 9 December 2026
+
+**New**
+- New line over the slide titles: "Verden er vores legeplads" on traveltalk.dk, "The world is our playground" on traveltalk.travel and worldsporttalk.com. It replaces "Rejser med sjæl" / "Travel with soul".
+- The line is now plain text, not a heading. Before, the slider put 20 headings on the front page ahead of the page's own; now only the 10 slide titles are headings.
+- With the line set, the place ("i Japan") is no longer added after it; the slide title already names the place.
+
+**What you do differently**
+- Nothing. Update from the list and purge the cache (LiteSpeed Cache → Toolbox → Purge All).
+- To change the line later: Appearance → Forsidens hero → Overskriftens stamme → Save.
+
+**Good to know**
+- The old lines are replaced once, at the update. A line someone typed by hand is kept.
+- The slider looks the same apart from the new words.
+- Tested on a local WordPress 6.9: the line swaps once, shows on all 10 slides, slider turns at 5 s, no headings added. Not tested behind LiteSpeed on the live sites.
+
+**Older content**
+- Applies automatically from installation on. Posts, pages and category settings are not changed.
+
 ## 1.6.1 – 9 December 2026
 
 **New**
