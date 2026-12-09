@@ -2,6 +2,21 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.26.1 – 9 Dec 2026
+
+Easier to pick a pillar, and easier to find your way back in the long step list.
+
+### Fixed
+- **A post's own category page was missing from the Pillar list** (WorldSportTalk: "Formula 1" for the F1 season recap). The list only showed pages already marked as pillar. Now the top of the list shows the pages that belong to the post's own categories ("Fits this post"). Pick one and save the goal: it is linked as the pillar and marked as pillar too (Optimator goal and Rank Math's pillar switch), unless that page already has a goal of its own.
+
+### Changed
+- **Back to the step you were in.** After any button in a step (Put the keyword in, Accept, Reject, Save the goal, Propose links, …) the page opens at that step again, marked yellow for a moment, instead of at the top.
+- **"↑ Optimator steps" button** at the bottom right when you are far down in the step list; it takes you to the top of the list.
+- **Shorter SEO list.** What Put the keyword in can fix is marked "⚙ Put the keyword in", and how it works is said once above the list. Passed checks fold into one grey line ("✓ 5 passed: …").
+
+### What you do differently
+- Nothing.
+
 ## 2.26.0 – 9 Dec 2026
 
 Translator is now called **Optimator**: the name says what it does, from translating to SEO, links and fact boxes.

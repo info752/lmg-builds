@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Optimator",
-   "version": "2.26.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.26.0.zip",
-   "sha256": "e6004473b880f19a3e929fa83b20b7c41251c46ef1e7854e203f3183c854f87a",
+   "version": "2.26.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.26.1.zip",
+   "sha256": "8e4e75fcdbaddedfe2160f266d4908a74ec81ab63da0d0cbc695a1c47b38be9d",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Translator renamed Optimator (display name only: menu, headings, messages, plugin list; folder, settings, data and addresses unchanged). Includes 2.25.4: Put the keyword in works on translations and also writes the title, own SEO title and one subheading. Includes 2.25.0-2.25.3.",
-   "built_from": "2.25.4 (PR #29); only display strings changed",
+   "summary": "Pillar list shows the post's own category page (e.g. Formula 1) and marks it as pillar when picked; after any step button the page returns to that step; '↑ Optimator steps' button; shorter SEO list. Includes 2.26.0 (renamed from Translator) and 2.25.4.",
+   "built_from": "2.26.0 (PR #29, merged); class-lmgt-goals.php + class-lmgt-steps.php changed",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
