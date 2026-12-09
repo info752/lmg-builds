@@ -6,10 +6,10 @@
    "name": "LMG Generator",
    "version": "2.26.4",
    "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.26.4.zip",
-   "sha256": "4244406d1158e3599e4b347b81fe63895be9e04a84167af299d7497ad365a947",
+   "sha256": "0b6a8f8d26e1880f1d59a1bbed5cb8056fb7b2a2e0d71c05c516b8f526517f99",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Links, bold and italics in \"Good to know\" answers are no longer removed on save (WST traveltalk.travel link); renamed LMG Generator (display only). Includes 2.26.3 (Tone: a ready fix for every flag), 2.26.2 (Regret, folding), 2.26.1, 2.26.0, 2.25.4.",
-   "built_from": "2.26.3 (PR #36); headfix/boxes FAQ answers keep inline HTML; Optimator→Generator strings",
+   "summary": "Links, bold and italics in \"Good to know\" answers are no longer removed on save (WST traveltalk.travel link); Tone puts safe fixes in by itself on translations and language fixes on originals (Regret undoes); renamed LMG Generator (display only). Includes 2.26.3, 2.26.2, 2.26.1, 2.26.0, 2.25.4.",
+   "built_from": "2.26.3 (PR #36); headfix/boxes FAQ answers keep inline HTML; Tone auto-apply + LMGT_Undo::begin/end; Optimator→Generator strings",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
