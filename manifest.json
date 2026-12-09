@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
-   "name": "LMG Translator",
-   "version": "2.24.9",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.9.zip",
-   "sha256": "6b1c9e64ccd38db5f6ea6c50dadea57507d244d8228d079840ac6c20019b0ed8",
+   "name": "LMG Optimator",
+   "version": "2.26.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.26.0.zip",
+   "sha256": "e6004473b880f19a3e929fa83b20b7c41251c46ef1e7854e203f3183c854f87a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Front pages: no destination template sections (Find content gaps is off, no practical part demanded), and traveltalk.dk and traveltalk.travel front pages point at each other with hreflang (da / en). Includes 2.24.8 (pillar links follow Google traffic).",
-   "built_from": "2.24.8 (PR #21, built from live 2.24.7)",
+   "summary": "Translator renamed Optimator (display name only: menu, headings, messages, plugin list; folder, settings, data and addresses unchanged). Includes 2.25.4: Put the keyword in works on translations and also writes the title, own SEO title and one subheading. Includes 2.25.0-2.25.3.",
+   "built_from": "2.25.4 (PR #29); only display strings changed",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -425,12 +425,12 @@
   },
   "name:LMG Publishing Stats": {
    "name": "LMG Publishing Stats",
-   "version": "1.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-publishing-stats/lmg-publishing-stats-1.1.zip",
-   "sha256": "31bd6953e557e0bda1c29855c6274cb4d5d54d0096125f0a82fedd0793ab9393",
+   "version": "1.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-publishing-stats/lmg-publishing-stats-1.2.zip",
+   "sha256": "c5c3563575044ee1cf30cf084024d608e96114fd7fc283eddabc698f73bce90f",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-publishing-stats/RELEASE-NOTES.md",
-   "summary": "Publishing Overview counts LMG Translator translations (with languages), not only articles.",
-   "built_from": "github.com-new 0c2dbd6",
+   "summary": "Publishing Overview also shows translations that arrived in the last 7 days but are not published yet (all languages), so daily arrivals from .dk are visible.",
+   "built_from": "1.1 + arrivals line (8 Dec 2026)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
