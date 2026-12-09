@@ -584,12 +584,12 @@
   },
   "name:TT Front Hero": {
    "name": "TT Front Hero",
-   "version": "1.6.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.6.0.zip",
-   "sha256": "bd6c076b9d0f13989e9cb91a5d31563f9eed359d10ccebdb6cd1749cf40a4527",
+   "version": "1.6.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.6.1.zip",
+   "sha256": "9481e662573f41765ee48d1d7a4c3a18d523597a8943cb94742efd98ba2281a1",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
-   "summary": "Trial: 10 slides at 5 s on every site with the slider; pictures from slide 3 load just before they show, so the page gets lighter, not heavier (9 Dec 2026).",
-   "built_from": "github.com-new 29634c2",
+   "summary": "Slider headline is H2 so each front page has one H1; includes the 1.6.0 10-slide trial (9 Dec 2026).",
+   "built_from": "github.com-new 9bdeebd",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
