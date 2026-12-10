@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.26.4",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.26.4.zip",
-   "sha256": "0b6a8f8d26e1880f1d59a1bbed5cb8056fb7b2a2e0d71c05c516b8f526517f99",
+   "version": "2.27.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.0.zip",
+   "sha256": "5eb33737a3d90dcede4d57e678fe934d33f0cfe13059937f61b5f59c13fda7a7",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Links, bold and italics in \"Good to know\" answers are no longer removed on save (WST traveltalk.travel link); Tone puts safe fixes in by itself on translations and language fixes on originals (Regret undoes); renamed LMG Generator (display only). Includes 2.26.3, 2.26.2, 2.26.1, 2.26.0, 2.25.4.",
-   "built_from": "2.26.3 (PR #36); headfix/boxes FAQ answers keep inline HTML; Tone auto-apply + LMGT_Undo::begin/end; Optimator→Generator strings",
+   "summary": "Google search numbers in the SEO step (DataForSEO): searches a month, busiest month, related searches; Set the focus keyword names the numbers; red line and Dashboard notice if DataForSEO stops or the balance is under $10. Includes 2.26.4: Links, bold and italics in \"Good to know\" answers are no longer removed on save (WST traveltalk.travel link); Tone puts safe fixes in by itself on translations and language fixes on originals (Regret undoes); renamed LMG Generator (display only). Includes 2.26.3, 2.26.2, 2.26.1, 2.26.0, 2.25.4.",
+   "built_from": "2.26.4 (live on traveltalk.dk, checked file by file) + new class-lmgt-dfs.php; steps/admin/stamps hooks. Before that: 2.26.3 (PR #36); headfix/boxes FAQ answers keep inline HTML; Tone auto-apply + LMGT_Undo::begin/end; Optimator→Generator strings",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

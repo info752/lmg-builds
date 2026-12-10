@@ -2,6 +2,23 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.27.0 – 10 Dec 2026
+
+Google search numbers in the SEO step, straight from Google's own figures (via DataForSEO).
+
+### New
+- **Check search numbers** (SEO step). For the focus keyword and any extra keywords: searches a month in the post's market (Danish = Denmark, English = United Kingdom), the busiest month, and whether many advertisers compete. Below that, **People also search for**: related searches with their numbers. Advice only. Generator never puts a keyword into Rank Math for you.
+- **Set the focus keyword** now says how often Claude's pick is searched, and names a related search that is searched much more, if there is one.
+- **Suggest extra keywords** puts the most searched first.
+- Numbers are kept 30 days per keyword, so looking again costs nothing. One check costs about $0.10.
+
+### No silent drop-out
+- If DataForSEO does not answer, the SEO step says so in red, with the reason.
+- Once a day the login and balance are checked. A refused or missing login, or less than $10 left, shows a notice on the Dashboard and on Generator's screens.
+
+### Setup
+- Uses the DataForSEO login already saved for LeisureIntel / LMG Positions on the site (`li_dataforseo_login`). Sites without one simply show no numbers.
+
 ## 2.26.4 – 9 Dec 2026
 
 Links in a "Good to know" answer stay, Tone fixes on translations go in without review, and the plugin is now called Generator.
