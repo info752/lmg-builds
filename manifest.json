@@ -766,15 +766,16 @@
   },
   "lmg-page-speed/lmg-page-speed.php": {
    "name": "LMG Page Speed",
-   "version": "1.0.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.0.0.zip",
-   "sha256": "37552bfd545598dc0302d59aa951a2074047fd994d53d6318bbdc57e5154c9eb",
+   "version": "1.1.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.1.0.zip",
+   "sha256": "a6567ff22f9e1b026c98409e5ddabd55d00332b45db319f8f2ef1f7566b31553",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-page-speed/RELEASE-NOTES.md",
-   "summary": "New: faster pages. Cache warm-up for cold pages and translations, logo/sidebar ad no longer 'load first', no extra Noto Serif font, mobile menu held back until used, lazy YouTube pictures, sizes for .dk images on .travel. Tools → LMG Page Speed. First install is a zip upload.",
+   "summary": "llms.txt for AI agents and 'not found' for the agent manifest (clears PageSpeed's two red Agentic Browsing items); release notes page. 1.0.0: cache warm-up, logo/sidebar ad not 'load first', no Noto Serif, mobile menu held back, lazy YouTube, .dk image sizes.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
-   ]
+   ],
+   "built_from": "github.com-new ba6e04d"
   }
  }
 }

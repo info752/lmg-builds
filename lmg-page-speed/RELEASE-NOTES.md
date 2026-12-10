@@ -1,24 +1,41 @@
-# LMG Page Speed
+# LMG Page Speed release notes
 
-## 1.0.0 (10 Dec 2026)
+## 1.1.0 (10 December 2026)
 
-New plugin for traveltalk.travel and traveltalk.dk. Settings: Tools → LMG Page Speed. Each fix can be switched off there. First install is a zip upload (Plugins → Add New → Upload Plugin).
+### New
+- **Files for AI agents.** PageSpeed's new "Agentic Browsing" section showed two red items on traveltalk.travel. Both happened because the site jumped to the front page when asked for a file it doesn't have.
+  - **llms.txt.** The site now answers /llms.txt with a short guide in the format AI tools expect: the site name and tagline, the main sections, the 40 newest articles and translations, and the sitemap. The guide renews itself when something is published.
+  - **Agent manifest.** The agent manifest (ARD) now answers "not found", which is correct, because the site has no agent tools to declare. PageSpeed then marks the check as "not applicable" instead of failing it.
+- **Release notes page.** There's a "Release notes" link at the top of Tools → LMG Page Speed, and a one-time notice after each update.
 
-What it does:
-- **Cache warm-up.** Every 10 minutes it opens 20 pages that may not be cached yet: the front page each time, then the most recently changed pages, then the rest in rotation (translations included). A page that isn't cached took 1.1–1.7 s to start loading on .travel (measured 9 Dec). A cached page takes 0.1–0.4 s. It skips a run when the server is busy. The settings page shows the share of pages that were already fast, and it should rise over the first days.
-- **Right image first.** The logo and the images in the sidebar and footer (the Bottiglia wine ad, for example) are no longer preloaded with "load first" priority. The ad is now lazy-loaded.
-- **No Noto Serif web font.** Only the Brevo newsletter form asked for it, and it was loaded from Google by a script. The form now uses the site's own font.
-- **Mobile menu printed once.** Kadence prints the main menu twice (desktop and mobile). The mobile copy is held back in a template until the visitor touches the page or opens the menu. On a phone, the page's elements at load went from 1,969 to 1,432 on the .travel front page, and from 1,827 to 1,290 on an article.
-- **Lazy YouTube pictures.** YouTube preview images load when the visitor scrolls near them, not when the page opens.
-- **Sizes for .dk images (.travel only).** Article images hot-linked from www.traveltalk.dk had no width, height or smaller versions. Each one is measured once, 25 at a time in the background. Pages then get width/height, so text no longer jumps, and the 768/1024/1536 px .dk versions for phones.
+### What you do differently
+- Nothing. To see the new file, click "See llms.txt" at the top of Tools → LMG Page Speed. To switch the agent files off, untick "Files for AI agents" there.
 
-The changes reach each page when its cache renews, within a day. On save, the front page is refreshed straight away. It does not purge the whole site.
+### Good to know
+- The "Agentic Browsing" section is experimental in PageSpeed. It doesn't change the performance score or Google rankings.
+- robots.txt and access for search engines and AI crawlers are not touched.
+- Tested in a local WordPress: llms.txt passes the same rules PageSpeed checks (a title, links, enough text), and the manifest answers "not found". Not yet checked in PageSpeed itself on the live site.
 
-Tested:
-- The HTML pass ran on saved live .travel pages (front page, German and English articles).
-- In Chrome at phone size: the mobile menu opens, all 170 items are there, and submenus open. This was tested both before and after the theme script loads, with no console errors.
-- Local WordPress 6.9: activation, settings save, warm-up run, .dk image measuring (logic checked on .travel images, because .dk can't be reached from the build machine), and deactivation clears the schedules.
+### Older content
+- Applies automatically from installation on. The llms.txt guide is built from what is already published.
 
-Not tested: on the live server itself. That includes whether the warm-up can go straight to the server or has to use the normal address (it falls back by itself), and real PageSpeed scores.
+## 1.0.0 (10 December 2026)
 
-Turn off: untick a fix in Tools → LMG Page Speed, or open any page with `?lmgps_off=1` to compare.
+### New
+- **Cache warm-up.** Every 10 minutes the plugin opens 20 pages that may not be in the page cache yet, so visitors and Google get the fast cached page. It goes in this order: the front page every time, then the most recently changed pages, then all the rest in rotation, translations included. It skips a run when the server is busy.
+- **Right image first.** The logo and the pictures in the sidebar and footer (the wine ad, for example) are no longer loaded ahead of everything else.
+- **No Noto Serif web font.** Only the newsletter form used this extra Google font. The form now uses the site's own font.
+- **Mobile menu printed once.** The second, mobile copy of the main menu is held back until the visitor touches the page or opens the menu. A page on a phone starts with about a third fewer elements.
+- **Lazy YouTube pictures.** YouTube preview pictures load when the visitor scrolls near them.
+- **Sizes for .dk images (on traveltalk.travel).** Pictures that come from traveltalk.dk get their width and height, so text no longer jumps while they load. Phones get the smaller .dk versions. Each picture is measured once in the background.
+
+### What you do differently
+- Nothing. Settings are under Tools → LMG Page Speed, and each fix can be switched off there. To compare, open any page with `?lmgps_off=1` at the end of the address.
+
+### Good to know
+- Installing or updating the plugin empties the page cache (LiteSpeed does this on its own). Pages are slower for a day or so until the warm-up has refilled them, and PageSpeed scores drop for that time.
+- Tested on saved copies of live .travel pages and in Chrome at phone size: the menu and its submenus work. The plugin was also tested in a local WordPress.
+- PageSpeed scores move 6 to 16 points between two runs of the same page. Judge a change on several runs, not one.
+
+### Older content
+- Applies automatically to every page as its cache renews, within a day. Nothing in posts or translations is changed.
