@@ -1,4 +1,19 @@
-# LMG Rejsebygger – release notes
+# LMG BuildTrip – release notes
+
+## 1.1.0 – 10 December 2026
+
+### New
+- **New name: LMG BuildTrip** (formerly LMG Rejsebygger). English, so it fits every site. The wp-admin menu is now called **BuildTrip**. Readers on traveltalk.dk still see Danish words ("Hvem kan levere din rejse?", "Byg din rejse").
+
+### What you do differently
+- If you already installed LMG Rejsebygger 1.0.0: go to Plugins, deactivate and delete **LMG Rejsebygger**, then upload **LMG BuildTrip**. Providers, checks, settings and clicks are kept.
+- Everything in the 1.0.0 notes below now lives under **BuildTrip** in the left menu instead of "Travel builder".
+
+### Good to know
+- Nothing else changed from 1.0.0.
+
+### Older content
+Not affected. Data made by LMG Rejsebygger 1.0.0 is used as it is.
 
 ## 1.0.0 – 10 December 2026
 
