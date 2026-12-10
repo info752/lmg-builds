@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -750,6 +750,18 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com"
+   ]
+  },
+  "lmg-rejsebygger/lmg-rejsebygger.php": {
+   "name": "LMG Rejsebygger",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-rejsebygger/lmg-rejsebygger-1.0.0.zip",
+   "sha256": "aa309cc8b8c356d29b475a0e5020da949ef6f377a1137d43f63c28b0f72b2dc1",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-rejsebygger/RELEASE-NOTES.md",
+   "summary": "New: \"Hvem kan levere din rejse?\" front-page box and the travel builder page (destination + how to travel -> providers, add-ons, trip plan as PDF/email, clicks per provider). Provider list + 241 proposals to check under Travel builder. First install is a zip upload.",
+   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit c1242f4",
+   "sites": [
+    "traveltalk.dk"
    ]
   }
  }
