@@ -763,6 +763,18 @@
    "sites": [
     "traveltalk.dk"
    ]
+  },
+  "lmg-page-speed/lmg-page-speed.php": {
+   "name": "LMG Page Speed",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.0.0.zip",
+   "sha256": "37552bfd545598dc0302d59aa951a2074047fd994d53d6318bbdc57e5154c9eb",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-page-speed/RELEASE-NOTES.md",
+   "summary": "New: faster pages. Cache warm-up for cold pages and translations, logo/sidebar ad no longer 'load first', no extra Noto Serif font, mobile menu held back until used, lazy YouTube pictures, sizes for .dk images on .travel. Tools → LMG Page Speed. First install is a zip upload.",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel"
+   ]
   }
  }
 }
