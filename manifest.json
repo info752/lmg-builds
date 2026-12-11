@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.27.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.0.zip",
-   "sha256": "5eb33737a3d90dcede4d57e678fe934d33f0cfe13059937f61b5f59c13fda7a7",
+   "version": "2.27.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.1.zip",
+   "sha256": "17abc06e54448a4ced035914e29c18b3e397d5127d899a5372d82c480d1406d9",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Google search numbers in the SEO step (DataForSEO): searches a month, busiest month, related searches; Set the focus keyword names the numbers; red line and Dashboard notice if DataForSEO stops or the balance is under $10. Includes 2.26.4: Links, bold and italics in \"Good to know\" answers are no longer removed on save (WST traveltalk.travel link); Tone puts safe fixes in by itself on translations and language fixes on originals (Regret undoes); renamed LMG Generator (display only). Includes 2.26.3, 2.26.2, 2.26.1, 2.26.0, 2.25.4.",
-   "built_from": "2.26.4 (live on traveltalk.dk, checked file by file) + new class-lmgt-dfs.php; steps/admin/stamps hooks. Before that: 2.26.3 (PR #36); headfix/boxes FAQ answers keep inline HTML; Tone auto-apply + LMGT_Undo::begin/end; Optimator→Generator strings",
+   "summary": "No more tips that state the obvious: Deepen writes for experienced travellers and always looks for a few real nuggets (length is never the goal), an obvious-advice check before you read new sections, and Brush up removes such tips Generator added earlier, per post or site-wide in daily batches (your own text is never touched). Includes 2.27.0: Google search numbers in the SEO step (DataForSEO), and 2.26.4 and earlier.",
+   "built_from": "2.27.0 (live on traveltalk.dk since 10 Dec, branch claude/generator-2.27.0-dataforseo) + Engines specific_rule/strip_generic, new class-lmgt-brushup.php, Deepen row/goals word count as advice",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
