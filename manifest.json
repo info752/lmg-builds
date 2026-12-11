@@ -6,7 +6,7 @@
    "name": "LMG Generator",
    "version": "2.26.5",
    "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.26.5.zip",
-   "sha256": "0015d8a61a84ba24036161127a05d33d33f32101014c3de5f23068c1d13322bc",
+   "sha256": "0879b780a2c6c6a94e73c29eef5d536f02f7b285f79f1f075fff93d17c9ab806",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
    "summary": "No more tips that state the obvious: Deepen writes for experienced travellers (length is never the goal), an obvious-advice check before you read new sections, and Brush up removes such tips Generator added earlier, per post or site-wide in daily batches (your own text is never touched). Includes 2.26.4 and earlier.",
    "built_from": "2.26.4 (PR #37, live); Engines specific_rule + strip_generic, new class-lmgt-brushup.php, Deepen row/goals word count as advice",

@@ -7,7 +7,7 @@ For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worl
 No more tips that state the obvious, and a brush up for the posts Generator already went through.
 
 ### Changed
-- **Deepen writes for experienced travellers.** New sections leave out advice every traveller already knows (sun cream on a sunny day, mind your bag, compare prices, remember insurance). Useful practical facts about the place stay, and Claude adds a nugget or two where it knows one. Each section opens with its most useful point, and headings name the concrete thing.
+- **Deepen writes for experienced travellers.** New sections leave out advice every traveller already knows (sun cream on a sunny day, mind your bag, compare prices, remember insurance). Useful practical facts about the place stay. Claude always looks for a few nuggets: real, named places or details few other sites mention (a famous bar in Puerto Banús, a little-known museum in Florence), and Content gaps can suggest a "nuggets" section. Each section opens with its most useful point, and headings name the concrete thing.
 - **Length is never the goal.** Section lengths are a ceiling, not a target. Content gaps lists only gaps with something useful to say, and may list none. When the gap check finds nothing, the Deepen step shows ✓ Done, and a pillar under 1,500 words shows the word count as advice instead of a red mark.
 - **Obvious-advice check.** After Claude writes the sections, a second pass removes sentences that state the obvious before you see them. The Deepen panel says how many it removed.
 - The same rule applies to the practical part in Structure, the "Know before you go" questions and Tone's added sentences. Intros put the most concrete fact first.
