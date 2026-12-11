@@ -1,5 +1,25 @@
 # LMG Trends – release notes
 
+## 1.1.0 – 11 December 2026
+
+### New
+- A "Fetch from Google Trends" button under each list on the update page. It gets all the comparisons for that list straight from Google Trends through DataForSEO, with the country, the period and the Travel category already set, and reads them in. No downloads, no picking files.
+- A new column, "Searches a month", shows how many times a month each search term is searched on Google in the country (from Google Ads data). It is shown in wp-admin only, never on the site, and does not change the ranking.
+- The downloaded-files way still works, folded under "Or do it by hand with downloaded files".
+
+### What you do differently
+- Start an update as before, then press "Fetch from Google Trends" under each list, check the ranking and press "Approve and publish".
+- If the page stops before it is done, press the button again: comparisons already read are skipped, so it continues where it stopped. Tick "fetch again" only if you want fresh numbers for all of them.
+
+### Good to know
+- Uses the DataForSEO login already on the site (the one entered under LeisureIntel → Muligheder, also used by the Generator). Without it, the button is not shown and the manual way is used.
+- Cost: about $0.01 per comparison and $0.08 for the monthly searches, so about $0.13 (under 1 kr.) for the 20 destinations.
+- Tested on a local test site with DataForSEO answers built from the real Google Trends files of 11 December; it gave the same ranking as the files (Thailand first, Spanien 100). Not yet tested against DataForSEO itself, so the first press on traveltalk.dk is the real test. If DataForSEO refuses, the message at the top says why.
+- The same days-without-numbers rule as 1.0.5 applies.
+
+### Older content
+- Not affected. Updates already published keep their scores. Scores already read into a draft stay; the button only fetches comparisons that are still missing.
+
 ## 1.0.5 – 11 December 2026
 
 ### New

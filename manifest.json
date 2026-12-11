@@ -767,12 +767,12 @@
   },
   "lmg-trends/lmg-trends.php": {
    "name": "LMG Trends",
-   "version": "1.0.5",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-trends/lmg-trends-1.0.5.zip",
-   "sha256": "312e264a2f1953400ff455b0507c38b728c97ec86309607851b3928991232870",
+   "version": "1.1.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-trends/lmg-trends-1.1.0.zip",
+   "sha256": "d716b3d479b94171006c5a4ffcd1c493016c22e9ef9697dc6af3968459cda387",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-trends/RELEASE-NOTES.md",
-   "summary": "Counts only days where Google has a number for every term (days with gaps are left out). Read the same files again; no new downloads.",
-   "built_from": "info752/github.com-new claude/lmg-trends-1.0.0 5e75ea9",
+   "summary": "Fetch from Google Trends button (DataForSEO, uses the site's existing login): no more downloads. New admin-only column with monthly Google searches.",
+   "built_from": "info752/github.com-new claude/lmg-trends-1.0.0 5978248",
    "sites": [
     "traveltalk.dk"
    ]
