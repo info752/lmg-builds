@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.27.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.1.zip",
-   "sha256": "b108c9fab954da53e2e3d33c9f6a4ce7f774e1df1cb7afc909685e2354c29517",
+   "version": "2.27.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.2.zip",
+   "sha256": "f5272192981aa9c9711158160e7f88ff97eb315400f8c5a141d723f58104edca",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "No more tips that state the obvious: Deepen writes for experienced travellers and always looks for a few real nuggets (length is never the goal), an obvious-advice check before you read new sections, and Brush up removes such tips Generator added earlier, per post or site-wide in daily batches (your own text is never touched). Includes 2.27.0: Google search numbers in the SEO step (DataForSEO), and 2.26.4 and earlier.",
-   "built_from": "2.27.0 (live on traveltalk.dk since 10 Dec, branch claude/generator-2.27.0-dataforseo) + Engines specific_rule/strip_generic, new class-lmgt-brushup.php, Deepen row/goals word count as advice",
+   "summary": "Map: overviews and pillars that describe many places (golf courses, ski resorts, beaches) get a representative set of pins, up to 20, spread by how much the text says about each region (was at most 8 in one area). Includes 2.27.1: no tips that state the obvious, nuggets, Brush up; 2.27.0: DataForSEO search numbers.",
+   "built_from": "2.27.1 (PR #42) + boxes.php map prompt/MAP_MAX",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

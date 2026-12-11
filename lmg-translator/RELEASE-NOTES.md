@@ -2,6 +2,16 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.27.2 – 11 Dec 2026
+
+The map shows as many places as the text is about.
+
+### Changed
+- **More pins where the text covers many places.** An overview or pillar that describes many places (golf courses, ski resorts, beaches, islands across countries) now gets a representative set on the map: about half of them, up to 20, spread over the regions or countries in proportion to how much the text says about each. Before, the map stopped at 8 and kept to one area, so the Golfrejser pillar with 30+ courses showed only a handful. An article about one city still gets 3 to 8 places inside it.
+
+### What you do differently
+- On a page whose map is too thin: open the Map step and propose the map again.
+
 ## 2.27.1 – 11 Dec 2026
 
 No more tips that state the obvious, and a brush up for the posts Generator already went through.
