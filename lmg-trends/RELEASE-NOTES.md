@@ -1,5 +1,23 @@
 # LMG Trends – release notes
 
+## 1.0.3 – 11 December 2026
+
+### New
+- Only travel searches count. The comparison links now open Google Trends with the Travel category ("Rejser") set. Before, a search for "USA" or "Japan" counted news, sport and politics too, so USA came out about four times bigger than Spain. A file downloaded without the Travel category is skipped with a message telling you to download it again from the link.
+- One-day spikes no longer decide the list. For each search term, the 3 highest and 3 lowest days of the 30 are left out before the average is taken. Example from the first update: Portugal had one day at 100 on 14 November (most likely news or football) and otherwise sat around 3; it now ranks on its normal level instead of jumping past Spain.
+
+### What you do differently
+- Download the comparisons again from the links on the update page; files downloaded before 1.0.3 are "Alle kategorier" and are skipped. Then press "Read files" as before.
+- The category is a setting per market (Settings → "Google Trends category number", 67 = Travel). Leave it at 67.
+
+### Good to know
+- The anchor term is treated the same way, so all terms stay on one scale.
+- The method box on the list page can say this in one line if you like (Settings → "Method box text"), for example: "Enkeltdage med usædvanlige udsving, fx nyheder eller sport, tæller ikke med."
+- Tested with the real Google Trends file from 11 December on a local test site. Not yet tested on traveltalk.dk itself.
+
+### Older content
+- Updates already published keep their scores. Drafts get the new calculation when new files are read.
+
 ## 1.0.2 – 11 December 2026
 
 ### New
