@@ -1,5 +1,23 @@
 # LMG BuildTrip – release notes
 
+## 1.2.0 – 11 December 2026
+
+### New
+- **One "Approve all" for the whole Overview.** BuildTrip → Overview is now one list. Tick providers in as many destinations as you like and press **Checked: show ticked to readers** once (buttons at the top and the bottom). **Tick everything** ticks every waiting proposal, and **Approve all N** approves every waiting proposal in one go. Before, each destination had its own button and ticks in other destinations were lost.
+- **Checked list of travel agencies** under BuildTrip → Import, point 3. The 42 agencies checked on 10 December against their own destination pages are bundled. Press **Load the bundled checked list**: each agency's checked destinations are shown to readers at once, with the check date, a better line for readers and the source. 11 ski and golf agencies are new (Nortlander, Højmark Rejser, Slopestar, Danski, OnlineSki, skirejser.dk, Snowtours, NordicGolfers, Bravo Golf, GolfPlaisir, Caddie Golfrejser).
+- **Ving is removed.** Ving does not sell in Denmark (Spies is its Danish brand). On traveltalk.dk it is moved to the bin when 1.2.0 is installed and no import brings it back.
+- **Removed from BuildTrip** list under Import. Moving any provider to the bin puts it on that list, so a later import does not bring it back. **Allow again** undoes that.
+
+### What you do differently
+1. After the update, go to BuildTrip → Import and press **Load the bundled checked list** (keep the box ticked). The message says how many destinations were shown, how many were taken away and which agencies were not changed.
+2. Six agencies on the list have no destinations and are not changed: Abundance Travel, Gislinge Rejser and The Collection (not found), Apollo and Politiken Plus (their sites could not be read), and Ving (removed). Apollo's proposals still wait under Overview.
+3. Destinations that BuildTrip cannot find under Rejsemål are skipped and named in the message. On traveltalk.dk that includes Kenya, Botswana, Rwanda, Senegal, Kap Verde and Finland: those categories exist but sit at the top level, outside Rejsemål. Move them under Afrika and Europa (Posts → Categories → Parent), press the button again, and they appear. Countries with no category at all (for example Estland, Polen, Montenegro, Færøerne) appear once the category is made.
+
+### Good to know
+- "The list is the truth" (ticked by default) means: for the agencies on the list, destinations that were approved earlier but are not on the list are taken away. That matters because all proposals were approved in one go on 10 December. Untick it to only add.
+- Nothing changes for airlines, trains, ferries and the other providers.
+
+
 ## 1.1.0 – 10 December 2026
 
 ### New
