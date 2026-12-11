@@ -1,5 +1,26 @@
 # LMG Trends – release notes
 
+## 1.0.1 – 11 December 2026
+
+### New
+- Lists are easier to work with: under Lists, a row of buttons (Rejsemål, Rejseinteresser, the ski list …) shows one list at a time, with the number of rows on each button. "+ Add a list" opens an empty list.
+- A "Find a row in this list" box hides every row that doesn't match what you type.
+- Each list is now a table: Name, Search term in Google Trends and Our page, with "+ Add a row" and "Remove" on each row.
+- Our page is a search box: type a few letters and pick the page from the list that drops down. Under each row you see which page it points to (title and address), or "No page – shows without a link".
+
+### What you do differently
+- No more page numbers: type in Our page and pick from the list. If the name field is empty, it is filled from the page you pick.
+- To paste many rows at once, open "Edit as text" under the table. It works as before (Name | search term | our page).
+- After "Save lists" you stay on the list you were working on.
+
+### Good to know
+- The search covers published and draft pages and posts, pages first.
+- "Find missing pages" works as before.
+- Tested on a local test site: switching lists, filtering, searching and picking a page, adding and removing rows, editing as text, adding a new list and saving. Not yet tested on traveltalk.dk itself.
+
+### Older content
+- Applies automatically. Your lists, page links, updates and badges stay exactly as they are; only the Lists screen looks different.
+
 ## 1.0.0 – 6 December 2026
 
 ### New
