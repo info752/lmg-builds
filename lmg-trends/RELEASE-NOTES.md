@@ -1,5 +1,20 @@
 # LMG Trends – release notes
 
+## 1.0.4 – 11 December 2026
+
+### New
+- Days without numbers are left out. With the Travel category on, Google shows 0 on days when too few Danes searched for a term to report a figure. Those days are gaps, not real zeros. A day where most of the terms in a file show 0 is now left out, and the message after "Read files" says how many days were left out per file. In the first real file, 14 of 30 days were empty; counted as zeros they made Italy and France look 3.5 times bigger than Spain instead of about 2 times.
+
+### What you do differently
+- Nothing. Read the same files again; no new downloads needed.
+
+### Good to know
+- If fewer than 7 days with numbers are left in a file, all days are used, so a very quiet comparison still gets a score.
+- Tested with the real Travel-category file from 11 December on a local test site. Not yet tested on traveltalk.dk itself.
+
+### Older content
+- Updates already published keep their scores. Drafts get the new calculation when files are read again.
+
 ## 1.0.3 – 11 December 2026
 
 ### New
