@@ -767,12 +767,12 @@
   },
   "lmg-trends/lmg-trends.php": {
    "name": "LMG Trends",
-   "version": "1.0.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-trends/lmg-trends-1.0.0.zip",
-   "sha256": "f39a95b9e25137420ec9e3df2d4b037faa7880a7bc45606ba8c518cd82736cc8",
+   "version": "1.0.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-trends/lmg-trends-1.0.2.zip",
+   "sha256": "e333aa07f7f845c53356bacf2144a55b7d49b1f802286d0af68a03d53ebe59ea",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-trends/RELEASE-NOTES.md",
-   "summary": "New: 'Lige nu' lists of what Danes search for most (Google Trends DK, updated every two weeks), dated Top 10 badges on matching pages, Search Console check and sales lines under LeisureIntel → Trends (Lige nu). Markets are settings (NO, SE, FI, .travel later). First install is a zip upload.",
-   "built_from": "info752/github.com-new claude/lmg-trends-1.0.0 60f50a3",
+   "summary": "Lists screen: one list at a time with buttons, a row filter, and a page search box (type and pick) instead of page numbers; list settings folded away (1.0.2). Lists, updates and badges unchanged.",
+   "built_from": "info752/github.com-new claude/lmg-trends-1.0.0 28fbfee",
    "sites": [
     "traveltalk.dk"
    ]
