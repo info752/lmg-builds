@@ -1,5 +1,19 @@
 # LMG BuildTrip – release notes
 
+## 1.2.1 – 11 December 2026
+
+### New
+- **The Import page says which site its bundled lists are for.** On traveltalk.travel: the English, international list (international airlines, rail, ferries, cruise lines and international and Nordic incoming agencies). On traveltalk.dk: the Danish list, the Danish route proposals and the 42 checked Danish agencies.
+
+### What you do differently
+- Nothing. On traveltalk.travel, "Load the bundled proposals" is replaced by a file upload, because there are no bundled proposals for that site yet (the button loaded nothing there).
+
+### Good to know
+- Which set loads follows the reader language under BuildTrip → Settings. Leave it on Automatic: Danish on traveltalk.dk, English on traveltalk.travel.
+
+### Older content
+Not affected. Providers already loaded stay as they are.
+
 ## 1.2.0 – 11 December 2026
 
 ### New
