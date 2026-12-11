@@ -1,5 +1,20 @@
 # LMG Trends – release notes
 
+## 1.0.5 – 11 December 2026
+
+### New
+- Stricter about days without numbers. 1.0.4 left out a day only when most terms showed 0. Gunnar's next files showed days where Spain (the anchor) was 0 while Thailand or Norway had a rough number, and those days pushed the other countries too high (Thailand came out 5.6 times Spain instead of 4.5). Now a day counts only when every term in the file has a number. If fewer than 7 such days are left, the days where the anchor has a number are used instead.
+
+### What you do differently
+- Nothing. Read the same files again; no new downloads needed.
+
+### Good to know
+- With the files from 11 December this leaves about 15 of 30 days per file, which is the part of the month where Google reports travel searches day by day.
+- Tested with the four real Travel-category files from 11 December on a local test site. Not yet tested on traveltalk.dk itself.
+
+### Older content
+- Updates already published keep their scores. Drafts get the new calculation when files are read again.
+
 ## 1.0.4 – 11 December 2026
 
 ### New
