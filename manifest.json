@@ -66,12 +66,12 @@
   },
   "name:LMG Match": {
    "name": "LMG Match",
-   "version": "0.3.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-match/lmg-match-0.3.1.zip",
-   "sha256": "aea053dd5c524bd2108cf4ce66cee5e07aa13f5c04d8450ea78b15df1fb76280",
+   "version": "0.4.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-match/lmg-match-0.4.0.zip",
+   "sha256": "25b63ba2c38a53848c497b96e420d4d841937734e363b80edbf370bbdbde80bc",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-match/RELEASE-NOTES.md",
-   "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
-   "built_from": "github.com-new d918332",
+   "summary": "Golf-finder on the Golfrejser pillar and a new ski-finder (6 questions each, our own posts as answers), \"Få dine forslag på mail\", print as PDF.",
+   "built_from": "live 0.3.1 + github.com-new claude/lmg-match-0.4.0",
    "sites": [
     "traveltalk.dk"
    ]
