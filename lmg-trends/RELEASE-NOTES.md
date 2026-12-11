@@ -1,5 +1,26 @@
 # LMG Trends – release notes
 
+## 1.2.0 – 11 December 2026
+
+### New
+- Interests and ski lists are now ranked by how many times Danes searched on Google last month, a real number instead of the Google Trends index. Google Trends could not measure small words such as "golfrejse" or "vinrejse" (they came out as 0) and counted the Safari browser as safari trips. Destinations still use Google Trends, which works well for country names.
+- One row can have several search words, separated by commas, for example "golfrejser, golfrejse, golfferie". Their searches are added up. Hover over the number in "Searches a month" to see each word's share.
+- Each list has a new setting, "Ranked by", under List settings: Automatic (destinations by Google Trends, interests and ski by Google searches), Google Trends, or Google searches.
+- On the update page, interest and ski lists get a "Fetch Google searches" button instead of the Google Trends comparisons.
+
+### What you do differently
+- Under Lists, replace the search words of Rejseinteresser and Skirejsemål with the forms people type (the text to paste comes with this release). Then press "Fetch Google searches" under those two lists on the update page.
+- Suggested change in Settings → "Source line": "Google Trends og Googles søgetal, {country}, {period}. Traveltalks egen beregning." And a line for the method box: "Rejseinteresser og skirejsemål rangeres efter antal søgninger på Google den seneste måned."
+
+### Good to know
+- "Last month" is the last full month Google reports, so in mid-December it is November. The message after fetching names the month.
+- Cost: about $0.08 per list.
+- Tested on a local test site with made-up DataForSEO answers. The search numbers themselves were not checked against real data; the first real fetch on traveltalk.dk shows them.
+- The search words are a first suggestion. If a row looks too low, add the form people use (for example "skirejser østrig").
+
+### Older content
+- Not affected. Published updates keep their scores. Scores already in a draft stay until you fetch again.
+
 ## 1.1.0 – 11 December 2026
 
 ### New
