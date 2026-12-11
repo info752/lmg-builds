@@ -767,12 +767,12 @@
   },
   "lmg-trends/lmg-trends.php": {
    "name": "LMG Trends",
-   "version": "1.0.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-trends/lmg-trends-1.0.1.zip",
-   "sha256": "c553f6a3ba1a6ced06dff74bf34d8d5a5099a123a8ff7c3ab6d015233c5a4063",
+   "version": "1.0.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-trends/lmg-trends-1.0.2.zip",
+   "sha256": "e333aa07f7f845c53356bacf2144a55b7d49b1f802286d0af68a03d53ebe59ea",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-trends/RELEASE-NOTES.md",
-   "summary": "Lists screen: one list at a time with buttons, a row filter, and a page search box (type and pick) instead of page numbers. Lists, updates and badges unchanged.",
-   "built_from": "info752/github.com-new claude/lmg-trends-1.0.0 e49c790",
+   "summary": "Lists screen: one list at a time with buttons, a row filter, and a page search box (type and pick) instead of page numbers; list settings folded away (1.0.2). Lists, updates and badges unchanged.",
+   "built_from": "info752/github.com-new claude/lmg-trends-1.0.0 28fbfee",
    "sites": [
     "traveltalk.dk"
    ]

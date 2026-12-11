@@ -1,5 +1,20 @@
 # LMG Trends – release notes
 
+## 1.0.2 – 11 December 2026
+
+### New
+- Under Lists, each list's settings (title, phrase in badges, anchor term, kind) are folded away under "List settings", so they can't be changed by mistake while you work on the rows.
+- Page titles under each row show dashes and quotes properly instead of codes such as "&#8211;".
+
+### What you do differently
+- To rename a list or change its kind or anchor term, click "List settings" above its rows. For a new list ("+ Add a list") the settings are open from the start.
+
+### Good to know
+- Nothing else changed. Tested on a local test site; not yet tested on traveltalk.dk itself.
+
+### Older content
+- Not affected. Lists, updates and badges stay as they are.
+
 ## 1.0.1 – 11 December 2026
 
 ### New
