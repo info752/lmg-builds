@@ -2,6 +2,40 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.27.1 – 11 Dec 2026
+
+No more tips that state the obvious, and a brush up for the posts Generator already went through.
+
+### Changed
+- **Deepen writes for experienced travellers.** New sections leave out advice every traveller already knows (sun cream on a sunny day, mind your bag, compare prices, remember insurance). Useful practical facts about the place stay. Claude always looks for a few nuggets: real, named places or details few other sites mention (a famous bar in Puerto Banús, a little-known museum in Florence), and Content gaps can suggest a "nuggets" section. Each section opens with its most useful point, and headings name the concrete thing.
+- **Length is never the goal.** Section lengths are a ceiling, not a target. Content gaps lists only gaps with something useful to say, and may list none. When the gap check finds nothing, the Deepen step shows ✓ Done, and a pillar under 1,500 words shows the word count as advice instead of a red mark.
+- **Obvious-advice check.** After Claude writes the sections, a second pass removes sentences that state the obvious before you see them. The Deepen panel says how many it removed.
+- The same rule applies to the practical part in Structure, the "Know before you go" questions and Tone's added sentences. Intros put the most concrete fact first.
+
+### New
+- **Brush up old tips** (button in the Deepen step) finds such tips that Generator added to a post earlier. You tick and remove them; Regret puts them back, and translations are made again from the cleaned text.
+- **Generator → Brush up** does the same for the whole site in daily batches (20 posts a day by default; Start, Pause, Run 5 posts now). Where Generator can tell its own text from yours, it removes the tips by itself. Your own text is never touched: sentences already in a version saved before Generator first worked on the post are never offered. When no such version is saved, the post waits for you in its Deepen step with nothing ticked. Brush up never deletes text or versions: it removes only Generator's own sentences, every change is a new revision, and the first version from before Generator is kept as a copy on the post, so the protection holds even when WordPress prunes old revisions.
+
+### What you do differently
+- On traveltalk.dk: open Generator → Brush up, press **Run 5 posts now** and look at the result, then **Start daily brush up**. Pause it during a Google core or spam update.
+
+## 2.27.0 – 10 Dec 2026
+
+Google search numbers in the SEO step, straight from Google's own figures (via DataForSEO).
+
+### New
+- **Check search numbers** (SEO step). For the focus keyword and any extra keywords: searches a month in the post's market (Danish = Denmark, English = United Kingdom), the busiest month, and whether many advertisers compete. Below that, **People also search for**: related searches with their numbers. Advice only. Generator never puts a keyword into Rank Math for you.
+- **Set the focus keyword** now says how often Claude's pick is searched, and names a related search that is searched much more, if there is one.
+- **Suggest extra keywords** puts the most searched first.
+- Numbers are kept 30 days per keyword, so looking again costs nothing. One check costs about $0.10.
+
+### No silent drop-out
+- If DataForSEO does not answer, the SEO step says so in red, with the reason.
+- Once a day the login and balance are checked. A refused or missing login, or less than $10 left, shows a notice on the Dashboard and on Generator's screens.
+
+### Setup
+- Uses the DataForSEO login already saved for LeisureIntel / LMG Positions on the site (`li_dataforseo_login`). Sites without one simply show no numbers.
+
 ## 2.26.4 – 9 Dec 2026
 
 Links in a "Good to know" answer stay, Tone fixes on translations go in without review, and the plugin is now called Generator.

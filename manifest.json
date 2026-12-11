@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.26.4",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.26.4.zip",
-   "sha256": "0b6a8f8d26e1880f1d59a1bbed5cb8056fb7b2a2e0d71c05c516b8f526517f99",
+   "version": "2.27.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.1.zip",
+   "sha256": "b108c9fab954da53e2e3d33c9f6a4ce7f774e1df1cb7afc909685e2354c29517",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Links, bold and italics in \"Good to know\" answers are no longer removed on save (WST traveltalk.travel link); Tone puts safe fixes in by itself on translations and language fixes on originals (Regret undoes); renamed LMG Generator (display only). Includes 2.26.3, 2.26.2, 2.26.1, 2.26.0, 2.25.4.",
-   "built_from": "2.26.3 (PR #36); headfix/boxes FAQ answers keep inline HTML; Tone auto-apply + LMGT_Undo::begin/end; Optimator→Generator strings",
+   "summary": "No more tips that state the obvious: Deepen writes for experienced travellers and always looks for a few real nuggets (length is never the goal), an obvious-advice check before you read new sections, and Brush up removes such tips Generator added earlier, per post or site-wide in daily batches (your own text is never touched). Includes 2.27.0: Google search numbers in the SEO step (DataForSEO), and 2.26.4 and earlier.",
+   "built_from": "2.27.0 (live on traveltalk.dk since 10 Dec, branch claude/generator-2.27.0-dataforseo) + Engines specific_rule/strip_generic, new class-lmgt-brushup.php, Deepen row/goals word count as advice",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
