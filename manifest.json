@@ -767,12 +767,12 @@
   },
   "lmg-trends/lmg-trends.php": {
    "name": "LMG Trends",
-   "version": "1.1.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-trends/lmg-trends-1.1.0.zip",
-   "sha256": "d716b3d479b94171006c5a4ffcd1c493016c22e9ef9697dc6af3968459cda387",
+   "version": "1.2.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-trends/lmg-trends-1.2.0.zip",
+   "sha256": "70075e568fe993778eeb9e7f1dcaa383ea48b8bd91baaafe5182af47cb1e0add",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-trends/RELEASE-NOTES.md",
-   "summary": "Fetch from Google Trends button (DataForSEO, uses the site's existing login): no more downloads. New admin-only column with monthly Google searches.",
-   "built_from": "info752/github.com-new claude/lmg-trends-1.0.0 5978248",
+   "summary": "Interests and ski lists ranked by last month's Google searches (several search words per row add up); destinations stay on Google Trends.",
+   "built_from": "info752/github.com-new claude/lmg-trends-1.0.0 f16629b",
    "sites": [
     "traveltalk.dk"
    ]
