@@ -4,13 +4,22 @@ For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worl
 
 ## 2.27.2 – 11 Dec 2026
 
-The map shows as many places as the text is about.
+From the Golfrejser pillar: Generator alone gave Rank Math 80, and three fixes by hand took it to 89. Generator now makes those fixes itself, and the map and fact box follow the whole subject.
 
 ### Changed
-- **More pins where the text covers many places.** An overview or pillar that describes many places (golf courses, ski resorts, beaches, islands across countries) now gets a representative set on the map: about half of them, up to 20, spread over the regions or countries in proportion to how much the text says about each. Before, the map stopped at 8 and kept to one area, so the Golfrejser pillar with 30+ courses showed only a handful. An article about one city still gets 3 to 8 places inside it.
+- **More pins where the text covers many places.** An overview or pillar that describes many places (golf courses, ski resorts, beaches, islands across countries) gets a representative set on the map: about half of them, up to 20, spread over the regions or countries in proportion to how much the text says about each. Before, the map stopped at 8 in one area. An article about one city still gets 3 to 8 places inside it.
+- **Fact box and meta description keep to the page's scope.** On a hub or pillar, they give the overview (destinations, seasons, regions, price levels) and never a detail about one course, hotel or place inside it, like the Old Course ballot on Golfrejser.
+- **Links proposes at least one external link** when the text has none. The official site of a place the text describes, or its tourist board, counts.
+
+### New
+- **Bring the score up** (SEO step) fixes three things Rank Math checks that Generator did not:
+  - **External link:** when the text has none, it adds one line at the end linking to the same article on the sister site (traveltalk.travel from .dk, .dk from .travel).
+  - **Main keyword used once:** a pillar keeps its main keyword. Other pages that have it as their main keyword get a more specific one ("golfrejser til Portugal"), and the old one stays as an extra keyword there.
+  - **Extra keywords:** up to four that the text already uses go into Rank Math after the main keyword.
+  - Regret in the SEO step puts it all back, also on the other pages.
 
 ### What you do differently
-- On a page whose map is too thin: open the Map step and propose the map again.
+- On Golfrejser: propose the map and the fact box again, then press Bring the score up and Update.
 
 ## 2.27.1 – 11 Dec 2026
 
