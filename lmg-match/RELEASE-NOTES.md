@@ -2,6 +2,30 @@
 
 For editors and reviewers on traveltalk.dk. Newest first.
 
+## 0.4.0 – 11 Dec 2026
+
+**New**
+- **Golf-finder: "Hvilken golfbane passer til dig?"** Six questions (when, how far, kind of course, what else, your game, budget). The answer is 5 of our own golf posts, with a picture and a "Matcher: …" line on each. Built from 46 published golf posts on traveltalk.dk, mapped by hand; every answer option is backed by at least 3 posts, and no combination of answers gives an empty result (all 17,820 tried).
+- **Ski-finder: "Hvilket skisted passer til dig?"** Replaces the old general ski set with skier questions (who is going, how good, what matters most, how you travel, when, budget). 73 ski posts mapped by hand; all 8,100 combinations give results. Same set name, so the box already on the ski hub (Skiferie i hele verden) and the pop-up on ski posts upgrade by themselves.
+- **"Få dine forslag på mail".** Under the results the reader can type an e-mail and get the list sent, with links and pictures. A tick box (off by default) also signs them up for the newsletter through LMG Brevo Bridge, tagged golf or ski. Without the tick the address is used for this one mail only and not stored.
+- **"Gem eller udskriv som PDF"** prints just the results.
+- **The finder sits on the Golfrejser pillar by itself**, after the intro and before the first heading. Settings → LMG Match pop-up → "Finders on pages" (one line per page: `44487 = traveltalk-golfrejser`). No page text is changed.
+- **Golf and ski posts get their own pop-up** ("Find din golfbane" / "Find dit skisted") instead of the country set.
+
+**Fixed**
+- The newsletter form under results said "Tak. Tjek din indbakke" but sent the address nowhere. It now really signs up through LMG Brevo Bridge.
+
+**What you do differently**
+- After the update: LiteSpeed Cache → Toolbox → Purge → Purge All.
+- Open traveltalk.dk/rejseinteresser/golfrejser/ and take the golf-finder once; send the result to your own mail to see that mail goes out from the site.
+- Nothing to do on the ski hub.
+
+**Good to know**
+- Walked through in a local WordPress: every question, Back, Skip, results, wrong e-mail, send with and without the newsletter tick (mail and Brevo log checked), print, Try again, the pop-up on a golf post and a ski post, no pop-up on the pillar itself, phone width.
+- Pictures come from the posts' own featured images.
+- Some golf posts sit outside the Golfrejser category (Golfrejser i Tyskland, Golf i Vietnam, Golfferie i Østrig, Island, Boracay, Mallorca); the finder uses them anyway.
+- traveltalk.travel comes next: the screen words can now be set per set, so an English set is configuration.
+
 ## 0.3.1 – 1 Nov 2026
 
 **New**
