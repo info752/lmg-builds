@@ -754,12 +754,12 @@
   },
   "lmg-buildtrip/lmg-buildtrip.php": {
    "name": "LMG BuildTrip",
-   "version": "1.1.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.1.0.zip",
-   "sha256": "f87682c6fc07bb9a11c032ff856330eab22ad6022ee3b89c21a0bcbf1157c32c",
+   "version": "1.2.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.2.0.zip",
+   "sha256": "3bff991d42246dc16bae9587922037fc94f87e50bf6262e93ddf20e6715fb7fb",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-buildtrip/RELEASE-NOTES.md",
-   "summary": "New (formerly LMG Rejsebygger): \"Hvem kan levere din rejse?\" front-page box and the BuildTrip page (destination + how to travel -> providers, add-ons, trip plan as PDF/email, clicks per provider). First install is a zip upload.",
-   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit 515568c",
+   "summary": "One \"Approve all\" for the whole Overview (ticks in every destination saved together), import of the checked travel agencies list (42 agencies, 11 new ski/golf agencies), Ving removed (does not sell in Denmark).",
+   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit ac06fc8",
    "sites": [
     "traveltalk.dk"
    ]
