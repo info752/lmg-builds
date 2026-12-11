@@ -14,7 +14,7 @@ No more tips that state the obvious, and a brush up for the posts Generator alre
 
 ### New
 - **Brush up old tips** (button in the Deepen step) finds such tips that Generator added to a post earlier. You tick and remove them; Regret puts them back, and translations are made again from the cleaned text.
-- **Generator → Brush up** does the same for the whole site in daily batches (20 posts a day by default; Start, Pause, Run 5 posts now). Where Generator can tell its own text from yours, it removes the tips by itself. Your own text is never touched: sentences already in a version saved before Generator first worked on the post are never offered. When no such version is saved, the post waits for you in its Deepen step with nothing ticked.
+- **Generator → Brush up** does the same for the whole site in daily batches (20 posts a day by default; Start, Pause, Run 5 posts now). Where Generator can tell its own text from yours, it removes the tips by itself. Your own text is never touched: sentences already in a version saved before Generator first worked on the post are never offered. When no such version is saved, the post waits for you in its Deepen step with nothing ticked. Brush up never deletes text or versions: it removes only Generator's own sentences, every change is a new revision, and the first version from before Generator is kept as a copy on the post, so the protection holds even when WordPress prunes old revisions.
 
 ### What you do differently
 - On traveltalk.dk: open Generator → Brush up, press **Run 5 posts now** and look at the result, then **Start daily brush up**. Pause it during a Google core or spam update.
