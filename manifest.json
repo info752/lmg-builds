@@ -754,14 +754,15 @@
   },
   "lmg-buildtrip/lmg-buildtrip.php": {
    "name": "LMG BuildTrip",
-   "version": "1.2.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.2.0.zip",
-   "sha256": "3bff991d42246dc16bae9587922037fc94f87e50bf6262e93ddf20e6715fb7fb",
+   "version": "1.2.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.2.1.zip",
+   "sha256": "73ecd7c4b87d3425ece588805fb829ace2dd3742015145bb4a55bb3bb3b3f794",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-buildtrip/RELEASE-NOTES.md",
-   "summary": "One \"Approve all\" for the whole Overview (ticks in every destination saved together), import of the checked travel agencies list (42 agencies, 11 new ski/golf agencies), Ving removed (does not sell in Denmark).",
-   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit ac06fc8",
+   "summary": "Import page says which site the bundled lists are for (.dk Danish lists, .travel international list); no empty proposals button on .travel. Includes 1.2.0: one Approve all on Overview, checked Danish agencies list, Ving removed on .dk.",
+   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit ca0998f",
    "sites": [
-    "traveltalk.dk"
+    "traveltalk.dk",
+    "traveltalk.travel"
    ]
   },
   "lmg-trends/lmg-trends.php": {
