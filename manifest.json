@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-11",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
-   "name": "LMG Translator",
-   "version": "2.24.7",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.24.7.zip",
-   "sha256": "6c811a9ac7ff7252998eb535ba0be7e9b84962b9fdffad3d87495572ce3c3545",
+   "name": "LMG Generator",
+   "version": "2.27.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.2.zip",
+   "sha256": "f48fb55261bd9b64c4d3cbdc75056a211e410477c9c501627c7a52c8673c01b8",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Links step shows what Translator added and when: a record of every link put in (links out and links in), \"Added by Translator: N links, last on [date]\" with Show list, grey \"added by Translator\" tags in Show the links, and the two-click flow spelled out.",
-   "built_from": "2.24.6 (lmg-builds)",
+   "summary": "Rank Math 89 without hand work: Bring the score up adds an external link to the sister-site article, gives the pillar its main keyword (other pages get a more specific one) and adds extra keywords; fact box and meta keep to the page scope; Links proposes an external link; maps on pillars get up to 20 representative pins. Includes 2.27.1 and 2.27.0.",
+   "built_from": "2.27.1 (PR #42) + boxes map/facts scope, steps meta scope + links external, new class-lmgt-seoboost.php",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -66,12 +66,12 @@
   },
   "name:LMG Match": {
    "name": "LMG Match",
-   "version": "0.3.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-match/lmg-match-0.3.1.zip",
-   "sha256": "aea053dd5c524bd2108cf4ce66cee5e07aa13f5c04d8450ea78b15df1fb76280",
+   "version": "0.4.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-match/lmg-match-0.4.0.zip",
+   "sha256": "25b63ba2c38a53848c497b96e420d4d841937734e363b80edbf370bbdbde80bc",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-match/RELEASE-NOTES.md",
-   "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
-   "built_from": "github.com-new d918332",
+   "summary": "Golf-finder on the Golfrejser pillar and a new ski-finder (6 questions each, our own posts as answers), \"Få dine forslag på mail\", print as PDF.",
+   "built_from": "live 0.3.1 + github.com-new claude/lmg-match-0.4.0",
    "sites": [
     "traveltalk.dk"
    ]
@@ -180,18 +180,14 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.7.3",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.7.3.zip",
-   "sha256": "d23bb2eb250209e8d2199f58b2d8916e86518304374d33e4099a57c7062197d7",
+   "version": "3.8.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.8.0.zip",
+   "sha256": "5562ae1e744a321e030707f9a194befecdef190ac739c499ed43b5cab899c51b",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "Admin in English on every site; new Output language (10 languages) and Site profile settings; no traveltalk.dk defaults on other sites; keeps complete suggestions when a reply is cut off. Built on 3.7.2.",
-   "built_from": "lmg-builds leisureintel-3.7.2.zip + 3.7.3 changes",
+   "summary": "New LeisureIntel → Backlinks insight reading LMG Backlinks data: linking sites, new/lost, dead-page links, by section, link magnets, weekly alert. Read-only; the work stays in LMG Backlinks.",
+   "built_from": "live traveltalk.dk copy (identical to lmg-builds 3.7.3) + 3.8.0 changes",
    "sites": [
-    "traveltalk.dk",
-    "traveltalk.travel",
-    "winetalk.dk",
-    "worldsporttalk.com",
-    "think-smarter.net"
+    "traveltalk.dk"
    ]
   },
   "lmg-ga4-key/lmg-ga4-key.php": {
@@ -429,12 +425,12 @@
   },
   "name:LMG Publishing Stats": {
    "name": "LMG Publishing Stats",
-   "version": "1.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-publishing-stats/lmg-publishing-stats-1.1.zip",
-   "sha256": "31bd6953e557e0bda1c29855c6274cb4d5d54d0096125f0a82fedd0793ab9393",
+   "version": "1.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-publishing-stats/lmg-publishing-stats-1.2.zip",
+   "sha256": "c5c3563575044ee1cf30cf084024d608e96114fd7fc283eddabc698f73bce90f",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-publishing-stats/RELEASE-NOTES.md",
-   "summary": "Publishing Overview counts LMG Translator translations (with languages), not only articles.",
-   "built_from": "github.com-new 0c2dbd6",
+   "summary": "Publishing Overview also shows translations that arrived in the last 7 days but are not published yet (all languages), so daily arrivals from .dk are visible.",
+   "built_from": "1.1 + arrivals line (8 Dec 2026)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -588,18 +584,16 @@
   },
   "name:TT Front Hero": {
    "name": "TT Front Hero",
-   "version": "1.5.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.5.1.zip",
-   "sha256": "cb28486b989b6310c42af8372c62d427dee914b2c478639500fa51e1b7d2a209",
+   "version": "1.6.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.6.3.zip",
+   "sha256": "a38490dceb97be5182a9c04fe01545e68fc77002ad70ffe1d2a55e036032cab8",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
-   "summary": "Slider headline + category links exactly like the article hero (40/28px); 44px tap targets; article heroes untouched (26 Nov 2026).",
-   "built_from": "github.com-new aed397e",
+   "summary": "Slider line \"Din næste rejse til [sted]\" / \"Your next trip to [place]\", plain text (9 Dec 2026).",
+   "built_from": "github.com-new 923a9d1",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
-    "winetalk.dk",
-    "worldsporttalk.com",
-    "think-smarter.net"
+    "worldsporttalk.com"
    ]
   },
   "name:TT Nordic hreflang": {
@@ -739,6 +733,33 @@
    "sha256": "702fc779d60acded61b6eae7f3e08009c82f853ff05776a678f105472f42ad21",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-backlinks/RELEASE-NOTES.md",
    "summary": "New: simple backlinks monitor (LMG SEO → Backlinks). Lists sites that link to us from visits, Search Console imports and a daily link check; shows new, lost and links landing on our 404s, grouped by section. First install is a zip upload.",
+   "sites": [
+    "traveltalk.dk"
+   ]
+  },
+  "lmg-menu-langs/lmg-menu-langs.php": {
+   "name": "LMG Menu Languages",
+   "version": "1.1.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-menu-langs/lmg-menu-langs-1.1.1.zip",
+   "sha256": "ab5ebbae9d549d8c941edfbc596c69ff8ab9f087b47352169b83762eff57f0ee",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-menu-langs/RELEASE-NOTES.md",
+   "summary": "Continent rows no longer show language codes, so dropdown arrows line up; countries keep their codes.",
+   "built_from": "github.com-new 8cd7203",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com"
+   ]
+  },
+  "lmg-buildtrip/lmg-buildtrip.php": {
+   "name": "LMG BuildTrip",
+   "version": "1.2.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.2.0.zip",
+   "sha256": "3bff991d42246dc16bae9587922037fc94f87e50bf6262e93ddf20e6715fb7fb",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-buildtrip/RELEASE-NOTES.md",
+   "summary": "One \"Approve all\" for the whole Overview (ticks in every destination saved together), import of the checked travel agencies list (42 agencies, 11 new ski/golf agencies), Ving removed (does not sell in Denmark).",
+   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit ac06fc8",
    "sites": [
     "traveltalk.dk"
    ]

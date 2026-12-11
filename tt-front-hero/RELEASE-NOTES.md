@@ -1,5 +1,115 @@
 # TT Front Hero – release notes
 
+## 1.6.3 – 9 December 2026
+
+**New**
+- The line over each slide title now names the place: "Din næste rejse til Japan" on traveltalk.dk, "Your next trip to Saudi Arabia" on traveltalk.travel and worldsporttalk.com. It replaces "Verden er vores legeplads" / "The world is our playground" from 1.6.2.
+- The place comes from, in this order: the slide's hero tail without "i"/"på" ("i Japan" becomes "Japan"), the slide's destination category (Rejsemål tree on traveltalk.dk), or the post title when it is a short place name such as "Saudi Arabia". When none fits, the line simply reads "Din næste rejse" / "Your next trip".
+- Still plain text, not a heading.
+
+**What you do differently**
+- Nothing. Update from the list and purge the cache (LiteSpeed Cache → Toolbox → Purge All).
+- A slide that shows only "Din næste rejse": give its category a hero tail under Posts → Categories (for example "i Japan"), or set the post's own hero tail.
+- To change the wording: Appearance → Forsidens hero → Overskriftens stamme. End it with "til" or "to" and the place is added after it.
+
+**Good to know**
+- The earlier lines (Rejser med sjæl, Travel with soul and the playground lines) are replaced once at the update. A line someone typed by hand is kept.
+- Tested on a local WordPress 6.9: place from tail, from destination category and from a short title; a long title such as "Rejser til Piemonte" is not used as a place; one H1 on the page; slider turns at 5 s. Not tested behind LiteSpeed on the live sites.
+
+**Older content**
+- Applies automatically from installation on. Posts, pages and category settings are not changed.
+
+## 1.6.2 – 9 December 2026
+
+**New**
+- New line over the slide titles: "Verden er vores legeplads" on traveltalk.dk, "The world is our playground" on traveltalk.travel and worldsporttalk.com. It replaces "Rejser med sjæl" / "Travel with soul".
+- The line is now plain text, not a heading. Before, the slider put 20 headings on the front page ahead of the page's own; now only the 10 slide titles are headings.
+- With the line set, the place ("i Japan") is no longer added after it; the slide title already names the place.
+
+**What you do differently**
+- Nothing. Update from the list and purge the cache (LiteSpeed Cache → Toolbox → Purge All).
+- To change the line later: Appearance → Forsidens hero → Overskriftens stamme → Save.
+
+**Good to know**
+- The old lines are replaced once, at the update. A line someone typed by hand is kept.
+- The slider looks the same apart from the new words.
+- Tested on a local WordPress 6.9: the line swaps once, shows on all 10 slides, slider turns at 5 s, no headings added. Not tested behind LiteSpeed on the live sites.
+
+**Older content**
+- Applies automatically from installation on. Posts, pages and category settings are not changed.
+
+## 1.6.1 – 9 December 2026
+
+**New**
+- The slider no longer makes its first headline a main heading (H1). The front page's own headline is now the only H1, as Google expects. Before, traveltalk.dk and traveltalk.travel each had two.
+
+**What you do differently**
+- Nothing. Update from the list and purge the cache (LiteSpeed Cache → Toolbox → Purge All).
+
+**Good to know**
+- The slider looks exactly as before; only the heading level behind the text changes.
+- Everything from 1.6.0 (10 slides, 5 seconds, pictures loaded just before they show) stays.
+
+**Older content**
+- Applies automatically from installation on. Nothing in posts, pages or settings is changed.
+
+## 1.6.0 – 9 December 2026
+
+**New**
+- Trial: the front-page slider shows 10 slides, 5 seconds each, on every site that runs it (traveltalk.dk, traveltalk.travel, worldsporttalk.com). On worldsporttalk the page's own first section stays as slide 1, followed by 9 articles, so 10 in total there too. Worldsporttalk goes from 6 to 5 seconds.
+- The page gets lighter, not heavier. Until now the browser downloaded every slide picture as soon as the page opened (5 pictures, measured 9 Dec 2026: 622 KB on traveltalk.dk, 354 KB on traveltalk.travel, 384 KB on worldsporttalk). Now only the first two pictures come with the page; each further picture is fetched five seconds before its slide shows. On a test WordPress: 5 slides on 1.5.3 = 5 pictures, 1,091 KB at page load; 10 slides on 1.6.0 = 2 pictures, 647 KB.
+- Saving the settings on Appearance → Forsidens hero now clears the front page from the LiteSpeed cache at once.
+
+**What you do differently**
+- Update from the list, then look at the front page. Nothing to set.
+- To end the trial: Appearance → Forsidens hero → Antal slides → 5 (worldsporttalk: 4, and 6 seconds) → Save. The box at the top of that screen shows the values from before the trial.
+
+**Good to know**
+- traveltalk.dk and traveltalk.travel: the news grid under the slider skips whatever the slider shows, so it now starts with article number 11 instead of number 6.
+- Do not go back by reinstalling 1.5.3: it would keep 10 slides but load all 10 pictures at once.
+- Tested on a local WordPress 6.9: hero and carousel types, upgrade from 1.5.3 settings, all 10 slides turning at 5 s with each picture loaded before it shows, dots, arrows, keyboard arrows, reduced motion (no turning, dots still work), phone width, settings screen save and back. Not tested behind LiteSpeed and ShortPixel on the live sites: look at the front page after updating.
+
+**Older content**
+- Applies automatically from installation on. The number of slides and seconds are set once per site at the update; posts and pages are not changed.
+
+## 1.5.3 – 8 December 2026
+
+**New**
+- traveltalk.travel: new country guides (Saudi Arabia, Israel, Egypt and the like) now go into the top slider too, newest first. Until now the slider only took translated articles, never translated guide pages, so it stood still while the news grid below filled up.
+- The slider and the news grid now pick from the same content. The slider takes the 5 newest, the grid shows the ones after them, so nothing appears twice.
+
+**What you do differently**
+- Update from the list on traveltalk.travel, then LiteSpeed Cache → Toolbox → Purge All, and look at the front page.
+- "Everything About Camping Holidays" is pinned (Stick to the top of the blog), so it stays as slide 1. Unpin it if the newest guide should lead.
+
+**Good to know**
+- 5 seconds per slide, as on traveltalk.dk.
+- Contact, About, Privacy and similar pages never go into the slider. Pages without a featured image are skipped.
+- Tested against the plugin code with a stand-in for WordPress. Not tested on a real WordPress install.
+- To go back: reinstall 1.5.1 from the list and purge the cache.
+
+**Older content**
+- Applies automatically from installation on. Nothing in posts, pages or settings is changed.
+
+## 1.5.2 – 2 December 2026
+
+**Fixed**
+- traveltalk.travel: the front-page slider shows new content again. Since 1.4.0 it only looked at ordinary posts, and almost everything new on .travel is an English translation, so the same old posts (the forest fire post, Travel Trends 2026) stayed in the slider for weeks. Translations are back in the slider, newest first, as they were in 1.1.0.
+- The "Seneste rejsenyt" / latest news grid again shows the newest posts and pages (and English translations on .travel), and the front page is cleared from the cache when something is published or updated. Both came with 1.2.0 and were lost in 1.4.0.
+- The Latest / Most seen choice is back on Appearance → Forsidens hero.
+- If a reader tabs into the slider with the keyboard, it starts turning again when they leave it. Before, it stopped for good.
+
+**Speed**
+- 5 seconds per slide on both traveltalk.dk and traveltalk.travel (unchanged; checked on the live .travel front page).
+
+**What you do differently**
+- Update from the list on traveltalk.travel, then LiteSpeed Cache → Toolbox → Purge All, and look at the front page.
+- "Everything About Camping Holidays" is pinned (Stick to the top of the blog), so it stays as slide 1. Unpin it if the newest article should lead.
+
+**Good to know**
+- Tested against the plugin code with a stand-in for WordPress and on the live slider timing. Not tested on a real WordPress install.
+- To go back: reinstall 1.5.1 from the list and purge the cache.
+
 ## 1.5.1 – 26 November 2026
 
 **New**

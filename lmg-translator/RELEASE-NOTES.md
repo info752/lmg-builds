@@ -1,6 +1,249 @@
-# LMG Translator – release notes
+# LMG Generator (formerly LMG Translator / LMG Optimator) – release notes
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
+
+## 2.27.2 – 11 Dec 2026
+
+From the Golfrejser pillar: Generator alone gave Rank Math 80, and three fixes by hand took it to 89. Generator now makes those fixes itself, and the map and fact box follow the whole subject.
+
+### Changed
+- **More pins where the text covers many places.** An overview or pillar that describes many places (golf courses, ski resorts, beaches, islands across countries) gets a representative set on the map: about half of them, up to 20, spread over the regions or countries in proportion to how much the text says about each. Before, the map stopped at 8 in one area. An article about one city still gets 3 to 8 places inside it.
+- **Fact box and meta description keep to the page's scope.** On a hub or pillar, they give the overview (destinations, seasons, regions, price levels) and never a detail about one course, hotel or place inside it, like the Old Course ballot on Golfrejser.
+- **Links proposes at least one external link** when the text has none. The official site of a place the text describes, or its tourist board, counts.
+
+### New
+- **Bring the score up** (SEO step) fixes three things Rank Math checks that Generator did not:
+  - **External link:** when the text has none, it adds one line at the end linking to the same article on the sister site (traveltalk.travel from .dk, .dk from .travel).
+  - **Main keyword used once:** a pillar keeps its main keyword. Other pages that have it as their main keyword get a more specific one ("golfrejser til Portugal"), and the old one stays as an extra keyword there.
+  - **Extra keywords:** up to four that the text already uses go into Rank Math after the main keyword.
+  - Regret in the SEO step puts it all back, also on the other pages.
+
+### What you do differently
+- On Golfrejser: propose the map and the fact box again, then press Bring the score up and Update.
+
+## 2.27.1 – 11 Dec 2026
+
+No more tips that state the obvious, and a brush up for the posts Generator already went through.
+
+### Changed
+- **Deepen writes for experienced travellers.** New sections leave out advice every traveller already knows (sun cream on a sunny day, mind your bag, compare prices, remember insurance). Useful practical facts about the place stay. Claude always looks for a few nuggets: real, named places or details few other sites mention (a famous bar in Puerto Banús, a little-known museum in Florence), and Content gaps can suggest a "nuggets" section. Each section opens with its most useful point, and headings name the concrete thing.
+- **Length is never the goal.** Section lengths are a ceiling, not a target. Content gaps lists only gaps with something useful to say, and may list none. When the gap check finds nothing, the Deepen step shows ✓ Done, and a pillar under 1,500 words shows the word count as advice instead of a red mark.
+- **Obvious-advice check.** After Claude writes the sections, a second pass removes sentences that state the obvious before you see them. The Deepen panel says how many it removed.
+- The same rule applies to the practical part in Structure, the "Know before you go" questions and Tone's added sentences. Intros put the most concrete fact first.
+
+### New
+- **Brush up old tips** (button in the Deepen step) finds such tips that Generator added to a post earlier. You tick and remove them; Regret puts them back, and translations are made again from the cleaned text.
+- **Generator → Brush up** does the same for the whole site in daily batches (20 posts a day by default; Start, Pause, Run 5 posts now). Where Generator can tell its own text from yours, it removes the tips by itself. Your own text is never touched: sentences already in a version saved before Generator first worked on the post are never offered. When no such version is saved, the post waits for you in its Deepen step with nothing ticked. Brush up never deletes text or versions: it removes only Generator's own sentences, every change is a new revision, and the first version from before Generator is kept as a copy on the post, so the protection holds even when WordPress prunes old revisions.
+
+### What you do differently
+- On traveltalk.dk: open Generator → Brush up, press **Run 5 posts now** and look at the result, then **Start daily brush up**. Pause it during a Google core or spam update.
+
+## 2.27.0 – 10 Dec 2026
+
+Google search numbers in the SEO step, straight from Google's own figures (via DataForSEO).
+
+### New
+- **Check search numbers** (SEO step). For the focus keyword and any extra keywords: searches a month in the post's market (Danish = Denmark, English = United Kingdom), the busiest month, and whether many advertisers compete. Below that, **People also search for**: related searches with their numbers. Advice only. Generator never puts a keyword into Rank Math for you.
+- **Set the focus keyword** now says how often Claude's pick is searched, and names a related search that is searched much more, if there is one.
+- **Suggest extra keywords** puts the most searched first.
+- Numbers are kept 30 days per keyword, so looking again costs nothing. One check costs about $0.10.
+
+### No silent drop-out
+- If DataForSEO does not answer, the SEO step says so in red, with the reason.
+- Once a day the login and balance are checked. A refused or missing login, or less than $10 left, shows a notice on the Dashboard and on Generator's screens.
+
+### Setup
+- Uses the DataForSEO login already saved for LeisureIntel / LMG Positions on the site (`li_dataforseo_login`). Sites without one simply show no numbers.
+
+## 2.26.4 – 9 Dec 2026
+
+Links in a "Good to know" answer stay, Tone fixes on translations go in without review, and the plugin is now called Generator.
+
+### Fixed
+- **A link you added in a question's answer disappeared when you saved** (WorldSportTalk: the traveltalk.travel link under "Mix F1 and travel?" on the Las Vegas GP post). The heading repair that tidies the "Good to know" box on every save rebuilt each answer as plain text, so links, bold and italics in answers were removed, both in the saved text and on the page. Answers now keep their links, bold and italics. The repair still splits questions that were folded into one heading, as before.
+
+### Changed
+- **Tone puts in what you cannot be asked to judge.** On a translation (Finnish, German, …) every Tone fix that adds no new fact goes into the text by itself when the tone is checked, also in the automatic background check; ideas and new facts are left out there. On an original, language fixes (grammar, spelling, wording) go in by themselves; tone, fact and idea items still wait for your tick. The step says how many went in, and **↶ Regret** takes them all out again.
+- **Name: LMG Generator** (menu and on-screen text only). Folder, settings, addresses and everything stored stay the same, so nothing has to be set up again.
+
+### What you do differently
+- Add the link again on posts where it vanished (WST Las Vegas GP: "traveltalk.travel" in "Mix F1 and travel?") and save. It stays now.
+
+## 2.26.3 – 9 Dec 2026
+
+Tone now comes with a ready fix for every flag.
+
+### Changed
+- **Every Tone item has its fix.** Each flag shows the new wording (or, for an idea, the sentence to add) with a tick box, and Accept puts the ticked ones into the text. Flags that only said "Needs a concrete detail", "No rewrite proposed" or "change it by hand in the editor" are gone.
+- **Claude gets one more try.** When a fix is missing, names a place or number the text does not have, or cannot be put in place, Optimator sends that flag back to Claude once with the reason. If there is still no safe fix, the flag is left out, and one grey line says how many.
+- **Fixes across links and bold text.** A passage with a link inside it is rewritten in place and the link stays on the same words. Bold or italics on words that changed go in as plain text.
+- **Ideas go in after the whole sentence**, also when the flagged words are only part of a sentence; a missing full stop is added.
+- **Tick all / Untick all** above the list.
+
+### What you do differently
+- Check the tone, read the list, Accept. A list saved by an older version is replaced: click Check the tone again.
+
+## 2.26.2 – 9 Dec 2026
+
+A Regret button for each step, and finished steps fold away.
+
+### New
+- **↶ Regret on each step.** When a step has put something into the page (Accept, Use these, Put the keyword in, Accept the questions …), the step gets a Regret button. It puts back what that step changed: the text, the title, the meta description and other SEO fields, and for "Links to this page" the other pages it added links to. Then you can run the step again. Only the last run of each step is kept. A later step's work stays: Regret undoes only this step's own changes. If you have edited the same spot by hand since, that spot is left as it is and the message says so (Revisions still has every version).
+- **Finished steps fold to one line.** A step that is Done shows its first line; click "(show)" to read the rest. Your work in a finished step stays as it is until you change it or press Regret.
+
+### Fixed
+- 2.25.2's "keep what a step saved" note used the same hidden field as the traveltalk.dk → .travel bridge, so a .travel draft could wait as "new version arrived" instead of being updated. They now use separate fields.
+
+### What you do differently
+- Nothing. Regret is there when you need it.
+
+## 2.26.1 – 9 Dec 2026
+
+Easier to pick a pillar, and easier to find your way back in the long step list.
+
+### Fixed
+- **A post's own category page was missing from the Pillar list** (WorldSportTalk: "Formula 1" for the F1 season recap). The list only showed pages already marked as pillar. Now the top of the list shows the pages that belong to the post's own categories ("Fits this post"). Pick one and save the goal: it is linked as the pillar and marked as pillar too (Optimator goal and Rank Math's pillar switch), unless that page already has a goal of its own.
+
+### Changed
+- **Back to the step you were in.** After any button in a step (Put the keyword in, Accept, Reject, Save the goal, Propose links, …) the page opens at that step again, marked yellow for a moment, instead of at the top.
+- **"↑ Optimator steps" button** at the bottom right when you are far down in the step list; it takes you to the top of the list.
+- **Shorter SEO list.** What Put the keyword in can fix is marked "⚙ Put the keyword in", and how it works is said once above the list. Passed checks fold into one grey line ("✓ 5 passed: …").
+
+### What you do differently
+- Nothing.
+
+## 2.26.0 – 9 Dec 2026
+
+Translator is now called **Optimator**: the name says what it does, from translating to SEO, links and fact boxes.
+
+### Changed
+- The menu, every page heading, the box on the edit screen, messages and the plugin list say Optimator (plugin name: LMG Optimator).
+- Nothing else moves: the plugin folder, settings, translations, their addresses, the Work list and your other LMG plugins all work as before. LMG Updater finds it as before.
+- Includes 2.25.4 (Put the keyword in works on translations and also does the title and a subheading).
+
+### What you do differently
+- Look for **Optimator** in the left menu where Translator was.
+
+## 2.25.4 – 9 Dec 2026
+
+"Put the keyword in" now works on translations and does the title and a subheading too.
+
+### Fixed
+- **The keyword was not accepted (Abu Dhabi Grand Prix in German).** Two causes, both reproduced before the fix:
+  1. Claude bent the keyword to fit the sentence ("beim Großen Preis von Abu Dhabi 2026"). Rank Math only counts the exact words, so Translator threw the whole proposal away. Now Claude is told to keep the exact form and build the sentence around it (start of the sentence, after a colon, as a name). If it still misses, Translator asks once more and says what was wrong. What did work is proposed anyway, and the green bar names what was not managed.
+  2. A text saved in the classic editor has no paragraph tags, so Translator found no "first paragraph" and gave up with the same message. Those paragraphs are found now.
+- **Keyword check:** "Abu&nbsp;Dhabi" (a hard space) and similar no longer hide the keyword from the checks.
+- **A published page stayed at "To do"** only because the keyword is not in its address, which the step itself says to leave alone. That line is now grey (–) and no longer counts.
+
+### New
+- **Put the keyword in also writes the title** (starting with the keyword) and, if the page has its own Rank Math SEO title, that too. A published page keeps its address.
+- **…and one subheading:** Claude picks the section heading where the keyword fits best and rewrites only that one.
+- Each proposal (title, meta description, first paragraph, subheading) has its own tick box, Accept/Reject as before. Nothing changes until Accept.
+
+### What you do differently
+- Nothing. On a page with a red SEO score: Put the keyword in → read → Accept → Update once, so Rank Math works out the score again.
+
+## 2.25.3 – 8 Dec 2026
+
+Fact boxes and practical details in a translation now speak to the readers of that language, not to Danes.
+
+### New
+- **Money: local currency first, the readers' in brackets.** A price in the destination's own currency (baht, euros in France) stays as it is. A kroner figure next to it, or a price only in kroner, becomes the readers' currency in brackets, marked as approximate. English on .travel shows euros and US dollars side by side ("about €25 / $27"); German, French, Spanish, Italian and Finnish show euros; Swedish and Norwegian their own kroner. Translator never converts a local price on its own.
+- **Practical facts aimed at Danes**, in the text and in every box (fact box, "at a glance", tables, Know before you go, captions): a flight time from Copenhagen becomes "about X hours from Europe" only on long-haul flights over 6 hours, otherwise it goes. Visa rules for Danish citizens become "depends on your nationality, check your foreign ministry or the official site". The Danish embassy becomes your embassy. The yellow/blue Danish health card becomes the European Health Insurance Card or travel insurance. Danish phone and plug comparisons become the destination's own facts. A row that only makes sense for someone living in Denmark is dropped, not translated word for word.
+- **English departure points include North America:** "London, Amsterdam, Frankfurt, Paris; from North America New York or Toronto".
+- **Markets page:** two new columns, "Also show" and its rate (English: USD at 6.60 DKK). Departure points can list more regions, so other continents can be added later without a new version.
+- **Market check on published translations** also proposes to drop a box row that only makes sense in Denmark (Accept or Reject as before).
+
+### What you do differently
+- Nothing. Check the USD rate under Translator → Markets now and then.
+
+## 2.25.2 – 8 Dec 2026
+
+Work saved in one step is no longer lost when you go on with another, and the Links step says what a second "Propose links" does.
+
+### Fixed
+- **A step's saved work stayed only until the next Update.** Steps that run while the edit screen stays open (SEO, keyword and others in the background, or a second tab) saved their result on the server, but the open screen still held the old values in its form: Rank Math's keyword and meta description, the excerpt, the title, the address. The next Update, or the save Translator does before another step, sent those old values back and wiped the step's result. Now Translator notes every field a step writes; when the screen is saved, a field that comes back with its old value gets the step's value again, and the green bar names what was kept. A field you changed yourself in the form keeps your value. Reproduced before the fix (keyword and meta description came back empty) and checked after it (kept).
+
+### New
+- **Links: Tick all.** Over each list of proposed links (links out, and links to this page) there is a "Tick all" box. It ticks or unticks every link, and the Use these button counts along. Ticking single links still works as before.
+- **Links: what Propose links does again.** The Links step now says it: a second run looks only for new links, to pages this text does not link to yet, in sentences it already has. Links already in the text stay; nothing is replaced. It keeps to about one link per 175 words, so only the best up to that number come ticked. Count again only counts the links and checks that they work; it changes nothing.
+
+### What you do differently
+- Nothing.
+
+## 2.25.1 – 8 Dec 2026
+
+Translations are written by Sonnet.
+
+### New
+- **Claude model for translating** (Translator → Settings), preset to claude-sonnet-5-5. It writes the translation itself (translate and polish) and the market fixes from 2.25.0. Checks, back-translation, Tone, links, boxes and image texts keep the Claude model above (Haiku).
+- The translation check now names both: "Claude (claude-sonnet-5-5), checks claude-haiku-5-5".
+
+### What you do differently
+- Nothing. Translations made from now on use Sonnet. Translations made earlier stay as they are; the Markets page fixes their Denmark leftovers a few at a time.
+
+### Good to know
+- Sonnet costs about 20 times as much as Haiku per word. The cost of each translation still shows in the Pilot list.
+
+## 2.25.0 – 7 Dec 2026
+
+Each translation now speaks to its own readers. Found in a Google review of a German wine-travel page about France: flights only from Copenhagen, the drive from Zealand, a daily budget in Danish kroner, "für den dänischen Weinreisenden", and English menus on /de/ pages.
+
+### New
+- **Market per language** (Translator → Markets → Market per language). Every new translation is written for its readers: the getting-there part names their airports and trains (German: Frankfurt, München, Berlin, Hamburg, Düsseldorf, Wien, Zürich, ICE/TGV), prices in Danish kroner become approximate euros (or SEK, NOK, BRL), and "the Danish traveller" becomes the reader. Claude is told never to invent a direct route, airline or flight time; it says "direct or with one change" when unsure. Destination facts stay as in the original, and Danish people in the story stay Danish. Every value can be changed in the table.
+- **Fix published translations in small batches** (Translator → Markets → Published translations). Lists the published translations that still contain Denmark words (kroner, Copenhagen, Zealand, "Danish …"). "Propose fixes" or "Check the next 3" asks Claude for sentence-by-sentence fixes. Each fix shows the old and new sentence with Accept and Reject under it; nothing changes on a page until you accept. Also in the translation's own edit screen (section "Market check") and on the Work list.
+- **Daily batch, off by default.** Choose 1 to 10 a day and Translator prepares fixes for that many each day, oldest first. It only prepares: you still Accept or Reject.
+- **Menu labels in the page's language** (Translator → Markets → Menu labels). On /de/, /fr/ and the other language pages the header and footer menus show "Startseite, Reiseziele, Reiseinteressen" instead of "Home, Travel Destinations, Travel Interests". One button translates the missing labels; you can edit each one. Links stay the same.
+
+### What you do differently
+- On traveltalk.travel: Translator → Markets → Menu labels → "Translate the missing labels" once per language, and read them through.
+- Then, a few at a time: Published translations → "Check the next 3", read, Accept or Reject.
+
+### Good to know
+- A converted price shows under "Numbers that differ from the original" in the translation check. That is expected: check it and press "Numbers are right – clear".
+- The back-check knows the localisation is on purpose and does not report it as a change of meaning.
+- Rates are set at 7 Dec 2026 (1 EUR = 7.46 DKK). Change them under Market per language when needed.
+
+## 2.24.10 – 7 Dec 2026
+
+Svenska, Norsk and Suomi are back in the language button on traveltalk.dk.
+
+### Fixed
+- The English only setting (2.17.18) was meant for traveltalk.travel but trimmed the .dk button too. The sv/no/fi pages live on .dk (2.11.0), so they vanished from the button although published and in hreflang (for example Irland has a Swedish version). On .dk the button now shows Dansk, English, Svenska, Norsk, Suomi plus any language the page exists in; an untranslated Nordic language shows "not yet translated".
+
+### What you do differently
+- Nothing. traveltalk.travel is unchanged.
+
+## 2.24.9 – 7 Dec 2026
+
+Front pages.
+
+### Fixed
+- The front page is no longer asked for destination content: Deepen and Find content gaps are off there, and it is not asked for a practical part.
+- The front pages of traveltalk.dk and traveltalk.travel print the same hreflang pair (Danish and English, with traveltalk.travel as the default).
+
+### What you do differently
+- Nothing.
+
+## 2.24.8 – 6 Dec 2026
+
+Links to and from a pillar now follow Google traffic.
+
+### New
+- **Strong posts link up.** On a pillar, "Propose links to this page" asks the posts with the most Google traffic first. A post is strong with 10 or more clicks in the last 90 days, or an average position better than 8 with 100 or more impressions. A post that already links up to 3 other pillars is not asked again, so the same strong post is not used by every pillar.
+- **80/20 down.** On a pillar, "Propose links" puts pages that are almost there first: average position 8 to 30 with 30 or more impressions, most impressions first. For every four of those comes one page with little traffic, for variety. Strong pages come last, because they need the help least. The best are ticked as before.
+- **Traffic shown on each proposal.** Every proposed link names the page's Google figures, e.g. "almost there in Google: 400 impressions, position 12, last 90 days".
+
+### What you do differently
+- Nothing. Propose links, tick, then Use these. The order and the ticks now follow traffic on pillars.
+
+### Good to know
+- Relevance still decides which pages may be linked. Traffic only changes the order of the pages that pass.
+- The figures come from the Search Console data Rank Math already keeps on the site, refreshed every 12 hours. A site without that data keeps the order by relevance.
+- Supporting posts (not pillars) work as before.
+
+### Older content
+- Not affected until you use the Links step on a pillar.
 
 ## 2.24.7 – 6 Dec 2026
 

@@ -1,5 +1,16 @@
 # LMG Publishing Stats – release notes
 
+## 1.2 – 8 Dec 2026
+
+**New**
+- The Publishing Overview box says how many translations arrived in the last 7 days and are not published yet, per language (e.g. "Arrived in 7 days, not published yet: 12 translations (FR 6, DE 4, EN 2)"), with a link to the Translator Work list.
+
+**Why**
+- On traveltalk.travel the box showed 0 in 7 days although translations come in from traveltalk.dk every day. They arrive as drafts (nothing publishes by itself, Translator 2.13.0), and the box only counts what is published. Now you see both.
+
+**What you do differently**
+- Nothing. A translation counts in Today, 7 days and 30 days on the day it is published.
+
 ## 1.1 – 27 Nov 2026
 
 **New**
