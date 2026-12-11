@@ -767,12 +767,12 @@
   },
   "lmg-trends/lmg-trends.php": {
    "name": "LMG Trends",
-   "version": "1.0.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-trends/lmg-trends-1.0.2.zip",
-   "sha256": "e333aa07f7f845c53356bacf2144a55b7d49b1f802286d0af68a03d53ebe59ea",
+   "version": "1.0.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-trends/lmg-trends-1.0.3.zip",
+   "sha256": "039cb901091005c420618c7ad62c4527c556c32fe0a2ad6d23846e0d464b63c8",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-trends/RELEASE-NOTES.md",
-   "summary": "Lists screen: one list at a time with buttons, a row filter, and a page search box (type and pick) instead of page numbers; list settings folded away (1.0.2). Lists, updates and badges unchanged.",
-   "built_from": "info752/github.com-new claude/lmg-trends-1.0.0 28fbfee",
+   "summary": "Only travel searches count (Google Trends Travel category in the links; all-category files are skipped) and one-day spikes are left out of the average. Download comparisons again after updating.",
+   "built_from": "info752/github.com-new claude/lmg-trends-1.0.0 774dbb7",
    "sites": [
     "traveltalk.dk"
    ]
