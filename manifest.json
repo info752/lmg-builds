@@ -180,14 +180,15 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.8.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.8.0.zip",
-   "sha256": "5562ae1e744a321e030707f9a194befecdef190ac739c499ed43b5cab899c51b",
+   "version": "3.9.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.9.0.zip",
+   "sha256": "5580101604170e5e2f40f9d1478d045857cc08db1f6db6224df6dddba0ff4e22",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "New LeisureIntel → Backlinks insight reading LMG Backlinks data: linking sites, new/lost, dead-page links, by section, link magnets, weekly alert. Read-only; the work stays in LMG Backlinks.",
-   "built_from": "live traveltalk.dk copy (identical to lmg-builds 3.7.3) + 3.8.0 changes",
+   "summary": "New LeisureIntel → Pitch facts: per destination, what we have published and the interest (Google searches + Trends per market, our Search Console numbers), exported as Teaser (mail 1) or Full (mail 2), PDF or Word. Only dated numbers with their source.",
+   "built_from": "lmg-builds leisureintel-3.8.0 + class-li-pitchfacts.php",
    "sites": [
-    "traveltalk.dk"
+    "traveltalk.dk",
+    "traveltalk.travel"
    ]
   },
   "lmg-ga4-key/lmg-ga4-key.php": {
