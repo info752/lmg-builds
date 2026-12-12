@@ -779,16 +779,16 @@
   },
   "lmg-page-speed/lmg-page-speed.php": {
    "name": "LMG Page Speed",
-   "version": "1.2.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.2.0.zip",
-   "sha256": "a044b1187eac7c740d2aac6f7372c674d6fb8211dd3459a096de1a9e592edb19",
+   "version": "1.2.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.2.1.zip",
+   "sha256": "2eec8beb10a8cd4dc38e5459ae3494544e70371677055f1cfbf63020d6b4757b",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-page-speed/RELEASE-NOTES.md",
-   "summary": "Warm-up now really runs (its 'server busy' limit is per processor; it was skipped every time), the top picture loads first, a daily speed check that adjusts the plugin's own settings, and Rank Math's llms.txt is used where Rank Math makes one.",
+   "summary": "The warm-up now runs on traveltalk.travel too: where the host hides the processor count, the load figure is no longer used; the warm-up stops by itself if pages get very slow.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
    ],
-   "built_from": "github.com-new c30cad6"
+   "built_from": "github.com-new 5d751d9"
   },
   "lmg-image-credits/lmg-image-credits.php": {
    "name": "LMG Image Credits",
