@@ -1,5 +1,19 @@
 # LMG BuildTrip – release notes
 
+## 1.2.4 – 12 December 2026
+
+### New
+- **"dertil" as one word.** 1.2.3 wrote "der til"; it is now "dertil" again everywhere ("Se hvem der rejser dertil").
+
+### What you do differently
+- Nothing.
+
+### Good to know
+- Includes everything in 1.2.3 and 1.2.2 below.
+
+### Older content
+Not affected.
+
 ## 1.2.3 – 12 December 2026
 
 ### New
