@@ -1,5 +1,48 @@
 # LMG BuildTrip – release notes
 
+## 1.2.4 – 12 December 2026
+
+### New
+- **"dertil" as one word.** 1.2.3 wrote "der til"; it is now "dertil" again everywhere ("Se hvem der rejser dertil").
+
+### What you do differently
+- Nothing.
+
+### Good to know
+- Includes everything in 1.2.3 and 1.2.2 below.
+
+### Older content
+Not affected.
+
+## 1.2.3 – 12 December 2026
+
+### New
+- **"der til" instead of "derhen".** In Danish "derhen" is for short distances (walking to the shop); a journey goes "der til". The box and the BuildTrip page now say "Se hvem der rejser der til", "Vi viser dig hvem der kan bringe dig der til" and "Vis hvem der kan bringe mig der til".
+
+### What you do differently
+- Nothing.
+
+### Good to know
+- Includes everything in 1.2.2 below.
+
+### Older content
+Not affected.
+
+## 1.2.2 – 12 December 2026
+
+### New
+- **The front-page box "Hvem kan levere din rejse?" fits any column.** Where the box is narrow, the two choices stack on top of each other instead of being squeezed side by side. Words are no longer split across two lines ("rejsebureau"), headings shrink to fit, and the buttons wrap their text instead of being cut off.
+- **Clearer wording for choice a.** It promised more than BuildTrip does today. It now reads **"a. Jeg planlægger selv"**, the text ends with "Du booker selv hver del direkte hos dem.", and the button says **"Se hvem der kører derhen"** (changed to "der til" in 1.2.3) (was "Jeg bygger den selv" / "Byg din rejse"). On English sites: "I plan it myself" / "See who goes there".
+
+### What you do differently
+- Nothing. The box looks best in a full-width row of its own on the front page.
+
+### Good to know
+- BuildTrip today finds the providers that go to a destination and lets the reader save a list. It does not book, and it shows no prices.
+
+### Older content
+Not affected. Applies wherever the box is shown, from installation on.
+
 ## 1.2.1 – 11 December 2026
 
 ### New
