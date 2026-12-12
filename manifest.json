@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.27.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.2.zip",
-   "sha256": "f48fb55261bd9b64c4d3cbdc75056a211e410477c9c501627c7a52c8673c01b8",
+   "version": "2.27.4",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.4.zip",
+   "sha256": "e3fcd554dd658c99f9ca4e50a7e63f643110e2760ff9340518228039cdbe23fc",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Rank Math 89 without hand work: Bring the score up adds an external link to the sister-site article, gives the pillar its main keyword (other pages get a more specific one) and adds extra keywords; fact box and meta keep to the page scope; Links proposes an external link; maps on pillars get up to 20 representative pins. Includes 2.27.1 and 2.27.0.",
-   "built_from": "2.27.1 (PR #42) + boxes map/facts scope, steps meta scope + links external, new class-lmgt-seoboost.php",
+   "summary": "Saving and step fixes from the Rejsetrends stress test: Structure keeps boxes/links accepted after it was proposed (no false \"Your text changed\"), an older editor tab can no longer wipe a step on Update (edits merged, or kept aside on a clash), save-then-run works on the classic editor, no double opening after Accept all, stale browser backup dropped. Includes 2.27.3 (AI answers step + AI visibility) and 2.27.2.",
+   "built_from": "2.27.3 (PR #52) + new class-lmgt-merge.php, structure/store/answers/admin changes",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
