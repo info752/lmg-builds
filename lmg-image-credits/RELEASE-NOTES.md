@@ -1,5 +1,21 @@
 # LMG Image Credits – release notes
 
+## 1.1.0 – 12 December 2026
+
+Image Credits now works in the admin only. Nothing changes on the site.
+
+### Changed
+- **Nothing on the site.** The "Foto: …" line under pictures and the frame around pictures are gone. Your pages look exactly as they did before the plugin, with your own captions and credits.
+- **No check when you publish.** The "Image credits" box beside the editor still lists pictures without a credit, but publishing is never warned about or held back.
+
+### New
+- **One-click credits.** Under Photo credit in the media window there are two buttons, **Photostock, licensed** and **Leisure**. One click fills in the credit.
+- **Many pictures at once.** In Media → Library (list view), filter on **Missing credit**, tick the pictures and choose **Credit: Photostock, licensed** or **Credit: Leisure** under Bulk actions. Pictures that already have a credit keep it.
+- The two texts can be changed in Media → Image check → Settings.
+
+### What you do differently
+- Use the Missing credit filter in Media to find the pictures, then the one-click credit or bulk action.
+
 ## 1.0.0 – 29 November 2026
 
 ### New

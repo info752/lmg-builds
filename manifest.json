@@ -792,12 +792,12 @@
   },
   "lmg-image-credits/lmg-image-credits.php": {
    "name": "LMG Image Credits",
-   "version": "1.0.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.0.0.zip",
-   "sha256": "f53aff1772f00996a35984a3eee250005548a633a8a8496eedd36d3059e5752f",
+   "version": "1.1.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.1.0.zip",
+   "sha256": "e2cc337f619c708bdc8d2dcf3ab468b372204dbf10b0cededeb4595abfccfce9",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-image-credits/RELEASE-NOTES.md",
-   "summary": "Photo credit field on every picture, Missing-credit filter in Media, check on publish, credit shown under pictures (also in translations), Image check page fixing old pictures in daily batches.",
-   "built_from": "github.com-new 534649e",
+   "summary": "Admin only: finds pictures without a credit; one-click and bulk credits (Photostock, licensed / Leisure). Nothing on the site any more, no publish check.",
+   "built_from": "1.0.0 zip minus front-end output and publish gate, plus one-click/bulk credits",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
