@@ -2,6 +2,30 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.27.5 – 12 Dec 2026
+
+Three fixes from the traffic audit, in the same release as the 2.27.4 saving fixes.
+
+### Fixed
+- **Sitemaps leave out pages that should not be in them.** Rank Math hands Generator a plain row, not a full post, so three sitemap filters never worked: Swedish, Norwegian and Finnish copies on traveltalk.travel that forward to traveltalk.dk, thin translations, and moved translations stayed in the sitemap. They now leave it.
+- **traveltalk.travel/sv/ (and /nb/, /fi/) forwards to www.traveltalk.dk in one step,** not via the address without www.
+- **traveltalk.dk/sv/ without www now forwards to www.** The language front pages had switched off WordPress' www correction, so the address without www answered as a second copy.
+
+## 2.27.4 – 12 Dec 2026
+
+From the Rejsetrends stress test: proposals and boxes that were shown, accepted, and then gone again. It was not a fluke. Four real faults, all fixed. Everything from 2.27.3 stays.
+
+### Fixed
+- **A box or link accepted after a Structure proposal no longer makes Structure say "Your text changed".** Structure kept a whole copy of the text, so anything accepted after it counted as a change, and "Use the old proposal anyway" took the box out again. Structure now puts only its own changes (intro, practical part) into the text as it is now, and the boxes, links, tone fixes and your own edits stay. The choice screen only comes up when you and Structure changed the very same lines.
+- **An editor tab opened before a Generator step no longer wipes that step on Update.** Before, a second tab, or a page left open, saved its older copy over the box or text the step had just put in, without a word. Now your edits and the step's work are both kept. If both changed the same lines, the text stays as the step left it, and a red notice offers your version with one click (Use my version instead) or lets you drop it.
+- **Unsaved edits plus a Generator button now runs the step.** Generator saves your edits first and then runs the step you clicked. The second half never ran on the classic editor: after the save, nothing happened, and the button had to be pressed again.
+- **No double opening after Accept all.** When Structure writes a new intro, the AI answers step no longer also rewrites the old first paragraph; it says the opening is new and leaves it.
+- **"Restore the backup" no longer brings back the text from before a step.** WordPress keeps a copy of the text in the browser. A copy older than Generator's last change is dropped, so WordPress does not offer it.
+
+### Good to know
+- The browser's Back button only reloads the edit screen; it does not undo a step. To go back one step, use **Regret** on that step.
+- Tested on a local WordPress with the classic editor: propose, accept, reject, Prepare all, Accept all, Regret, unsaved edits, two tabs open, and the browser's Back button.
+
 ## 2.27.3 – 12 Dec 2026
 
 The AI answers step and the AI visibility page, built for 2.24.7 on 5 Dec but never released, are now in Generator. Everything from 2.27.2 stays as it is.
