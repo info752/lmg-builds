@@ -2,6 +2,27 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.27.3 – 12 Dec 2026
+
+The AI answers step and the AI visibility page, built for 2.24.7 on 5 Dec but never released, are now in Generator. Everything from 2.27.2 stays as it is.
+
+### New
+- **AI answers step** on every edit screen, after Boxes. It checks six things: the opening answers the question, some headings are questions people ask, concrete facts (numbers, dates), a questions-and-answers box, an author with a bio, and an update in the last 18 months. It shows how many are met.
+- **Make it answer-ready.** Claude reads the opening and the headings. If the opening does not give the answer first, it proposes a new one. It proposes up to 3 headings as questions, with a short answer sentence under each where the section does not already answer it. Only facts already in the text are used; a proposal with a new number is dropped. Nothing changes until you press Accept, and you can untick each part.
+- **Regret** on the AI answers step puts the old opening and headings back, like the other steps.
+- **Generator → AI visibility.** Visits from ChatGPT, Perplexity, Gemini, Copilot, Claude and others, counted per page (also when the page comes from cache); which AI bots robots.txt lets in; and the site's llms.txt.
+- **llms.txt.** Generator makes /llms.txt with the main guides, sections and latest 30 articles, and leaves it alone where Rank Math, LMG Page Speed or a file on the server already makes one.
+
+### What you do differently
+- In the AI answers step, click Make it answer-ready, read now and new, untick what you do not want, then Accept.
+- Author bio and old updates are done by hand; the step says where.
+
+### Good to know
+- Scores, advice and visit counts stay in the admin. Nothing of it goes into the post text.
+- Visits through Google's AI Overviews look like ordinary Google visits and cannot be counted apart.
+- Prepare all and Accept all waiting include the AI answers step.
+- The 2.24.7 keyword fix for classic-editor texts is already in Generator since 2.25.4, so it is not repeated.
+
 ## 2.27.2 – 11 Dec 2026
 
 From the Golfrejser pillar: Generator alone gave Rank Math 80, and three fixes by hand took it to 89. Generator now makes those fixes itself, and the map and fact box follow the whole subject.

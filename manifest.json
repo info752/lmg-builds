@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.27.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.2.zip",
-   "sha256": "f48fb55261bd9b64c4d3cbdc75056a211e410477c9c501627c7a52c8673c01b8",
+   "version": "2.27.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.3.zip",
+   "sha256": "132446cb71fdfd458cf46733f03a8daf9f89f22aec2700ca6332a672f9540676",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Rank Math 89 without hand work: Bring the score up adds an external link to the sister-site article, gives the pillar its main keyword (other pages get a more specific one) and adds extra keywords; fact box and meta keep to the page scope; Links proposes an external link; maps on pillars get up to 20 representative pins. Includes 2.27.1 and 2.27.0.",
-   "built_from": "2.27.1 (PR #42) + boxes map/facts scope, steps meta scope + links external, new class-lmgt-seoboost.php",
+   "summary": "AI answers step (opening and question headings for ChatGPT, Perplexity and Google AI answers, with Regret) and Generator AI visibility page (AI visits, robots.txt check, llms.txt that steps aside for Rank Math or LMG Page Speed). Ported from the unreleased 2.24.7. Includes 2.27.2.",
+   "built_from": "2.27.2 release zip + class-lmgt-answers.php from 2.24.7 (PR #19), steps/undo/boot wiring, Page Speed llms guard",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
