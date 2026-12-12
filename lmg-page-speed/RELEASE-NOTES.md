@@ -1,5 +1,24 @@
 # LMG Page Speed release notes
 
+## 1.2.0 (12 December 2026)
+
+### New
+- **The warm-up now really runs.** Since 1.0.0 it was skipped every time. Its "server busy" limit was set for a small server, but the Hostinger server is shared by many sites, has 64 processors and always shows a load of about 55. The limit is now counted per processor. On traveltalk.travel the first visit to a page still waited about 1.6 seconds (30 pages tested on 12 December), against about 0.35 seconds once it was cached.
+- **The top picture loads first.** The first picture of the front page slider, or the picture behind an article's title, is now fetched before anything else. On the article pages the browser only found that picture after the styling had loaded, which cost up to 2 seconds on a phone.
+- **Daily speed check that fixes itself.** Every morning at about 05:00 the plugin opens 10 test pages as a first visitor would. It also checks that the warm-up ran and that llms.txt works. When it helps, it adjusts its own settings: it lets the warm-up run at a higher server load, opens more pages per run when many are slow (it eases back when they are fast), and switches its own llms.txt on if there is none. The result is under Tools → LMG Page Speed → Daily speed check, with a "Run the check now" button. If problems remain that it cannot fix, the Dashboard shows a notice.
+- **Rank Math's llms.txt is respected.** Where Rank Math makes its own llms.txt (as on traveltalk.dk), that file is used and the plugin's version stays out of the way.
+
+### What you do differently
+- Nothing. To see whether speed holds, look at "Daily speed check" in Tools → LMG Page Speed.
+
+### Good to know
+- The check only changes this plugin's own settings. It never touches content, other plugins or WordPress itself.
+- The warm-up opens about 2,900 pages a day (20 every 10 minutes), more if the check raises it. The server is large, so this is a small extra load.
+- Tested in a local WordPress: the warm-up runs, the check and its fixes work, the top-picture preload appears on saved copies of live .travel pages, and Rank Math's llms.txt is detected. Not yet tested on the live servers.
+
+### Older content
+- Applies automatically from installation on. Pages pick up the top-picture change as their cache renews, which the warm-up now does within a few hours.
+
 ## 1.1.0 (10 December 2026)
 
 ### New
