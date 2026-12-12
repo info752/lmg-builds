@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.27.5",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.5.zip",
-   "sha256": "fecefb0cfd37a856da4c8357dd7269e3c36b8dddae472df554aab7e6e1468054",
+   "version": "2.27.6",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.27.6.zip",
+   "sha256": "e491ea9b11fe892f2f4c3c629f976064f67cd60dcf4ee949a42fb8689ec17fdf",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Saving and step fixes from the Rejsetrends stress test: Structure keeps boxes/links accepted after it was proposed (no false \"Your text changed\"), an older editor tab can no longer wipe a step on Update (edits merged, or kept aside on a clash), save-then-run works on the classic editor, no double opening after Accept all, stale browser backup dropped. Also 3 indexing fixes from the traffic audit: Nordic copies, thin and moved translations now leave the sitemaps; /sv/ /nb/ /fi/ forward to www.traveltalk.dk in one step; non-www language front pages forward to www. Includes 2.27.3 (AI answers step + AI visibility) and 2.27.2.",
-   "built_from": "2.27.4 + traffic-audit fixes (class-lmgt-nordic/bridge/front)",
+   "summary": "New, off until switched on: \"Update translations when the .dk text changes\" (Settings), with a per-post opt-out; changed posts are re-translated in small daily batches, published translations updated in place (Revisions + Regret), links/boxes on translations merged in or the new version waits. Saving and step fixes from the Rejsetrends stress test: Structure keeps boxes/links accepted after it was proposed (no false \"Your text changed\"), an older editor tab can no longer wipe a step on Update (edits merged, or kept aside on a clash), save-then-run works on the classic editor, no double opening after Accept all, stale browser backup dropped. Also 3 indexing fixes from the traffic audit: Nordic copies, thin and moved translations now leave the sitemaps; /sv/ /nb/ /fi/ forward to www.traveltalk.dk in one step; non-www language front pages forward to www. Includes 2.27.3 (AI answers step + AI visibility) and 2.27.2.",
+   "built_from": "2.27.5 + class-lmgt-follow.php (jobs/store/bridge/admin hooks)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

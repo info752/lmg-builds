@@ -2,6 +2,17 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.27.6 – 12 Dec 2026
+
+### New: translations follow the Danish text (off until you switch it on)
+- **Generator → Settings → Changed originals → "Update translations when the .dk text changes".** When a published .dk post's words change, it is re-translated into every language it is published in, and the published translation is updated in place. Nothing needs Accept.
+- Link-only, markup and punctuation edits don't count. A post waits an hour after its last edit before it goes.
+- Runs in small daily batches (default 5 changed posts a day; each post costs one translation per language). "Pause for a Google update" stops it until a date you choose.
+- The old version stays under Revisions, and **Regret** on the translation's Check step puts it back.
+- If a translation was changed on its own since Generator last wrote it (links, boxes, an edit), the change is merged in and those additions are kept. When it can't be merged, the new version waits on the translation for you, as before.
+- One post's translations can be left alone: tick "Keep the translations as they are" under "When this text changes" on its edit screen.
+- "Last updates" under the setting lists what was updated and what waits.
+
 ## 2.27.5 – 12 Dec 2026
 
 Three fixes from the traffic audit, in the same release as the 2.27.4 saving fixes.
