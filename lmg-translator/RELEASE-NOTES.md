@@ -2,6 +2,15 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.27.5 – 12 Dec 2026
+
+Three fixes from the traffic audit, in the same release as the 2.27.4 saving fixes.
+
+### Fixed
+- **Sitemaps leave out pages that should not be in them.** Rank Math hands Generator a plain row, not a full post, so three sitemap filters never worked: Swedish, Norwegian and Finnish copies on traveltalk.travel that forward to traveltalk.dk, thin translations, and moved translations stayed in the sitemap. They now leave it.
+- **traveltalk.travel/sv/ (and /nb/, /fi/) forwards to www.traveltalk.dk in one step,** not via the address without www.
+- **traveltalk.dk/sv/ without www now forwards to www.** The language front pages had switched off WordPress' www correction, so the address without www answered as a second copy.
+
 ## 2.27.4 – 12 Dec 2026
 
 From the Rejsetrends stress test: proposals and boxes that were shown, accepted, and then gone again. It was not a fluke. Four real faults, all fixed. Everything from 2.27.3 stays.
