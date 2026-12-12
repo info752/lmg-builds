@@ -157,12 +157,12 @@
   },
   "name:TT Travel Destinations Menu": {
    "name": "TT Travel Destinations Menu",
-   "version": "1.4",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-travel-destinations-menu/tt-travel-destinations-menu-1.4.zip",
-   "sha256": "f5392dd4e0af7e02e2d2e1d165169e7840f07312a11418955b3b1cba3d5dc9ec",
+   "version": "1.6",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-travel-destinations-menu/tt-travel-destinations-menu-1.6.zip",
+   "sha256": "8ec4a659836fcaaf993cd5fea44c8088080d9212b4d4ab8ee1470b9ff3a425ac",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-travel-destinations-menu/RELEASE-NOTES.md",
-   "summary": "Same version as live; in the list so later versions arrive through Dashboard → Updates.",
-   "built_from": "github.com-new 83da6e1",
+   "summary": "Dropdown stays inside the screen, read left to right like traveltalk.dk. Includes 1.4.",
+   "built_from": "1.4 (lmg-builds) + dropdown fit fix, 2 Dec 2026",
    "sites": [
     "traveltalk.travel"
    ]
@@ -801,6 +801,17 @@
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
+   ]
+  },
+  "lmg-consent-keeper/lmg-consent-keeper.php": {
+   "name": "LMG Consent Keeper",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-consent-keeper/lmg-consent-keeper-1.0.0.zip",
+   "sha256": "afb3d1a1d9ca0c23947102bf4c9f161d19113976239465b0b5dca81ff3854492",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-consent-keeper/RELEASE-NOTES.md",
+   "summary": "Keeps the Complianz consent banner loading on traveltalk.dk (first install by zip upload).",
+   "sites": [
+    "traveltalk.dk"
    ]
   }
  }
