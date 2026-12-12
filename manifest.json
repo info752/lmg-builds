@@ -754,12 +754,12 @@
   },
   "lmg-buildtrip/lmg-buildtrip.php": {
    "name": "LMG BuildTrip",
-   "version": "1.2.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.2.1.zip",
-   "sha256": "73ecd7c4b87d3425ece588805fb829ace2dd3742015145bb4a55bb3bb3b3f794",
+   "version": "1.2.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.2.2.zip",
+   "sha256": "145d428c93ebfcfa56deef8c0a8ea0d6007fbe72f590d9bab418a13136b94d83",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-buildtrip/RELEASE-NOTES.md",
-   "summary": "Import page says which site the bundled lists are for (.dk Danish lists, .travel international list); no empty proposals button on .travel. Includes 1.2.0: one Approve all on Overview, checked Danish agencies list, Ving removed on .dk.",
-   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit ca0998f",
+   "summary": "Front-page box \"Hvem kan levere din rejse?\" fits narrow columns (cards stack, no split words, buttons wrap); choice a now reads \"Jeg planlægger selv\" / \"Se hvem der kører derhen\".",
+   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit 9f0f25f",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
