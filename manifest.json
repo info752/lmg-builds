@@ -779,16 +779,16 @@
   },
   "lmg-page-speed/lmg-page-speed.php": {
    "name": "LMG Page Speed",
-   "version": "1.1.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.1.0.zip",
-   "sha256": "a6567ff22f9e1b026c98409e5ddabd55d00332b45db319f8f2ef1f7566b31553",
+   "version": "1.2.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.2.0.zip",
+   "sha256": "a044b1187eac7c740d2aac6f7372c674d6fb8211dd3459a096de1a9e592edb19",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-page-speed/RELEASE-NOTES.md",
-   "summary": "llms.txt for AI agents and 'not found' for the agent manifest (clears PageSpeed's two red Agentic Browsing items); release notes page. 1.0.0: cache warm-up, logo/sidebar ad not 'load first', no Noto Serif, mobile menu held back, lazy YouTube, .dk image sizes.",
+   "summary": "Warm-up now really runs (its 'server busy' limit is per processor; it was skipped every time), the top picture loads first, a daily speed check that adjusts the plugin's own settings, and Rank Math's llms.txt is used where Rank Math makes one.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
    ],
-   "built_from": "github.com-new ba6e04d"
+   "built_from": "github.com-new c30cad6"
   },
   "lmg-image-credits/lmg-image-credits.php": {
    "name": "LMG Image Credits",
