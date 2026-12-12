@@ -1,0 +1,38 @@
+# LMG Image Credits – release notes
+
+## 1.0.0 – 29 November 2026
+
+### New
+- **Photo credit on every picture.** In the media window and on Edit Media, each picture now has three fields: **Photo credit** (who took it or owns it, for example "Nils Schirmer / Unsplash" or "VisitDenmark"), **Licence / source** (own photo, Unsplash+ with our licence, Getty/iStock, Unsplash free, Pexels, Wikimedia Commons, tourist office media bank, partner, other) and a **Licence note** that is not shown on the site (licence, link to the original, or who gave permission). An empty credit field has a red frame.
+- **Suggestions.** Where the caption already says "Foto: …", "Photo by …", "©…" or names a picture bank, that counts as the credit. Pictures uploaded with a known stock file name (Unsplash, Unsplash+, Getty, iStock, Pexels) get the credit filled in automatically, marked "check it".
+- **The credit is shown under the picture on the site** in the page's language: "Foto: …" on traveltalk.dk, "Photo: …" in English, "Foto: …" in German and Spanish, "Photo: …" in French. Also under the featured picture. Translations on traveltalk.travel show the same credit as the Danish picture.
+- **Missing alt text is filled in when the page is shown.** If an article has a picture with an empty alt text and the picture has one in Media, the site uses the one from Media. Fixing a picture once in Media fixes every article that uses it.
+- **Media → Library (list view)** has a new column, **Credit / alt**, and a filter: Missing credit, Missing alt text, Missing both, Credit to check.
+- **An "Image credits" box beside the editor** lists the pictures in the post that lack a credit or alt text, with a link to fix each one.
+- **When you publish,** a notice says if pictures lack a credit or alt text. In Settings you can choose to hold back instead: then a new post published from the editor stays a draft until every picture has a credit, unless the editor ticks "I have checked the rights".
+- **Media → Image check:**
+  - **Overview** counts every picture in published posts, pages and translations and shows how many lack a credit or alt text. Counting only reads.
+  - **Fix pictures** lists the pictures that need it, most used first, with a suggested credit to check, a licence choice and an alt text field. Nothing is saved until you tick a row and press Save. There is a daily limit (20 pictures by default).
+  - **Fetch credits** (on traveltalk.travel) gets the credits written on traveltalk.dk, so translations show them too.
+  - **Settings:** warn or hold back, credits on the site on or off, pictures a day, and a **Google update pause** that stops all saving in Fix pictures.
+
+### What you do differently
+- When you add a picture, fill in **Photo credit** and **Licence / source** in the media window (right-hand column, under the alt text). Write the photographer's name when there is one.
+- Unsplash+ and Getty pictures are fine when downloaded with our licence. A preview with a watermark is never licensed: do not use it.
+- If you cannot tell where an old picture comes from, do not guess. Leave it, and replace the picture with one we have the rights to.
+- Fix old pictures from **Media → Image check → Fix pictures**, a batch a day. Start on traveltalk.dk, then on traveltalk.travel press **Fetch credits**.
+- Alt texts written from the article's context: keep using **Translator → Alt texts** and Catch-up. Image check fills in plain alt texts only.
+
+### Good to know
+- The plugin never rewrites article texts. The credit and the alt text are added when the page is shown, so a fix in Media shows at once on every page that uses the picture, without changing the posts' "last modified" date.
+- Holding back only works for a person pressing Publish in the classic editor. LMG Translator, the publishing queue, scheduled posts and other automatic publishing are never held back, only listed in the box.
+- Pictures narrower than 200 px (icons, logos), maps and videos are not checked.
+- A caption that only names a bank ("Palawan, Unsplash") counts as credited ("Unsplash"), even though the photographer is not named.
+- How the credit looks under the featured picture depends on the theme. If it looks wrong in the header, turn off "Also under the featured picture" in Settings.
+- Fetch credits needs LMG Image Credits on traveltalk.dk as well. traveltalk.dk answers with credits only; nothing on either site is changed by fetching.
+- Tested: the credit rules and the page changes in an automatic test (26 checks). Not tested on a live WordPress yet: the media window fields, the editor box, Publish, the Library filter and Image check. Try them on traveltalk.dk first.
+
+### Older content
+- **Applies automatically from installation:** credits already in captions ("Foto: …") are shown and counted, and empty alt texts in articles are filled in from Media where Media has one.
+- **Needs a catch-up:** the roughly 4,400 pictures on traveltalk.dk and 470 on traveltalk.travel without any credit (count of 29 Nov 2026). Do them in daily batches from Media → Image check → Fix pictures, most used first. Never all at once, and not while a Google update is running.
+- **Translations:** show the Danish picture's credit after **Fetch credits** on traveltalk.travel. Their alt texts still come from Translator → Catch-up.
