@@ -507,7 +507,11 @@
   },
   "name:LMG Weekly Link Sweep": {
    "name": "LMG Weekly Link Sweep",
-   "version": "1.0",
+   "version": "1.2.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.2.0.zip",
+   "sha256": "b543dfdf8532665544b7eca468a80bb5e9668eeb7324b3381087aef64054fc89",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-weekly-link-sweep/RELEASE-NOTES.md",
+   "summary": "Weekly traffic health check under Tools \u2192 Link sweep: indexing, one address (www/no-www via QUIC.cloud), sitemap addresses, tracking held back by LiteSpeed, Consent Mode, double Google tags, server speed, duplicate hubs, broken-link trend, 404s. Includes 1.1.0 (menu links).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
