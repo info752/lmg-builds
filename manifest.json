@@ -754,12 +754,12 @@
   },
   "lmg-buildtrip/lmg-buildtrip.php": {
    "name": "LMG BuildTrip",
-   "version": "1.2.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.2.2.zip",
-   "sha256": "145d428c93ebfcfa56deef8c0a8ea0d6007fbe72f590d9bab418a13136b94d83",
+   "version": "1.2.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.2.3.zip",
+   "sha256": "31a4124f1863c9a856457165d5f515d4d50938e8becc01d91a2627d46eceadd6",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-buildtrip/RELEASE-NOTES.md",
-   "summary": "Front-page box \"Hvem kan levere din rejse?\" fits narrow columns (cards stack, no split words, buttons wrap); choice a now reads \"Jeg planlægger selv\" / \"Se hvem der kører derhen\".",
-   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit 9f0f25f",
+   "summary": "Front-page box fits narrow columns (cards stack, no split words, buttons wrap); choice a reads \"Jeg planlægger selv\" / \"Se hvem der rejser dertil\"; \"dertil\" instead of \"derhen\".",
+   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit e5d64e9",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
