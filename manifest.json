@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -179,15 +179,14 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.9.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.9.0.zip",
-   "sha256": "5580101604170e5e2f40f9d1478d045857cc08db1f6db6224df6dddba0ff4e22",
+   "version": "3.10.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.10.0.zip",
+   "sha256": "79b758c937ab9d69193e8008064c9b6cabea5eef865f849aeda2bc2a6f851d88",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "New LeisureIntel → Pitch facts: per destination, what we have published and the interest (Google searches + Trends per market, our Search Console numbers), exported as Teaser (mail 1) or Full (mail 2), PDF or Word. Only dated numbers with their source.",
-   "built_from": "lmg-builds leisureintel-3.8.0 + class-li-pitchfacts.php",
+   "summary": "New LeisureIntel → Outreach: up to 5 numbered link asks a week, each with a ready email (Copy / Open in my mail, then Sent). Dead pages get a one-click 301 in Rank Math; lost links, provider profiles, DataForSEO link gap (capped $5/month) and your own contacts. Nothing is sent from the site.",
+   "built_from": "lmg-builds leisureintel-3.9.0 + class-li-outreach.php",
    "sites": [
-    "traveltalk.dk",
-    "traveltalk.travel"
+    "traveltalk.dk"
    ]
   },
   "lmg-ga4-key/lmg-ga4-key.php": {
