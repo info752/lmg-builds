@@ -2,6 +2,30 @@
 
 For G and the editors. Newest first.
 
+## 1.3.0 – 13 Dec 2026
+
+### New
+- **Dead links can now be fixed, not just listed.** Under Tools → Link repair → "1. Links that detour", the dead links are grouped by address, with the most-linked ones first. Each address shows which posts link to it and a suggested page to lead to (a category or page with the same name, or the best title match). You can pick another suggestion or paste any address.
+- Three ways to fix each one:
+  - **Forward the old address** (recommended): adds a permanent redirect in Rank Math. This fixes every link to it at once, including links from other sites and old bookmarks.
+  - **Change the links**: writes the new address into each post.
+  - **Remove the link, keep the text**: for links that should not lead anywhere.
+- Tick what you want per row and press **Fix selected**. Rows left on "Leave" are not touched.
+
+### What you do differently
+- Press **Scan again**, go through the dead links table, and choose an action for the rows you are sure of. Open the suggestion first (the "Open suggestion" link) if in doubt.
+- After forwarding, the links in the posts become detours. Press Scan again and then **Apply**, so they point straight at the new page.
+
+### Good to know
+- Up to 60 addresses are shown at a time. Fix those, scan again, and the next ones appear.
+- **Undo all** also restores links that were changed or removed. Forwardings are switched off in Rank Math → Redirections.
+- The suggestion is a best guess from the address's words. Check it before you fix.
+- Tested in a local WordPress with Rank Math: suggestion, change links, remove link, Undo, and creating the forwarding. The forwarding itself was not tested on a live site.
+- Translations (on traveltalk.travel) are not part of the scan, as before.
+
+### Older content
+- Not affected until you act. The dead links found by earlier scans show up with fix options after the next "Scan again".
+
 ## 1.2.1 – 27 Nov 2026
 
 ### Fixed
