@@ -1,5 +1,20 @@
 # LMG Page Speed release notes
 
+## 1.2.1 (12 December 2026)
+
+### New
+- **The warm-up now runs on traveltalk.travel too.** On .travel, 1.2.0 still skipped every run as "server busy". The host doesn't let the plugin see how many processors the server has, so the plugin guessed a small server and the limit stayed too low. Where the number of processors can't be seen, the load figure is no longer used at all. The warm-up watches its own pages instead: if one takes over 10 seconds to build, it stops and tries again 10 minutes later.
+
+### What you do differently
+- Nothing.
+
+### Good to know
+- Checked on the live servers on 12 December. Pages the warm-up opens are then fast for visitors (0.09 seconds against 1.1 seconds), for both the direct route and the public address. Phones get their own cached copy, and the warm-up fills that one too.
+- The settings page now says whether the processor count is known on this server.
+
+### Older content
+- Applies automatically from installation on. Within about 3 hours the warm-up has gone through all of .travel's roughly 370 pages.
+
 ## 1.2.0 (12 December 2026)
 
 ### New
