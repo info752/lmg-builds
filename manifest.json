@@ -716,11 +716,11 @@
   },
   "lmg-link-repair/lmg-link-repair.php": {
    "name": "LMG Link Repair",
-   "version": "1.3.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-link-repair/lmg-link-repair-1.3.0.zip",
-   "sha256": "e41bed46ca9b27be19b5e23182757f12ca7569f048c4c8196d680e7452fb2112",
+   "version": "1.3.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-link-repair/lmg-link-repair-1.3.1.zip",
+   "sha256": "67647fcfc7ecb8a016dfcc0ab118ac5c166b9be0fb6da7a717804e6d5ec6631a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-link-repair/RELEASE-NOTES.md",
-   "summary": "Dead links get fix options: a suggested page per dead address, then forward it (Rank Math redirect), change the links, or remove the link and keep the text. 1.2.x: batched Apply, orphan hubs.",
+   "summary": "Dead links are checked on the live site before they are listed (no more working airport/plugin pages shown as dead); fix options per dead address (1.3.0).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

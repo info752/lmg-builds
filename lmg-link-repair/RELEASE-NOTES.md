@@ -2,6 +2,23 @@
 
 For G and the editors. Newest first.
 
+## 1.3.1 – 13 Dec 2026
+
+### Fixed
+- **Working pages were listed as dead.** 1.3.0 judged links only by looking in the database. That missed pages that exist in other ways, such as airport pages (for example Københavns Lufthavn), pages made by plugins, and old addresses WordPress still finds by name. Now every link that looks dead is opened on the live site first. Only links that really answer "not found" are listed as dead. Links that work through a forwarding are listed as detours instead, so Apply can point them straight at the page.
+- **Old list hidden until you scan again.** A list from an earlier scan is not shown with fix options. You see a note asking you to press "Scan again" instead.
+- **Fix selected checks again.** Just before fixing, each address is opened once more. If it works by then, it is left alone.
+
+### What you do differently
+- After updating, press **Scan again** and wait until it finishes. It takes longer than before, because it opens each suspect link one at a time, with a short pause so the site is never strained.
+
+### Good to know
+- If the site answers "busy" or is slow during the scan, those links are left out, not called dead. A line under the result says how many. Scan again later to check them.
+- Tested in a local WordPress: a plugin-made page is no longer listed as dead, a truly missing page is, and a link that works through a forwarding is listed as a detour.
+
+### Older content
+- The list from an earlier scan is not used. Press Scan again once after updating.
+
 ## 1.3.0 – 13 Dec 2026
 
 ### New
