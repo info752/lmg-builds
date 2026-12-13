@@ -2,7 +2,13 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
-## 2.28.0 – 12 Dec 2026 (test build, not offered as an update yet)
+## 2.28.1 – 13 Dec 2026
+
+### Fixed
+- **Old waiting translations no longer ask a confusing question.** Some waiting translations were older than the translation the page already uses, because a newer one had been accepted since (seen on .travel post 1964, which had a waiting one from 21 Oct). These are now removed automatically when the edit screen opens, and Accept on one says so. Nothing on the page changes.
+- **"This proposal is older than your page"** replaces the old "Your text changed…" screen. It says plainly what happened, and it shows what is live now and what is waiting, and its first button, "Keep the live version (safe)", is the one to press when in doubt.
+
+## 2.28.0 – 12 Dec 2026
 
 The plan agreed on 12 Dec: one goal on top of the steps, and two ways to reach it. We decide together when it goes live, after testing. Includes 2.27.6, 2.27.5 and 2.27.4.
 
