@@ -1,5 +1,23 @@
 # LMG Page Speed release notes
 
+## 1.2.2 (13 December 2026)
+
+### New
+- **Fast catch-up after the whole cache is emptied.** LiteSpeed empties the whole page cache every time a plugin or theme is updated (on traveltalk.dk also every time a post or page is saved). Until now the warm-up carried on at its normal pace, so on a day with many updates most pages stayed slow. Now the plugin notices each full clear and re-warms the whole site from the top: 60 pages every 2 minutes until it has been round once. That is about an hour on traveltalk.travel and a few hours on traveltalk.dk.
+- **Pages that forward elsewhere are skipped.** Some translations live on one site but forward visitors to the other (for example the Swedish, Norwegian and Finnish ones on .travel, and the German and English ones on .dk), and some language section pages forward to the language front page. The warm-up counted each of these as an error. It now leaves out pages that belong to another site, and pages that forwarded are left out for a week before it tries them again.
+- **Clearer report.** "Blocked by the host's browser check" now really means that. When the site was closed for a moment during a plugin update, or the host's limit for the site was reached, the report says "Site briefly closed", which needs nothing from you.
+- **Gentler on the server.** A short pause between pages, and a run stops after the site says "busy" three times, then tries again later.
+
+### What you do differently
+- Nothing. Tip: installing plugin updates in one go, once a day, keeps the site fast for longer, because each update empties the cache.
+
+### Good to know
+- Tools → LMG Page Speed now shows when the whole cache was last emptied and whether a catch-up is running. The daily check lists how often the cache was emptied in the last 24 hours, and does not raise the warm-up pace when the cache was emptied shortly before the check (a cold result is then expected).
+- Tested on a local test site: catch-up, skipping forwarded pages, and stopping when the site is busy. Not yet tested on the live sites; the first real catch-up happens when this update itself is installed.
+
+### Older content
+- Applies automatically from installation on. Nothing to catch up by hand.
+
 ## 1.2.1 (12 December 2026)
 
 ### New
