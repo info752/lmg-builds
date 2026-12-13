@@ -782,16 +782,16 @@
   },
   "lmg-page-speed/lmg-page-speed.php": {
    "name": "LMG Page Speed",
-   "version": "1.2.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.2.2.zip",
-   "sha256": "8eafe5827b270891c873b9198886f25535b55fc93cc839e102b7ad13fa6602c4",
+   "version": "1.2.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.2.3.zip",
+   "sha256": "de8de77991443e8442c2e0d0081813d43830455c1e7e905d6bc18e6b49edd865",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-page-speed/RELEASE-NOTES.md",
-   "summary": "Re-warms the whole site within about an hour after each full cache clear (plugin updates), skips pages that forward elsewhere, and reports update pauses as \"site briefly closed\" instead of errors.",
+   "summary": "Shows the host's 508 limit in red with page and time, rests 30 minutes when it is hit, and lists what cleared cached pages.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
    ],
-   "built_from": "github.com-new 8edd647"
+   "built_from": "github.com-new 4f8a3df"
   },
   "lmg-image-credits/lmg-image-credits.php": {
    "name": "LMG Image Credits",
