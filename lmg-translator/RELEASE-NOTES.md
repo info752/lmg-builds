@@ -2,6 +2,21 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.28.0 – 12 Dec 2026 (test build, not offered as an update yet)
+
+The plan agreed on 12 Dec: one goal on top of the steps, and two ways to reach it. We decide together when it goes live, after testing. Includes 2.27.6, 2.27.5 and 2.27.4.
+
+### New
+- **Goal bar** on top of the steps: the goal (top of Google for the page's keyword, with a page that answers Google's people-first questions better than the pages ranking now), and four numbers: **Google position** and **Google clicks** (Search Console, 90 days), **page views** (30 days, counted on the site) and the **Rank Math checklist**. Rank Math shows "Aim for 80. More is not the goal": pushing it to the maximum is how filler gets written.
+- **LeisureIntel says:** where LeisureIntel's audit has a verdict waiting for the page (improve, redirect, …), it is shown in the bar with its reason.
+- **Go for it.** Generator prepares and accepts the open steps by itself (Structure, Tone, keyword, links out, boxes, AI answers). Then Claude scores the page before and after against Google's people-first questions (original, complete, beyond the obvious, written for people, best information first …). If the page did not get better, everything is put back at once. If it did, the score and what is still weak are shown, with **Regret the whole run**.
+- **I decide** is the steps below, one by one, as before.
+- **Show 2–3 routes.** Claude reads the page, its search numbers and LeisureIntel's verdict, and proposes 2 or 3 different ways to the same goal (for example sharpen the answer page, or split a page that sits between two subjects). **Choose this route** makes Go for it run only that route's steps; the part done by hand (Deepen, splitting) is said in words.
+
+### Good to know
+- Deepen (new sections) and links from other pages stay with you: they write new text or change other pages.
+- Go for it asks you to press Update first if you have unsaved edits. Keep the page open while it runs (a few minutes).
+
 ## 2.27.6 – 12 Dec 2026
 
 ### New: translations follow the Danish text (off until you switch it on)
