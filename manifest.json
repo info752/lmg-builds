@@ -782,16 +782,16 @@
   },
   "lmg-page-speed/lmg-page-speed.php": {
    "name": "LMG Page Speed",
-   "version": "1.2.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.2.1.zip",
-   "sha256": "2eec8beb10a8cd4dc38e5459ae3494544e70371677055f1cfbf63020d6b4757b",
+   "version": "1.2.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.2.2.zip",
+   "sha256": "8eafe5827b270891c873b9198886f25535b55fc93cc839e102b7ad13fa6602c4",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-page-speed/RELEASE-NOTES.md",
-   "summary": "The warm-up now runs on traveltalk.travel too: where the host hides the processor count, the load figure is no longer used; the warm-up stops by itself if pages get very slow.",
+   "summary": "Re-warms the whole site within about an hour after each full cache clear (plugin updates), skips pages that forward elsewhere, and reports update pauses as \"site briefly closed\" instead of errors.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
    ],
-   "built_from": "github.com-new 5d751d9"
+   "built_from": "github.com-new 8edd647"
   },
   "lmg-image-credits/lmg-image-credits.php": {
    "name": "LMG Image Credits",
