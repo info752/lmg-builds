@@ -1,5 +1,22 @@
 # LeisureIntel – release notes
 
+## 3.10.0 – 13 Dec 2026
+
+**New: LeisureIntel → Outreach** (link asks with ready emails)
+- Up to 5 numbered suggestions a week. Pick one, press **Copy email** (or **Open in my mail**), paste and send from your own mail, then press **Sent**. Nothing is ever sent from the site.
+- **Fix a dead page**: other sites link to a page of ours that is gone. The best live page is suggested; **Add 301 in Rank Math** puts those links back to work in one click.
+- **Lost link**: a site that linked to us removed the link in the last 60 days; a short, polite mail asks for it back.
+- **Provider profile**: providers in Planlæg din rejse whose own site does not link to their profile yet; the mail includes a ready link code and says the profile stays either way.
+- **Link gap** (DataForSEO): sites that link to two or more similar travel sites (editable list) but not to us, with their exact page and the page of ours that fits. A site with no fitting page of ours is left out. About $0.15 a run; monthly cap (default $5) shown on the page.
+- **Add a contact of your own**: tourist office or other site + our page to pitch; the email is written for you (tourist offices: press list + link).
+- **Waiting**: a sent ask is ticked off by itself when LMG Backlinks sees a live link from that site; "Got the link" does it by hand.
+- Emails are in Danish to .dk addresses from traveltalk.dk, otherwise in English. The To address you type is remembered per site. Signature under Settings.
+
+**Good to know**
+- Runs by itself once a week (free sources always; link gap only when fewer than 5 are open and the cap allows).
+- One ask per site, never a paid link, and a listing never depends on a link.
+- Built from 3.9.0; nothing else changed. Tested in a local WordPress with a DataForSEO mock, not yet against the live DataForSEO Backlinks API.
+
 ## 3.9.0 – 12 Dec 2026
 
 **New: LeisureIntel → Pitch facts** (for tourist office and provider pitches)
