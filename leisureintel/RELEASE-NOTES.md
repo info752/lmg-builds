@@ -1,5 +1,25 @@
 # LeisureIntel – release notes
 
+## 3.9.0 – 12 Dec 2026
+
+**New: LeisureIntel → Pitch facts** (for tourist office and provider pitches)
+- Make one pitch per destination and partner (e.g. Filippinerne for Bohol Tourism Office). A category with the same name is picked for you.
+- **1. What we have published**: the articles (categories + title words + IDs you add), their language versions on this site, translations on the sister site (traveltalk.travel), Google numbers (Search Console via Rank Math, last 90 days), shares from LeisureSocial, YouTube videos found in the articles, and social posts you add by hand. Untick an article to leave it out.
+- **2. Interest**: per market (Denmark, Norway, Sweden, Finland; optional UK, Germany, France, Spain) the Google searches a month (Google Ads, 12-month average, last month, busiest month) and the Google Trends direction (Travel category, last 12 months against the 12 before), plus the searches that found our pages. One click, DataForSEO, about $0.09 per market.
+- **3. Export**: **Teaser** (top numbers only, for mail 1; also as email text to copy) or **Full** (everything, for mail 2), as PDF (print page) or Word. A log shows what was exported when.
+
+**No bullshit rules built in**
+- Every number carries its date and source. A number without a date (video views, social reach) is not used.
+- Variants Google counts together are counted once. Too few searches or too little Trends data is said as such, never as 0 or a guess.
+- Videos only go in when ticked "Ours"; a warning shows if the channel is not one of ours. Numbers older than 30 days are flagged before you send.
+
+**Connections (optional, at the bottom of a pitch)**
+- YouTube API key for automatic view counts (without it, type views with the date).
+- Sister site + shared key: the same key on traveltalk.dk and traveltalk.travel lets .dk read the .travel translations and their Google numbers. Both need 3.9.0.
+
+**Good to know**
+- Built from 3.8.0; nothing else changed. The export is in English ("Name in the export" sets e.g. "the Philippines").
+
 ## 3.8.0 – 6 Dec 2026
 
 **New**
