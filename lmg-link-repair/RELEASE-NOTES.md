@@ -2,6 +2,23 @@
 
 For G and the editors. Newest first.
 
+## 1.3.2 – 13 Dec 2026
+
+### Fixed
+- **Undo is now safe.** Until now, "Undo all" wrote back a full copy of each post as it was before Link repair's first change, some of them weeks old. That would have wiped every edit made since (977 posts on traveltalk.dk). "Undo link changes" now puts back only the exact links Link repair changed, in the post as it is today. Everything else stays. The old full copies are never written back.
+- **Undo hub links is safe too.** It now removes only the "Læs også" list Link repair added, and keeps every other edit to the hub page.
+
+### What you do differently
+- Nothing new. The button is now called "Undo link changes".
+
+### Good to know
+- Undo covers changes made from this version on. Link changes made by older versions (the detour fixes in November) cannot be undone from here any more. They were correct fixes, so there is no reason to.
+- If a post was edited so a changed link is no longer there, Undo leaves that spot alone and says how many it skipped.
+- Tested in a local WordPress: Undo after Apply and after "Remove the link" put the links back and kept a later edit, and an old full copy was left untouched. Undo hub links removed only the added list.
+
+### Older content
+- The old full copies stay stored but are no longer used.
+
 ## 1.3.1 – 13 Dec 2026
 
 ### Fixed
