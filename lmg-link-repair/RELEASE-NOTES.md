@@ -2,6 +2,40 @@
 
 For G and the editors. Newest first.
 
+## 1.3.2 – 13 Dec 2026
+
+### Fixed
+- **Undo is now safe.** Until now, "Undo all" wrote back a full copy of each post as it was before Link repair's first change, some of them weeks old. That would have wiped every edit made since (977 posts on traveltalk.dk). "Undo link changes" now puts back only the exact links Link repair changed, in the post as it is today. Everything else stays. The old full copies are never written back.
+- **Undo hub links is safe too.** It now removes only the "Læs også" list Link repair added, and keeps every other edit to the hub page.
+
+### What you do differently
+- Nothing new. The button is now called "Undo link changes".
+
+### Good to know
+- Undo covers changes made from this version on. Link changes made by older versions (the detour fixes in November) cannot be undone from here any more. They were correct fixes, so there is no reason to.
+- If a post was edited so a changed link is no longer there, Undo leaves that spot alone and says how many it skipped.
+- Tested in a local WordPress: Undo after Apply and after "Remove the link" put the links back and kept a later edit, and an old full copy was left untouched. Undo hub links removed only the added list.
+
+### Older content
+- The old full copies stay stored but are no longer used.
+
+## 1.3.1 – 13 Dec 2026
+
+### Fixed
+- **Working pages were listed as dead.** 1.3.0 judged links only by looking in the database. That missed pages that exist in other ways, such as airport pages (for example Københavns Lufthavn), pages made by plugins, and old addresses WordPress still finds by name. Now every link that looks dead is opened on the live site first. Only links that really answer "not found" are listed as dead. Links that work through a forwarding are listed as detours instead, so Apply can point them straight at the page.
+- **Old list hidden until you scan again.** A list from an earlier scan is not shown with fix options. You see a note asking you to press "Scan again" instead.
+- **Fix selected checks again.** Just before fixing, each address is opened once more. If it works by then, it is left alone.
+
+### What you do differently
+- After updating, press **Scan again** and wait until it finishes. It takes longer than before, because it opens each suspect link one at a time, with a short pause so the site is never strained.
+
+### Good to know
+- If the site answers "busy" or is slow during the scan, those links are left out, not called dead. A line under the result says how many. Scan again later to check them.
+- Tested in a local WordPress: a plugin-made page is no longer listed as dead, a truly missing page is, and a link that works through a forwarding is listed as a detour.
+
+### Older content
+- The list from an earlier scan is not used. Press Scan again once after updating.
+
 ## 1.3.0 – 13 Dec 2026
 
 ### New
