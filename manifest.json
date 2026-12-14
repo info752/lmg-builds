@@ -4,11 +4,11 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.29.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.29.1.zip",
-   "sha256": "8880d5394b1edb5111cff7d18fa25b45bb77cecd613c5f5903223976f0f4eb3c",
+   "version": "2.29.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.29.2.zip",
+   "sha256": "c825254467da6e80946be97a6da6d4e5f0691c76891e195188cce9b51e22f39a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.29.1: Swedish front-page language link now points straight to /sv/ (no redirect), /sv/ carries the edition links; offered on all five sites from now on. 2.29.0: Two editions that help each other in search: language button in the header (every language; exact translation, else that language's home page), front pages of every language edition linked with hreflang (da, da-DK, sv, no, fi, en, de, fr, es, it; x-default .travel), /se/ /no/ /fi/ pages in their own language, theme texts (menus, footer, newsletter, cookie banner) translated on language pages, brand schema (.dk da-DK + areaServed Denmark, no Article on front pages), noindex for translations still in Danish, weekly Edition check. Includes 2.28.1.",
+   "summary": "2.29.2: language button stays in the top row on laptop widths (globe only 1025-1279 px, tighter menu), Purge All runs by itself once after each Generator update. 2.29.1: Swedish front-page language link now points straight to /sv/ (no redirect), /sv/ carries the edition links; offered on all five sites from now on. 2.29.0: Two editions that help each other in search: language button in the header (every language; exact translation, else that language's home page), front pages of every language edition linked with hreflang (da, da-DK, sv, no, fi, en, de, fr, es, it; x-default .travel), /se/ /no/ /fi/ pages in their own language, theme texts (menus, footer, newsletter, cookie banner) translated on language pages, brand schema (.dk da-DK + areaServed Denmark, no Article on front pages), noindex for translations still in Danish, weekly Edition check. Includes 2.28.1.",
    "built_from": "live 2.28.1 + includes/class-lmgt-edition.php, class-lmgt-chrome.php, class-lmgt-health.php",
    "sites": [
     "traveltalk.dk",

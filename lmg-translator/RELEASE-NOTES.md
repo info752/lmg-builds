@@ -2,6 +2,21 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.29.2 – 14 Dec 2026
+
+### New
+- **The language button stays in the top row.** On laptop-width screens (1025–1279 px) the menu no longer drops the language button to a second line: the button shows only the globe there, and the menu items sit a little closer (slightly smaller text below 1180 px). Wider screens and mobile are unchanged.
+- **The cache is emptied by itself after an update.** The first time wp-admin opens after Generator is updated, it runs LiteSpeed "Purge All" once, so no cached page keeps pointing at old design files.
+
+### What you do differently
+- Nothing. You no longer need to purge by hand after a Generator update.
+
+### Good to know
+- Tested on traveltalk.dk at 1030, 1130, 1180, 1280 px and on mobile.
+
+### Older content
+- Not affected.
+
 ## 2.29.1 – 14 Dec 2026
 
 ### Fixed
