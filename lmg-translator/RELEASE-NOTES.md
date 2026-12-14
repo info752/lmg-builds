@@ -2,6 +2,22 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.29.1 – 14 Dec 2026
+
+### Fixed
+- **The Swedish front-page link pointed at a redirect.** /se/ on traveltalk.dk forwards to /sv/, so the language links on every edition front page now point straight to /sv/, where Swedish readers land. Any other forwarded home page is followed the same way (checked once a day).
+- **/sv/ on traveltalk.dk now carries the edition language links** like /no/ and /fi/ do.
+
+### What you do differently
+- Nothing. Update from Tools → LMG Updates. From this version Generator is offered on all five sites (traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com, think-smarter.net), so later versions arrive by themselves.
+
+### Good to know
+- After updating, LiteSpeed Cache → Purge All once, so cached pages show the new language links at once (otherwise they catch up as the cache expires).
+- On winetalk.dk, worldsporttalk.com and think-smarter.net the two-edition features stay quiet: they only work between traveltalk.dk and traveltalk.travel.
+
+### Older content
+- Applies automatically from installation on. No catch-up needed.
+
 ## 2.29.0 – 14 Dec 2026
 
 traveltalk.dk owns the Danish and Nordic brand, traveltalk.travel serves everyone else, and the two sites point Google to each other instead of competing. Install on traveltalk.dk first, then traveltalk.travel (the front-page language links only add up when both run 2.29.0).

@@ -1,0 +1,13 @@
+name: Manifest check
+on:
+  pull_request:
+    paths: ["manifest.json", "tools/check_manifest.py"]
+jobs:
+  sites:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: git show origin/${{ github.base_ref }}:manifest.json > /tmp/base.json
+      - run: python3 tools/check_manifest.py /tmp/base.json
