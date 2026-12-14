@@ -4,15 +4,18 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.29.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.29.0.zip",
-   "sha256": "b9e2b3c00b5bb0354dcec8b0c8d54a5cdee1462f0ebe0426140dce5d8989cf78",
+   "version": "2.29.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.29.1.zip",
+   "sha256": "8880d5394b1edb5111cff7d18fa25b45bb77cecd613c5f5903223976f0f4eb3c",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Two editions that help each other in search: language button in the header (every language; exact translation, else that language's home page), front pages of every language edition linked with hreflang (da, da-DK, sv, no, fi, en, de, fr, es, it; x-default .travel), /se/ /no/ /fi/ pages in their own language, theme texts (menus, footer, newsletter, cookie banner) translated on language pages, brand schema (.dk da-DK + areaServed Denmark, no Article on front pages), noindex for translations still in Danish, weekly Edition check. Includes 2.28.1.",
+   "summary": "2.29.1: Swedish front-page language link now points straight to /sv/ (no redirect), /sv/ carries the edition links; offered on all five sites from now on. 2.29.0: Two editions that help each other in search: language button in the header (every language; exact translation, else that language's home page), front pages of every language edition linked with hreflang (da, da-DK, sv, no, fi, en, de, fr, es, it; x-default .travel), /se/ /no/ /fi/ pages in their own language, theme texts (menus, footer, newsletter, cookie banner) translated on language pages, brand schema (.dk da-DK + areaServed Denmark, no Article on front pages), noindex for translations still in Danish, weekly Edition check. Includes 2.28.1.",
    "built_from": "live 2.28.1 + includes/class-lmgt-edition.php, class-lmgt-chrome.php, class-lmgt-health.php",
    "sites": [
     "traveltalk.dk",
-    "traveltalk.travel"
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
