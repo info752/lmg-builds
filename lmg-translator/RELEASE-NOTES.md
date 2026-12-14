@@ -2,6 +2,44 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.29.1 – 14 Dec 2026
+
+### Fixed
+- **The Swedish front-page link pointed at a redirect.** /se/ on traveltalk.dk forwards to /sv/, so the language links on every edition front page now point straight to /sv/, where Swedish readers land. Any other forwarded home page is followed the same way (checked once a day).
+- **/sv/ on traveltalk.dk now carries the edition language links** like /no/ and /fi/ do.
+
+### What you do differently
+- Nothing. Update from Tools → LMG Updates. From this version Generator is offered on all five sites (traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com, think-smarter.net), so later versions arrive by themselves.
+
+### Good to know
+- After updating, LiteSpeed Cache → Purge All once, so cached pages show the new language links at once (otherwise they catch up as the cache expires).
+- On winetalk.dk, worldsporttalk.com and think-smarter.net the two-edition features stay quiet: they only work between traveltalk.dk and traveltalk.travel.
+
+### Older content
+- Applies automatically from installation on. No catch-up needed.
+
+## 2.29.0 – 14 Dec 2026
+
+traveltalk.dk owns the Danish and Nordic brand, traveltalk.travel serves everyone else, and the two sites point Google to each other instead of competing. Install on traveltalk.dk first, then traveltalk.travel (the front-page language links only add up when both run 2.29.0).
+
+### New
+- **Language button in the header.** The 🌐 button now sits at the end of the top menu (and in the mobile menu), not in the lower-left corner. It always lists Dansk, Svenska, Norsk, Suomi, English, Deutsch, Français, Español and Italiano. A language opens the same article when it exists in that language; otherwise it opens that language's home page (/sv/, /no/, /fi/ on traveltalk.dk; traveltalk.travel and /de/ /fr/ /es/ /it/ there). Settings → Language switcher can put it back in the corner.
+- **Edition front pages point to each other.** traveltalk.dk, /se/, /no/, /fi/, traveltalk.travel and its /de/ /fr/ /es/ /it/ front pages carry the same language links (da, da-DK, sv, no, fi, en, de …, x-default = traveltalk.travel). This replaces the old da/en pair and the one-page links that "TT Nordic hreflang" printed on /no/ and /fi/.
+- **Danish is listed as da and da-DK** in every language set.
+- **/se/, /no/ and /fi/ pages speak their language to Google.** They said da-DK; now `<html lang>`, og:locale and the schema say sv, nb or fi, and the menus there use the Norwegian, Swedish or Finnish menu labels.
+- **Theme texts in the page's language.** On language pages the header, footer, newsletter boxes and cookie banner are shown in that language (Swedish, Norwegian, Finnish on traveltalk.dk; German, French, Spanish, Italian on traveltalk.travel). The article itself is never touched. Settings → Two editions has a box for extra texts and corrections.
+- **Menu labels are translated once a day** for every language, by themselves, when new menu items appear (Markets → Menu labels still lets you correct them).
+- **Brand schema.** traveltalk.dk: WebSite inLanguage da-DK, Organization areaServed Denmark. traveltalk.travel never claims Denmark. Front pages no longer carry Article/NewsArticle schema.
+- **Placeholders stay out of Google.** A translation whose text is still mostly in the original language gets noindex, follow and leaves the language links, until its text is translated. None were found on 14 Dec; this is a guard.
+- **Edition check (weekly).** Generator → Edition check looks at the sites the way Google does once a week: language links on both sites and back, canonical, page language, brand schema, theme texts left untranslated, placeholders that are indexed. "Run now" runs it at once; a red line on the Dashboard says when something needs fixing.
+
+### Changed
+- The "TravelTalk på norsk vokser…" and "suomeksi kasvaa…" lines are no longer printed on every page. A reader who picks Norsk or Suomi on an untranslated article lands on /no/ or /fi/, and only there a one-line note says the article isn't in that language yet.
+
+### Good to know
+- Nothing is deleted or unpublished. Everything new can be switched off in Settings.
+- traveltalk.travel's menu language codes ("Botswana DE") are gone: LMG Menu Languages was switched off there on 14 Dec (it can be switched on again).
+
 ## 2.28.1 – 13 Dec 2026
 
 ### Fixed

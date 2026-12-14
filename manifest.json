@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.28.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.28.1.zip",
-   "sha256": "fb883ea81e5298dbb0af6c7ec9e6b107b1060ea1154197eddc39db7cc9318bf1",
+   "version": "2.29.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.29.1.zip",
+   "sha256": "8880d5394b1edb5111cff7d18fa25b45bb77cecd613c5f5903223976f0f4eb3c",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "Old waiting translations older than the one in use are removed automatically; the \"older proposal\" screen now says what is live and what is waiting, with \"Keep the live version (safe)\" first. Goal bar on top of the steps (Google position + clicks, page views, Rank Math floor 80, LeisureIntel verdict); start choice \"Go for it\" (runs all steps, keeps the run only if a Google helpful-content check scores it better, one Regret for the whole run) or \"I decide\"; 2-3 routes per page. Includes 2.27.6 (translations follow .dk text, off until switched on), 2.27.5, 2.27.4.",
-   "built_from": "2.28.0 + Store::pending_outdated, clearer changed_screen",
+   "summary": "2.29.1: Swedish front-page language link now points straight to /sv/ (no redirect), /sv/ carries the edition links; offered on all five sites from now on. 2.29.0: Two editions that help each other in search: language button in the header (every language; exact translation, else that language's home page), front pages of every language edition linked with hreflang (da, da-DK, sv, no, fi, en, de, fr, es, it; x-default .travel), /se/ /no/ /fi/ pages in their own language, theme texts (menus, footer, newsletter, cookie banner) translated on language pages, brand schema (.dk da-DK + areaServed Denmark, no Article on front pages), noindex for translations still in Danish, weekly Edition check. Includes 2.28.1.",
+   "built_from": "live 2.28.1 + includes/class-lmgt-edition.php, class-lmgt-chrome.php, class-lmgt-health.php",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
