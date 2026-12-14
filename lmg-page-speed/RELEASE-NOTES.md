@@ -1,5 +1,21 @@
 # LMG Page Speed release notes
 
+## 1.2.4 (14 December 2026)
+
+### New
+- **Visitor statistics start after the page shows.** On a phone, the .dk front page's top picture arrived in 0.2 seconds but was only shown after about 4.5 seconds, because the phone first ran scripts. The biggest of these was Burst Statistics (up to 1.2 seconds per page view). Burst's script now starts once the page has loaded and the phone has a free moment (at most 2 seconds later). It works the same on every site where Burst runs.
+
+### What you do differently
+- Nothing. The fix can be switched off under Tools → LMG Page Speed → "Visitor statistics start after the page shows".
+
+### Good to know
+- Burst still counts visits. A visitor who leaves within the first second or two may be missed, so Burst's numbers can drop very slightly. Google Analytics is not affected.
+- Burst still waits for the cookie consent exactly as before.
+- Tested in a browser on a copy of the .travel front page: Burst's script starts after the page has loaded and sets itself up in the same way as without the fix. The gain on a phone has not been measured on the live site yet (expected: the top picture shows up to about a second sooner).
+
+### Older content
+- Applies automatically from installation on, on every page.
+
 ## 1.2.3 (13 December 2026)
 
 ### New
