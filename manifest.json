@@ -789,7 +789,10 @@
    "summary": "Includes 1.2.3 (508s shown in red, warm-up rests at the host limit, list of what cleared cached pages). New: Burst Statistics starts after the page has loaded, so phones show the page sooner.",
    "sites": [
     "traveltalk.dk",
-    "traveltalk.travel"
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ],
    "built_from": "github.com-new 90c1939"
   },
