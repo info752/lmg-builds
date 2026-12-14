@@ -312,10 +312,10 @@
    "name": "LMG Faktabokse",
    "version": "1.4.0",
    "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.4.0.zip",
-   "sha256": "4acacc7581a330f23b0f54151d478168c0876ac6481bc1382b3b3864bcc55b10",
+   "sha256": "5c43b41be8f8fa624969cb03d8c769d846203737c60a5798b3eb2b4f23018890",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-faktabokse/RELEASE-NOTES.md",
    "summary": "Clickable images in posts: opens large with a button to the destination's hub; back link on the hub. Render-time only.",
-   "built_from": "github.com-new ce189cb",
+   "built_from": "github.com-new 86cc7fd",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
