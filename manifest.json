@@ -310,12 +310,12 @@
   },
   "name:LMG Faktabokse": {
    "name": "LMG Faktabokse",
-   "version": "1.3.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.3.0.zip",
-   "sha256": "01ab384a34461d391d5da29f9c0430f8f6a7372d2b71e4be53f44d00ecfc98e8",
+   "version": "1.4.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.4.0.zip",
+   "sha256": "5c43b41be8f8fa624969cb03d8c769d846203737c60a5798b3eb2b4f23018890",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-faktabokse/RELEASE-NOTES.md",
-   "summary": "Wine facts on winetalk, sport facts on worldsporttalk; travel sites unchanged.",
-   "built_from": "github.com-new 520d0d0",
+   "summary": "Clickable images in posts: opens large with a button to the destination's hub; back link on the hub. Render-time only.",
+   "built_from": "github.com-new 86cc7fd",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
