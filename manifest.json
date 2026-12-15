@@ -782,16 +782,19 @@
   },
   "lmg-page-speed/lmg-page-speed.php": {
    "name": "LMG Page Speed",
-   "version": "1.2.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.2.2.zip",
-   "sha256": "8eafe5827b270891c873b9198886f25535b55fc93cc839e102b7ad13fa6602c4",
+   "version": "1.2.4",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-page-speed/lmg-page-speed-1.2.4.zip",
+   "sha256": "6a5dafdeb937a74ef7737f7430bea62ee3c0a1a4bc3578b1ce7ef35cbeeb932a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-page-speed/RELEASE-NOTES.md",
-   "summary": "Re-warms the whole site within about an hour after each full cache clear (plugin updates), skips pages that forward elsewhere, and reports update pauses as \"site briefly closed\" instead of errors.",
+   "summary": "Includes 1.2.3 (508s shown in red, warm-up rests at the host limit, list of what cleared cached pages). New: Burst Statistics starts after the page has loaded, so phones show the page sooner.",
    "sites": [
     "traveltalk.dk",
-    "traveltalk.travel"
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ],
-   "built_from": "github.com-new 8edd647"
+   "built_from": "github.com-new 90c1939"
   },
   "lmg-image-credits/lmg-image-credits.php": {
    "name": "LMG Image Credits",

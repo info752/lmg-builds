@@ -1,5 +1,39 @@
 # LMG Page Speed release notes
 
+## 1.2.4 (14 December 2026)
+
+### New
+- **Visitor statistics start after the page shows.** On a phone, the .dk front page's top picture arrived in 0.2 seconds but was only shown after about 4.5 seconds, because the phone first ran scripts. The biggest of these was Burst Statistics (up to 1.2 seconds per page view). Burst's script now starts once the page has loaded and the phone has a free moment (at most 2 seconds later). It works the same on every site where Burst runs.
+
+### What you do differently
+- Nothing. The fix can be switched off under Tools → LMG Page Speed → "Visitor statistics start after the page shows".
+
+### Good to know
+- Burst still counts visits. A visitor who leaves within the first second or two may be missed, so Burst's numbers can drop very slightly. Google Analytics is not affected.
+- Burst still waits for the cookie consent exactly as before.
+- Tested in a browser on a copy of the .travel front page: Burst's script starts after the page has loaded and sets itself up in the same way as without the fix. The gain on a phone has not been measured on the live site yet (expected: the top picture shows up to about a second sooner).
+
+### Older content
+- Applies automatically from installation on, on every page.
+
+## 1.2.3 (13 December 2026)
+
+### New
+- **Host limit (508) shown in red.** When the host answers "resource limit reached" (508), Google and other crawlers can get the same answer at that moment. Ahrefs found three .travel guides with a 508 on 13 December. The warm-up now notes every page where it met that answer, with the time, and shows them in red under Tools → LMG Page Speed and in the daily speed check.
+- **The warm-up makes room.** When the host's limit is reached, the warm-up stops at once and rests for 30 minutes, so visitors and Google get the room. It also takes a slightly longer pause between pages. After a whole-cache clear, it re-warms 40 pages every 3 minutes (was 60 every 2 minutes).
+- **"What cleared cached pages".** A new list on the settings page, also summed up in the daily check, shows every time a plugin or WordPress told the cache to clear pages, which plugin asked, and whether it cleared the whole cache. On traveltalk.travel the cache goes cold every hour or two without any whole-cache clear being seen, and this list will show who does it. If it stays empty while pages still go cold, the host is emptying the cache, and that question goes to Hostinger.
+
+### What you do differently
+- Nothing. After a day, look at "What cleared cached pages" under Tools → LMG Page Speed (or send Claude a screenshot).
+
+### Good to know
+- The server's own visitor logs are only in Hostinger's panel, so the plugin cannot see 508s that Google or Ahrefs got. It only sees the ones the warm-up meets itself. For Google, Search Console → Settings → Crawl stats → "By response" shows any 5xx answers over the last 90 days.
+- A page that is in the cache is served without starting WordPress, so it never hits the limit. Keeping pages cached is therefore the best protection against 508s.
+- Tested on a local test site: the 508 stop and rest, the red list, the cache-clear list and the daily check. Not yet tested on the live sites.
+
+### Older content
+- Applies automatically from installation on. The cache-clear list starts empty and fills from then on.
+
 ## 1.2.2 (13 December 2026)
 
 ### New
