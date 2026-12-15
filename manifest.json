@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.29.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.29.1.zip",
-   "sha256": "8880d5394b1edb5111cff7d18fa25b45bb77cecd613c5f5903223976f0f4eb3c",
+   "version": "2.30.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.30.0.zip",
+   "sha256": "c827af6bdc955c3d601b7d27d2f35b9091e98a920613420ec8eefdff09fd3608",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.29.1: Swedish front-page language link now points straight to /sv/ (no redirect), /sv/ carries the edition links; offered on all five sites from now on. 2.29.0: Two editions that help each other in search: language button in the header (every language; exact translation, else that language's home page), front pages of every language edition linked with hreflang (da, da-DK, sv, no, fi, en, de, fr, es, it; x-default .travel), /se/ /no/ /fi/ pages in their own language, theme texts (menus, footer, newsletter, cookie banner) translated on language pages, brand schema (.dk da-DK + areaServed Denmark, no Article on front pages), noindex for translations still in Danish, weekly Edition check. Includes 2.28.1.",
-   "built_from": "live 2.28.1 + includes/class-lmgt-edition.php, class-lmgt-chrome.php, class-lmgt-health.php",
+   "summary": "2.30.0: Do all (was Go for it) now finishes the job: writes and adds the missing Deepen sections, places new pictures (attached to the post or uploaded in the last 30 days) where the text has none, with alt text and credit, writes a missing meta description, works on the open page without reloads, and never puts a run back by itself (the quality check reports; Regret the whole run is one click). New Pictures step. Includes 2.29.1.",
+   "built_from": "live 2.29.1 + includes/class-lmgt-doall.php; changes in class-lmgt-go.php, -steps.php, -engines.php, -undo.php",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
