@@ -2,6 +2,29 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.30.0 – 15 Dec 2026
+
+"Do all" (the big button on top of the Generator panel, called Go for it before) now finishes the job.
+
+### Fixed
+- **Do all added no new text.** It only listed the missing sections in Deepen and never wrote or added them, so the word count stayed the same. Now it finds what is missing, writes the sections, runs the obvious-advice check on them and adds them in place.
+- **Do all left the picture gaps empty.** No step placed pictures. The new **Pictures** step (also run by Do all) takes pictures attached to the post, or uploaded in the last 30 days and not used in any text yet, lets Claude look at them and puts in only those that fit a section, after its first paragraph. Each gets an alt text in the page's language and a credit under it: its caption from Media, else the Unsplash photographer from the file name ("Foto: Name / Unsplash"), else "Foto: Licenseret stockfoto". An empty caption in Media is filled with the same credit.
+- **The page jumped back and forth.** Do all reloaded the page between preparing, accepting and checking, and each reload scrolled to a step. Now it works on the open page behind a dark panel that lists every step as it is done, and reloads once at the end.
+- **A whole run could be put back without asking.** When the quality check did not score the page higher, Do all undid everything. Now the check only reports (red when it scores lower); **Regret the whole run** puts everything back in one click when you want that.
+- **Do all also writes a missing meta description** and checks the tone again after the text has changed.
+
+### What you do differently
+- Upload new pictures to the post (Add Media) or the Media Library first, then press **Do all**. Keep the page open until the panel closes (a few minutes on a long text).
+- Read the result on top: words before → after, pictures before → after, the quality score, and "What Do all did, step by step".
+
+### Good to know
+- Links from other pages to this one stay manual: they change other pages.
+- A wrong picture is worse than none: when no new picture fits a section, it is left out and the result says which places still need one.
+- Pictures need Claude as the AI engine (it is on all sites).
+
+### Older content
+- Nothing runs by itself. Each page changes only when you press Do all or a step's button.
+
 ## 2.29.1 – 14 Dec 2026
 
 ### Fixed
