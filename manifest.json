@@ -187,12 +187,12 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.10.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.10.0.zip",
-   "sha256": "79b758c937ab9d69193e8008064c9b6cabea5eef865f849aeda2bc2a6f851d88",
+   "version": "3.10.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.10.1.zip",
+   "sha256": "54dd43331443d599f9cfa27f3b4763ecb98cbcce1a9e00003162cec4c09c1fa8",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "New LeisureIntel → Outreach: up to 5 numbered link asks a week, each with a ready email (Copy / Open in my mail, then Sent). Dead pages get a one-click 301 in Rank Math; lost links, provider profiles, DataForSEO link gap (capped $5/month) and your own contacts. Nothing is sent from the site.",
-   "built_from": "lmg-builds leisureintel-3.9.0 + class-li-outreach.php",
+   "summary": "3.10.1: one stagnation alert at a time (no stacked weeks/counts/old Danish ones), week shown as \"week 51, 2026\". 3.10.0: Outreach tab.",
+   "built_from": "leisureintel-3.10.0.zip (= live on all five sites, checked file by file 15 Dec) + class-li-cadence.php fix",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

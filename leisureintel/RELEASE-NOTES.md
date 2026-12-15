@@ -1,6 +1,17 @@
 # LeisureIntel – release notes
 
-## 3.10.0 – 13 Dec 2026
+## 3.10.1 – 15 Dec 2026
+
+**Fixed**
+- **One stagnation alert, not a pile.** The panel showed the same week several times (each time the count of quiet sites changed), older weeks, and an old Danish "Stagnations-varsel". Now only the latest stagnation alert is kept; the week reads "week 51, 2026". Once you press Mark as seen it stays seen until the list of quiet sites changes.
+
+**What you do differently**
+- Nothing. Update under Dashboard → Updates.
+
+**Good to know**
+- Tested outside WordPress (syntax). The leftover pile disappears the first time the check runs after the update (once a day, on an admin page view).
+
+
 
 **New: LeisureIntel → Outreach** (link asks with ready emails)
 - Up to 5 numbered suggestions a week. Pick one, press **Copy email** (or **Open in my mail**), paste and send from your own mail, then press **Sent**. Nothing is ever sent from the site.
