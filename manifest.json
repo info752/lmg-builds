@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.30.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.30.0.zip",
-   "sha256": "c827af6bdc955c3d601b7d27d2f35b9091e98a920613420ec8eefdff09fd3608",
+   "version": "2.30.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.30.1.zip",
+   "sha256": "79eac3cd13710fd91ea728367e7ac3a18a92d1476a37417d5ce6b1a3d8b660c3",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.30.0: Do all (was Go for it) now finishes the job: writes and adds the missing Deepen sections, places new pictures (attached to the post or uploaded in the last 30 days) where the text has none, with alt text and credit, writes a missing meta description, works on the open page without reloads, and never puts a run back by itself (the quality check reports; Regret the whole run is one click). New Pictures step. Includes 2.29.1.",
-   "built_from": "live 2.29.1 + includes/class-lmgt-doall.php; changes in class-lmgt-go.php, -steps.php, -engines.php, -undo.php",
+   "summary": "2.30.1: Do all asks the site for far less: the server works out and runs each step itself, the browser loads no page until the end (protects against CDN rate-limit lockouts); missing boxes still get proposed. 2.30.0: Do all finishes the job (Deepen sections added, new pictures placed with alt and credit, meta description, no reloads, no silent undo), new Pictures step.",
+   "built_from": "2.30.0 + server-side Do all runner (class-lmgt-doall.php ajax lmgt_doall_step), LMGT_Go::snapshot",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

@@ -2,6 +2,15 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.30.1 – 15 Dec 2026
+
+### Changed
+- **Do all asks the site for much less.** The server now works out the next step and runs it in the same request. Your browser sends one small request per step and loads no page until the end. 2.30.0 loaded the edit screen once per round and again after every step. Many requests from one address in a few minutes can trip the CDN's rate limit (QUIC.cloud), which locks you out for a while.
+- Do all now also proposes boxes that are still missing after another box went in, so the fact box no longer gets skipped.
+
+### What you do differently
+- Nothing. Do all looks and works as in 2.30.0.
+
 ## 2.30.0 – 15 Dec 2026
 
 "Do all" (the big button on top of the Generator panel, called Go for it before) now finishes the job.
