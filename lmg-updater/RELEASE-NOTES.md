@@ -2,6 +2,18 @@
 
 For G and the editors. Newest first.
 
+## 1.3.0 – 15 Dec 2026
+
+### Fixed
+- **A plugin no longer looks absent where it actually runs.** If a plugin runs on a site that the list does not name for it, the table showed "–" and nothing was offered there (LeisureIntel 3.9.0, LMG Trends 1.1.0 and Rank Math Keywords 1.0.0 on traveltalk.travel). The cell now shows the version in orange with "not offered here – site missing from the list", and **Issues** names it.
+- **"not here" now reads "not installed".** On this site's own column it has an **Install here** button: the first install comes from the list, fingerprint checked, and the plugin is left switched off until you press Activate. Other sites install it from their own LMG Updates page.
+
+### What you do differently
+- Update LMG Updater on each site (Dashboard → Updates). After that, an orange cell or a line under Issues means the list needs a site added; tell Claude.
+
+### Good to know
+- Tested outside WordPress against the live status of traveltalk.dk and .travel. Not yet tested inside WordPress.
+
 ## 1.2.1 – 26 Nov 2026
 
 ### New

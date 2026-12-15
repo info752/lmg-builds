@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -50,12 +50,12 @@
   },
   "lmg-updater/lmg-updater.php": {
    "name": "LMG Updater",
-   "version": "1.2.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-updater/lmg-updater-1.2.1.zip",
-   "sha256": "ceebb0d47dedfe34c6c8ce9273361a2f972b678e1720a1e790f0092372180ce6",
+   "version": "1.3.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-updater/lmg-updater-1.3.0.zip",
+   "sha256": "f41fe9329da0cf8bfecc9454946404f1de0bbff44df93e448c1ad7362df58625",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-updater/RELEASE-NOTES.md",
-   "summary": "After an update, a third link goes to the site's front page.",
-   "built_from": "github.com-new be2a88c",
+   "summary": "1.3.0: Tools → LMG Updates no longer hides a plugin that runs on a site the list does not name for it (was \"–\"); it shows the version, \"not offered here – site missing from the list\", and Issues names it. \"not here\" now reads \"not installed\", with an \"Install here\" button on this site's own column (first install from the list, fingerprint checked, left switched off). 1.2.1: front-page link after an update.",
+   "built_from": "lmg-builds lmg-updater-1.2.1.zip (= live 1.2.1 on .dk/.travel) + 1.3.0 changes",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -98,7 +98,11 @@
    "summary": "New LMG SEO menu. Svage sider lists strong posts with weak Rank Math scores and fixes one post at a time (hub/external link, longer keyword than a bare country).",
    "built_from": "live 1.0.0 (same files as lmg-rankmath-keywords-1.0.0.zip) + 1.1.0 changes",
    "sites": [
-    "traveltalk.dk"
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "name:LMG .dk Image Bank": {
@@ -163,7 +167,11 @@
    "summary": "Dropdown stays inside the screen, read left to right like traveltalk.dk. Includes 1.4.",
    "built_from": "1.4 (lmg-builds) + dropdown fit fix, 2 Dec 2026",
    "sites": [
-    "traveltalk.travel"
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "name:LeisureHealth": {
@@ -186,7 +194,11 @@
    "summary": "New LeisureIntel → Outreach: up to 5 numbered link asks a week, each with a ready email (Copy / Open in my mail, then Sent). Dead pages get a one-click 301 in Rank Math; lost links, provider profiles, DataForSEO link gap (capped $5/month) and your own contacts. Nothing is sent from the site.",
    "built_from": "lmg-builds leisureintel-3.9.0 + class-li-outreach.php",
    "sites": [
-    "traveltalk.dk"
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "lmg-ga4-key/lmg-ga4-key.php": {
@@ -473,7 +485,7 @@
   },
   "name:LMG Search Suggest": {
    "name": "LMG Search Suggest",
-   "version": "1.0",
+   "version": "1.1",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -623,7 +635,7 @@
   },
   "name:LMG Ads": {
    "name": "LMG Ads",
-   "version": "1.0",
+   "version": "1.0.1",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -705,7 +717,7 @@
   },
   "name:Traveltalk 404 Logger & Redirect": {
    "name": "Traveltalk 404 Logger & Redirect",
-   "version": "1.1",
+   "version": "1.2",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -777,7 +789,11 @@
    "summary": "Interests and ski lists ranked by last month's Google searches (several search words per row add up); destinations stay on Google Trends.",
    "built_from": "info752/github.com-new claude/lmg-trends-1.0.0 f16629b",
    "sites": [
-    "traveltalk.dk"
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "lmg-page-speed/lmg-page-speed.php": {
@@ -817,7 +833,11 @@
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-consent-keeper/RELEASE-NOTES.md",
    "summary": "Keeps the Complianz consent banner loading on traveltalk.dk (first install by zip upload).",
    "sites": [
-    "traveltalk.dk"
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   }
  }
