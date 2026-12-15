@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.30.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.30.1.zip",
-   "sha256": "79eac3cd13710fd91ea728367e7ac3a18a92d1476a37417d5ce6b1a3d8b660c3",
+   "version": "2.30.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.30.2.zip",
+   "sha256": "8dec75dd5c5c9a548ee9d3c3b89f1370f491fae2cf7b8407c40b243f5142a3dc",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.30.1: Do all asks the site for far less: the server works out and runs each step itself, the browser loads no page until the end (protects against CDN rate-limit lockouts); missing boxes still get proposed. 2.30.0: Do all finishes the job (Deepen sections added, new pictures placed with alt and credit, meta description, no reloads, no silent undo), new Pictures step.",
-   "built_from": "2.30.0 + server-side Do all runner (class-lmgt-doall.php ajax lmgt_doall_step), LMGT_Go::snapshot",
+   "summary": "2.30.2: translation pictures stop loading from traveltalk.dk: on traveltalk.travel every picture is copied once (full-size original, alt, caption, credit) into the own media library, in the background every 10 minutes, slowly so the .dk CDN does not refuse. 2.30.1: Do all asks the site for far less: the server works out and runs each step itself, the browser loads no page until the end (protects against CDN rate-limit lockouts); missing boxes still get proposed.",
+   "built_from": "live 2.30.1 + class-lmgt-localpics.php (cron, texts, originals, CDN backoff); Save pictures always on (no longer a Part)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
