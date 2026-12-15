@@ -1,5 +1,22 @@
 # LMG Weekly Link Sweep – release notes
 
+## 1.2.1 – 15 December 2026
+
+### New
+- **"Server busy" is no longer a fault.** When the site answers "busy" (508, 503 or 429) during the check, the check waits a few seconds and tries once more. If it is still busy, the address goes on a separate "Could not be tested" note instead of being called a forwarding or a broken sitemap. Until now, a busy moment showed up as false alarms, for example 6 "language links point to forwarding addresses" on traveltalk.travel and "the sitemap does not open" on worldsporttalk.com.
+- **Same name on a page and a category** (was "Same destination has two hub pages"). The check now flags a pair only when the page and the category also have the same name, e.g. a page "Italien" and a category "Italien". A category that already has its own name, such as "Rejser til Italien", counts as solved. The list shows every pair, not just the first 25, with the number of articles in each category, biggest first.
+- The advice now follows what was agreed on 14 December: keep both. The page stays the guide named after the place. Rename the category to "Rejser til …" (Danish sites) or "Travel to …" (English sites) under Posts → Categories → Name. The address does not change.
+
+### What you do differently
+- Nothing new. If a "Could not be tested" note shows up week after week, tell us: it can mean the hosting plan is hitting its limits.
+
+### Good to know
+- A run can take a little longer on a busy day, by up to a few seconds per busy address.
+- Tested in a local WordPress: a busy sitemap is reported as untested, a page and category both called "Italien" are flagged, and a page "Spanien – Rejseguide" next to a category "Rejser til Spanien" is not. Not yet tested on the live sites.
+
+### Older content
+- Applies from the next run: press "Run health check now" under Tools → Link sweep to see the new lists straight away.
+
 ## 1.2.0 – 12 December 2026
 
 ### New
