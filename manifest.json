@@ -795,15 +795,18 @@
   },
   "lmg-image-credits/lmg-image-credits.php": {
    "name": "LMG Image Credits",
-   "version": "1.1.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.1.0.zip",
-   "sha256": "e2cc337f619c708bdc8d2dcf3ab468b372204dbf10b0cededeb4595abfccfce9",
+   "version": "1.1.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.1.1.zip",
+   "sha256": "f4e0378aafd2eaf23688c839ce2c72650310c81e8ad1c8f08bdd0acb82bae7fb",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-image-credits/RELEASE-NOTES.md",
-   "summary": "Admin only: finds pictures without a credit; one-click and bulk credits (Photostock, licensed / Leisure). Nothing on the site any more, no publish check.",
-   "built_from": "1.0.0 zip minus front-end output and publish gate, plus one-click/bulk credits",
+   "summary": "Admin only: finds pictures without a credit; one-click and bulk credits in the site language (Foto: Licenseret stockfoto / Photo: Licensed stock photo, Foto/Photo: Leisure Media Group). Nothing on the site.",
+   "built_from": "1.1.0 zip plus new default one-click texts (Danish on da_ sites)",
    "sites": [
     "traveltalk.dk",
-    "traveltalk.travel"
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "lmg-consent-keeper/lmg-consent-keeper.php": {
