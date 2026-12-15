@@ -2,6 +2,18 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.30.2 – 15 Dec 2026
+
+### Changed
+- **traveltalk.travel keeps its own pictures.** Until now every picture in a translation loaded from traveltalk.dk. When .dk was slow or blocked a visitor (as it blocked yours on 15 Dec), the translations showed only captions. Now traveltalk.travel copies each picture once into its own media library and points the translation at it. This runs by itself every 10 minutes. New translations are handled within about 10 minutes of arriving.
+- **Full quality.** The copy is the full-size original from .dk. Where WordPress had shrunk it to 2,560 px ("-scaled"), the untouched original is taken. traveltalk.travel builds every size from it, thumbnail to hero.
+- **Name, alt, caption and credit come along.** File name and title come from the English alt text, and the alt text comes from the translation. The caption is the one the translation shows. The credit comes from Image Credits on .dk, else from a "Foto:"/"Photo:"/© credit in the caption. Pictures copied before 2.30.2 get their caption and credit filled the same way.
+- **Gentle with traveltalk.dk.** One picture every few seconds, about 40 seconds per run. When .dk's CDN answers 520/508/429 the copy pauses 15 minutes and goes on later, and the picture is not marked as failed. Failed pictures get a new try once a day.
+- Generator → Save pictures is no longer an optional Part. The page shows the last background runs, and its button only speeds things up.
+
+### What you do differently
+- Nothing. About 550 pictures in 237 translations take roughly half a day to a day.
+
 ## 2.30.1 – 15 Dec 2026
 
 ### Changed
