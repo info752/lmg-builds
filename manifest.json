@@ -844,12 +844,12 @@
   },
   "name:LMG Newsletter Popup": {
    "name": "LMG Newsletter Popup",
-   "version": "1.0.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-newsletter-popup/lmg-newsletter-popup-1.0.0.zip",
-   "sha256": "ff0e195e4695566fe2af6638701ef8d2c01b0a9be20579b6d753f3c3fd61eac7",
+   "version": "1.0.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-newsletter-popup/lmg-newsletter-popup-1.0.2.zip",
+   "sha256": "b4a4093319d9dba6b518b78319d09d4cc575a848d51d868350bc1ac5f049582a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-newsletter-popup/RELEASE-NOTES.md",
-   "summary": "Newsletter popup for all sites: set timing (seconds/scroll/exit), re-show after max 48 h, never again after sign-up; every sign-up kept on the site and sent to Brevo with retry. Replaces LMG Signup Popup.",
-   "built_from": "new plugin (claude/newsletter-popup-1.0.0)",
+   "summary": "1.0.2: welcome book removed (never sent); stronger promise (hand-picked by the editors, no spam, one-click unsubscribe) on .dk/.travel in every language. 1.0.1: Google-safe phone bar, bot guard incl. in-article box. 1.0.0: timed popup on all sites, 48 h re-show cap, sign-ups stored + sent to Brevo with retry.",
+   "built_from": "1.0.1 + claude/newsletter-popup-1.0.1",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
