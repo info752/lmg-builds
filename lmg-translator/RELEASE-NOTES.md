@@ -2,6 +2,26 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.31.4 – 16 Dec 2026
+
+From a stress test of every step (links first), on a test site with a safari-shaped draft, a long classic post and twelve related pages.
+
+### Your ticks stay
+- **Every tick is saved the moment you tick it**, in every list that waits for you: links out, links to this page, Tone, Put the keyword in, AI answers, Deepen (suggestions and written sections), the translation check flags and language suggestions. A small green line says "✓ Your ticks are saved". Before, ticks lived only in the open page: pressing another step, **Need more**, **Show it**, or going to the next post and back brought every list back fully ticked. With links out and links in both waiting, only the list whose button you pressed counted; the other one was reset.
+- **Use these, Accept and Do all use what you ticked.** Do all used to put in every proposed link, also the ones you had unticked.
+- **Links you leave unticked are not proposed again** (Need more, a later Propose links, Do all). The result says so: "The 2 you left unticked are not proposed again." The same goes for pages you untick under links to this page.
+
+### Steps no longer take turns
+- **AI answers and Tone** could rewrite the opening in turn for ever: any small change made the opening "not checked yet". A checked opening and checked headings now stay checked after small edits (a sentence rewritten, a link, the keyword in a heading).
+- **AI answers no longer replaces the subheading that carries the focus keyword** with a question without it (Put the keyword in then had to put it back, and so on).
+- **AI answers never writes an opening shorter than 25 words**, the shortest intro Structure accepts (Structure then asked for a longer intro).
+- **Tone stays done when only links, blocks or boxes change.** New words still ask for a new check.
+- **Structure never adds a second practical part.** A practical part written by an earlier Accept counts as the practical part, even when its heading is not on the word list.
+- **Do all checks the tone once more at the end**, so words AI answers wrote last are checked and the run ends with nothing left to do.
+
+### Walked through
+Propose, tick, untick, another step, next post and back, Need more, Widen the search, Use these, Accept, Reject, Regret, Do all, Approve all, Regret the whole run, and the "Who takes you there" ticks on the safari shape. The main path on a fresh safari-shaped draft now takes 16 clicks from first step to all steps done, with no step asking twice.
+
 ## 2.31.3 – 16 Dec 2026
 
 From your safari post.
