@@ -2,6 +2,28 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.31.0 – 16 Dec 2026
+
+Rule from now on: a translation is a full language version. It must do no worse than its original: same headings, pictures in the same places, the same boxes, a keyword in the address, and an SEO score that is not lower.
+
+### Fixed
+- **The address of a draft translation was a code** (`?post_type=lmgt_translation&p=96055`). Rank Math checked that code for the keyword, so "keyword not found in the URL" could not pass. Draft translations now show their real address (/fi/junamatkat-…/), with "Permalink: Edit" under the title. Links inside the text that point at such a code are corrected when the page is saved or shown.
+- **Bring the score up puts the keyword in the address** of an unpublished translation (e.g. /fi/junamatkat-rautatiematkat-euroopassa/).
+- **Publish was silently turned back into a draft** when check flags were still open. Now Publish asks once: "You have these open issues: … Publish anyway?" Yes publishes, and the open issues are noted on the translation. The Publish step offers the same choice.
+- **Do all skipped work on translations** that the manual steps do: setting the keyword, Bring the score up, and fixing the passages the translation check flagged. It now runs them too, in the same order as the manual steps.
+- **One long block of text.** A text written in the old editor shows as one Classic block, with bold lines instead of headings. **Make the text editable** (Structure step, and the first thing Do all does) turns it into normal paragraphs, real H2/H3 headings, lists and image blocks, with every picture where it was. New translations of such texts arrive like that by themselves.
+- **Translations of an improved original.** When an original's words change, its Nordic translations on .dk (and FR/DE/ES translations of an English page on .travel) are now flagged "Original changed", with Re-translate or Dismiss. Before, only .travel translations of .dk got that flag.
+- With "Update translations when the original text changes" switched on (Settings), this now also works on .travel for its own English pages.
+
+- **AI answers gave no result** (.travel, "Smallest countries in Asia"). When Claude's new opening dropped a link, it was thrown away without a trace, and the step stayed "To do", so every press asked again and showed the same. Now your opening counts as checked, and the step itself shows the last result ("Last result: …") until the next run. A placeholder link (`href="#"`) no longer blocks a new opening.
+- **Picture texts on translations stayed in Danish** (Togrejser SV), and fixing them in Media changed the Danish page too, because one picture serves both. Now each translation keeps its own picture texts: new translations get the featured picture's alt text and caption in their language by themselves, and the Pictures step (also run by Do all) has **Translate the picture texts** for older ones and for pictures you add by hand. It translates the alt texts and captions in the translation's own text and stores the featured picture's per language. The Media fields stay in the original's language; each language has its own fields under them.
+- **Author bio** is written right in the AI answers step: a ready text you can edit, and **Save bio**. No more trip to Users → Profile.
+
+### Changed
+- "Is this post a translation?" now reads "Already a translation of another post? Link it to its original", with a line saying an original needs nothing there. The button is **Link to the original**.
+- **One final approval.** When Do all is finished, the box on top says "One approval left" and has one big **Approve all** button: it puts every waiting proposal into the text, approves the headline and intro, and marks the check as read. **Regret the whole run** sits next to it.
+- **Every decision looks the same:** a yellow "✋ Your decision" box with full-size buttons. No more Accept/Reject links in small print inside the text.
+
 ## 2.30.2 – 15 Dec 2026
 
 ### Changed
