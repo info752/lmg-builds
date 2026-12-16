@@ -2,6 +2,14 @@
 
 For editors and reviewers on traveltalk.dk. Newest first.
 
+## 1.2.0 – 16 Dec 2026
+
+### Fixed
+- **15 Swedish, Norwegian and Finnish pages on traveltalk.dk answered 301** (/se/resebranschen/, /se/pa-vagen/, /no/reisebransjen/, /no/paa-veien/, /fi/tiella/, /fi/junalla/ and 9 more). They are published pages in the sitemap, but 1.1.0 sent them to the language front page, so Google was told to index pages that move away. A published page at the address is now shown. If one is ever unpublished, the old redirect applies again, so the address never gives a 404.
+
+### What you do
+- Press Update (LMG Updates), Purge All in LiteSpeed, then Generator → Edition check → Run now.
+
 ## 1.1.0 – 10 Nov 2026
 
 ### New

@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.31.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.31.0.zip",
-   "sha256": "165460e25ab3100c157dd8c24d3a491d57b4f9258008ec0222c78e1289c60555",
+   "version": "2.31.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.31.1.zip",
+   "sha256": "81d303aca7dd54d9a6e08c127caeb27bc5cf8f4aee463396378fe92476c745fa",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.31.0: translations as good as the original. Draft translations show their real address (no ?p= code), Bring the score up puts the keyword in it; Publish asks 'open issues, publish anyway?' instead of silently keeping a draft; Do all runs the same steps as the manual ones (keyword, score, check fixes) and ends in one Approve all; every decision in the same yellow box; Make the text editable turns old one-block texts into real headings/paragraphs/images in place; Nordic translations flagged when the .dk original changes; AI answers always shows its result and no longer loops; author bio saved from the step; clearer 'Link it to its original' wording; picture alt texts/captions translated per translation (featured + in text), Media fields stay in the original's language.",
-   "built_from": "live 2.30.2 + class-lmgt-blocks.php (classic → blocks), publish choice, draft permalinks, Do all approve-all, decide boxes, local 'original changed' flag",
+   "summary": "2.31.1: Edition check fixes. German (and EN/FR/ES/IT) theme texts on traveltalk.dk language pages (header, footer, newsletter, cookie banner); the check no longer flags Norwegian words that are the same as Danish; 301 lines say where the page goes.",
+   "built_from": "2.31.0 (manifest) + class-lmgt-chrome.php da→de/en/fr/es/it pivot + class-lmgt-health.php",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -857,6 +857,18 @@
     "worldsporttalk.com",
     "think-smarter.net"
    ]
+  },
+  "lmg-dk-lang-redirects/lmg-dk-lang-redirects.php": {
+   "name": "LMG DK Language Redirects",
+   "version": "1.2.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-dk-lang-redirects/lmg-dk-lang-redirects-1.2.0.zip",
+   "sha256": "bfb385d0fbb57d7dcb741ce9c009f14bd6c576b94a820200a12d9472c0f18848",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-dk-lang-redirects/RELEASE-NOTES.md",
+   "summary": "1.2.0: published Swedish/Norwegian/Finnish sub-pages on traveltalk.dk (/se/resebranschen/, /no/paa-veien/, /fi/tiella/ …) are shown again instead of 301 to the language front page.",
+   "sites": [
+    "traveltalk.dk"
+   ],
+   "site_only": "redirects traveltalk.dk's own old language addresses; no other site has them"
   }
  }
 }
