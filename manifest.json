@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.31.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.31.2.zip",
-   "sha256": "ba8a1209b5f27a9940fd533a52935931b1bf3073e84d851410b9b3878b1cfe33",
+   "version": "2.31.4",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.31.4.zip",
+   "sha256": "1dd43462a217caf18cc68f7a57cda584ae509e686c47b5a8dd08a73f1552c854",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.31.2: language button stays in the top row on laptop widths (globe only 1025-1279 px, tighter menu); Purge All runs once by itself after each Generator update. 2.31.1: Edition check fixes. German (and EN/FR/ES/IT) theme texts on traveltalk.dk language pages (header, footer, newsletter, cookie banner); the check no longer flags Norwegian words that are the same as Danish; 301 lines say where the page goes.",
-   "built_from": "2.31.0 (manifest) + class-lmgt-chrome.php da→de/en/fr/es/it pivot + class-lmgt-health.php",
+   "summary": "2.31.4 (stress test): every tick is saved at once (links out and in, Tone, keyword, AI answers, Deepen) and survives other steps, Need more and the next post; Use these, Accept and Do all use your ticks; unticked links are not proposed again; steps no longer take turns (AI answers vs Tone, AI answers vs keyword subheading, Structure's second practical part); Do all ends with Tone checked. 2.31.3 (safari post): Publish always possible on every post (unfinished steps named, 'Publish now anyway?'); a clear Finished box that ends with Publish; author bio = the byline (Gunnar Gad / Redaktionen) linked to one bio page, found by itself, Accept or Skip; English/.travel boxes say plainly made, draft or not made; one \"Language versions\" list replaces \"More languages (rarely)\" and \"Translations\"; Links step requires only the pillar and the true interest hub (countries optional, general posts never), offers 4-6 links in and out with Need more? and Widen the search, says when fewer are found, and places links by page name when the AI phrases do not fit. Ticked travel agencies (Who takes you there) are saved at once and survive an editor save. Keeps 2.31.2 (header button, auto purge) and 2.31.1 (Edition check fixes).",
+   "built_from": "2.31.3 (PR #91 head 9bd8b59) + class-lmgt-ticks (new), steps/answers/tone/structure/doall/admin changes (2.31.4)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

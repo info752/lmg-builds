@@ -2,6 +2,49 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.31.4 – 16 Dec 2026
+
+From a stress test of every step (links first), on a test site with a safari-shaped draft, a long classic post and twelve related pages.
+
+### Your ticks stay
+- **Every tick is saved the moment you tick it**, in every list that waits for you: links out, links to this page, Tone, Put the keyword in, AI answers, Deepen (suggestions and written sections), the translation check flags and language suggestions. A small green line says "✓ Your ticks are saved". Before, ticks lived only in the open page: pressing another step, **Need more**, **Show it**, or going to the next post and back brought every list back fully ticked. With links out and links in both waiting, only the list whose button you pressed counted; the other one was reset.
+- **Use these, Accept and Do all use what you ticked.** Do all used to put in every proposed link, also the ones you had unticked.
+- **Links you leave unticked are not proposed again** (Need more, a later Propose links, Do all). The result says so: "The 2 you left unticked are not proposed again." The same goes for pages you untick under links to this page.
+
+### Steps no longer take turns
+- **AI answers and Tone** could rewrite the opening in turn for ever: any small change made the opening "not checked yet". A checked opening and checked headings now stay checked after small edits (a sentence rewritten, a link, the keyword in a heading).
+- **AI answers no longer replaces the subheading that carries the focus keyword** with a question without it (Put the keyword in then had to put it back, and so on).
+- **AI answers never writes an opening shorter than 25 words**, the shortest intro Structure accepts (Structure then asked for a longer intro).
+- **Tone stays done when only links, blocks or boxes change.** New words still ask for a new check.
+- **Structure never adds a second practical part.** A practical part written by an earlier Accept counts as the practical part, even when its heading is not on the word list.
+- **Do all checks the tone once more at the end**, so words AI answers wrote last are checked and the run ends with nothing left to do.
+
+### Walked through
+Propose, tick, untick, another step, next post and back, Need more, Widen the search, Use these, Accept, Reject, Regret, Do all, Approve all, Regret the whole run, and the "Who takes you there" ticks on the safari shape. The main path on a fresh safari-shaped draft now takes 16 clicks from first step to all steps done, with no step asking twice.
+
+## 2.31.3 – 16 Dec 2026
+
+From your safari post.
+
+### Changed
+- **A clear finish.** When nothing waits for a decision, the steps end with a green **Finished** box. It sums up what was decided (the latest steps from History), lists what can only be done by hand as optional, and ends with **Publish**. At the top, a short line says "All steps are done" and takes you down to it. Before, a step that can only be done by hand (such as the author bio) kept the post from ever reading as finished.
+- **Author bio = a link to the bio page.** No bio text to write per author: the author's name links to one bio page, the one place to keep up to date. Pick the byline (the post's author, Gunnar Gad or Redaktionen); the bio page is found by itself (traveltalk.dk: "Om Traveltalk og udgiveren", traveltalk.travel: About) and can be changed. **Accept: link the name to this page** (it also puts the picked name on the post) or **Skip** (the step counts it as done). The name links there on every post by that author, also in Rank Math's author data.
+- **The English version, in plain words.** The box "traveltalk.travel" is now "Versions on traveltalk.travel" and says per language whether a version is made (published or draft, with its link) or "English: not made yet". The box "Translate to English?" is now "English version: make one?" and starts with what is true now: made (link), not made yet (in the queue / made within 30 minutes / counts when you publish).
+- **One list of languages.** "More languages (rarely)" and the "Translations" box with its "—" are now one box, **Language versions**: each language says what is true (✓ Published / ✓ Draft with a link, on this site or .travel; In the queue; Made when you publish; Not made) and has one tick. On an unpublished post the ticks are saved with the post and made about 30 minutes after you publish (English follows "English version: make one?"). On a published post, **Make the ticked versions** queues them now. No more "Publish the original first".
+- The result of a Generator step no longer also shows inside the traveltalk.travel box, where it looked like something done on .travel.
+
+### Publish is always possible
+- **Every post that is not live ends with a Publish step**, also Danish originals (before, only translations had one, so a post with unfinished steps seemed impossible to finish). With unfinished steps it names them and asks once: "You have 6 unfinished steps: … Publish now anyway?" Yes publishes. The steps stay, to finish later.
+
+### Who takes you there (travel agencies)
+- **Ticked agencies no longer disappear.** Before, a tick only counted when you pressed *Put them in the box*; pressing *Write the ticked sections* or Accept instead lost it, and after Accept the suggestion list was gone. Now each tick is saved the moment you tick it ("✓ Saved: 3 in the box"), and saving the post from the editor keeps the box. A company with no website can't be ticked, because the box links to each website.
+- *Remove Map* no longer removes the "Know before you go" box instead.
+
+### Links step
+- **Only the real hubs are required.** On the safari post the step showed red ✗ "No link up to the interest hub" for Angola, Botswana, Etiopien, Ghana and "Hvor mange lande er der i verden i 2026?". Now it requires only the pillar and the one true interest hub (a page about an interest the post shares, such as Safari). Country pages the text writes about are listed as **Optional, not required**, and general texts are never listed as hubs. The goal checks in step 1 follow the same rule.
+- **4–6 links in and out.** Propose links and Propose links to this page now offer up to 6 each. Under each list: **Need more? (out)** / **Need more? (in)** adds more to the same list. When the step is done, the same two buttons stay for later.
+- **Fewer than 4 found? It says so.** "Only 3 relevant pages found", with **Widen the search**, which also looks at the same region and related interests. A search that finds nothing says so too and offers Widen the search.
+
 ## 2.31.2 – 16 Dec 2026
 
 ### New
