@@ -310,12 +310,12 @@
   },
   "name:LMG Faktabokse": {
    "name": "LMG Faktabokse",
-   "version": "1.6.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.6.0.zip",
-   "sha256": "41ea08a2025390f3e89db38db3f7f6f167efdccd4e5b24a4199bb032a110f328",
+   "version": "1.7.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.7.0.zip",
+   "sha256": "e8fa049fe2da4c564ae07533895abccd1a19759db3167feef08aed7233ea13fe",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-faktabokse/RELEASE-NOTES.md",
-   "summary": "Related previews (picture + title, same place) in the article sidebar; on by default on traveltalk.travel only (split run). Includes 1.5.0.",
-   "built_from": "github.com-new 8330a7a",
+   "summary": "\"Vil du vide mere\" box on every post: country page, else hub page, else destination category; Box on every post list + editor warning. Includes 1.5.0 and 1.6.0.",
+   "built_from": "lmg-faktabokse-1.6.0.zip + 1.7.0 changes",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
