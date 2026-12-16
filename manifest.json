@@ -841,6 +841,22 @@
     "worldsporttalk.com",
     "think-smarter.net"
    ]
+  },
+  "name:LMG Newsletter Popup": {
+   "name": "LMG Newsletter Popup",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-newsletter-popup/lmg-newsletter-popup-1.0.0.zip",
+   "sha256": "ff0e195e4695566fe2af6638701ef8d2c01b0a9be20579b6d753f3c3fd61eac7",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-newsletter-popup/RELEASE-NOTES.md",
+   "summary": "Newsletter popup for all sites: set timing (seconds/scroll/exit), re-show after max 48 h, never again after sign-up; every sign-up kept on the site and sent to Brevo with retry. Replaces LMG Signup Popup.",
+   "built_from": "new plugin (claude/newsletter-popup-1.0.0)",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
   }
  }
 }
