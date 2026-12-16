@@ -1,5 +1,24 @@
 # LMG Faktabokse – release notes
 
+## 1.6.0 – 16 December 2026
+
+### New
+
+**Related previews in the sidebar (split run: traveltalk.travel tries them, traveltalk.dk keeps the clean column)**
+- On posts and translations the right sidebar shows 3 to 5 small previews: a square picture and the title of articles about the same place, under "More about Austria" (in the page's language).
+- Same place first: a translation matches others with the same place in its breadcrumb, a post matches others in the same destination category. Only when fewer than 3 fit does it fill up from the same region, and the heading then says so ("More from Europe"). Never other languages, never articles without a picture, never an empty box.
+- The box stays in view while the reader scrolls on desktop; on phones it sits after the article, like the sidebar does today.
+- While it is on, the sidebar of articles shows only the previews. Your sidebar widgets (Bottiglia banner, newsletter) stay saved and come back the moment you switch it off. Pages keep their sidebar as before.
+- Counted per day: how often the previews were seen and how often one was clicked, plus the articles where readers clicked most. **Settings → LMG Faktabokse → Related previews.**
+
+### What you do differently
+- Nothing on traveltalk.travel: it is on from install there. On every other site it starts off.
+- To end the trial: untick "Show in the sidebar" (the page cache is cleared for you).
+
+### Good to know
+- Nothing in your posts is changed; the box is made when the page is shown.
+- Tested on a local WordPress copy: placement, relevance (same place, region fill-up, other language left out, no picture left out), switching off and on, view and click counting. Not tested on the live site yet.
+
 ## 1.5.0 – 14 December 2026
 
 ### New
