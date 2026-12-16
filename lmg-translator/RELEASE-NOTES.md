@@ -15,7 +15,11 @@ Rule from now on: a translation is a full language version. It must do no worse 
 - **Translations of an improved original.** When an original's words change, its Nordic translations on .dk (and FR/DE/ES translations of an English page on .travel) are now flagged "Original changed", with Re-translate or Dismiss. Before, only .travel translations of .dk got that flag.
 - With "Update translations when the original text changes" switched on (Settings), this now also works on .travel for its own English pages.
 
+- **AI answers gave no result** (.travel, "Smallest countries in Asia"). When Claude's new opening dropped a link, it was thrown away without a trace, and the step stayed "To do", so every press asked again and showed the same. Now your opening counts as checked, and the step itself shows the last result ("Last result: …") until the next run. A placeholder link (`href="#"`) no longer blocks a new opening.
+- **Author bio** is written right in the AI answers step: a ready text you can edit, and **Save bio**. No more trip to Users → Profile.
+
 ### Changed
+- "Is this post a translation?" now reads "Already a translation of another post? Link it to its original", with a line saying an original needs nothing there. The button is **Link to the original**.
 - **One final approval.** When Do all is finished, the box on top says "One approval left" and has one big **Approve all** button: it puts every waiting proposal into the text, approves the headline and intro, and marks the check as read. **Regret the whole run** sits next to it.
 - **Every decision looks the same:** a yellow "✋ Your decision" box with full-size buttons. No more Accept/Reject links in small print inside the text.
 
