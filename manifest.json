@@ -844,12 +844,12 @@
   },
   "name:LMG Newsletter Popup": {
    "name": "LMG Newsletter Popup",
-   "version": "1.0.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-newsletter-popup/lmg-newsletter-popup-1.0.0.zip",
-   "sha256": "ff0e195e4695566fe2af6638701ef8d2c01b0a9be20579b6d753f3c3fd61eac7",
+   "version": "1.0.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-newsletter-popup/lmg-newsletter-popup-1.0.1.zip",
+   "sha256": "7f6457591e207e3cc463f154188bfea31c71e4d9aac9546dfccf32dfd84216e8",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-newsletter-popup/RELEASE-NOTES.md",
-   "summary": "Newsletter popup for all sites: set timing (seconds/scroll/exit), re-show after max 48 h, never again after sign-up; every sign-up kept on the site and sent to Brevo with retry. Replaces LMG Signup Popup.",
-   "built_from": "new plugin (claude/newsletter-popup-1.0.0)",
+   "summary": "1.0.1: phones get a small bottom bar after scrolling (Google-safe; setting bar/popup/off); bot guard (honeypot, <1.5 s, dotted-Gmail names) also on the in-article box. 1.0.0: timed popup on all sites, 48 h re-show cap, sign-ups stored + sent to Brevo with retry.",
+   "built_from": "1.0.0 + claude/newsletter-popup-1.0.1",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
