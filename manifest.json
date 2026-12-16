@@ -844,12 +844,12 @@
   },
   "name:LMG Newsletter Popup": {
    "name": "LMG Newsletter Popup",
-   "version": "1.0.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-newsletter-popup/lmg-newsletter-popup-1.0.1.zip",
-   "sha256": "7f6457591e207e3cc463f154188bfea31c71e4d9aac9546dfccf32dfd84216e8",
+   "version": "1.0.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-newsletter-popup/lmg-newsletter-popup-1.0.2.zip",
+   "sha256": "b4a4093319d9dba6b518b78319d09d4cc575a848d51d868350bc1ac5f049582a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-newsletter-popup/RELEASE-NOTES.md",
-   "summary": "1.0.1: phones get a small bottom bar after scrolling (Google-safe; setting bar/popup/off); bot guard (honeypot, <1.5 s, dotted-Gmail names) also on the in-article box. 1.0.0: timed popup on all sites, 48 h re-show cap, sign-ups stored + sent to Brevo with retry.",
-   "built_from": "1.0.0 + claude/newsletter-popup-1.0.1",
+   "summary": "1.0.2: welcome book removed (never sent); stronger promise (hand-picked by the editors, no spam, one-click unsubscribe) on .dk/.travel in every language. 1.0.1: Google-safe phone bar, bot guard incl. in-article box. 1.0.0: timed popup on all sites, 48 h re-show cap, sign-ups stored + sent to Brevo with retry.",
+   "built_from": "1.0.1 + claude/newsletter-popup-1.0.1",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

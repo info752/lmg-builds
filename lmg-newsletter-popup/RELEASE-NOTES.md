@@ -1,5 +1,12 @@
 # LMG Newsletter Popup
 
+## 1.0.2 (16 Dec 2026)
+
+- Gunnar: no welcome gift (the "solferie-bog" and "50 Places" guide were never sent). Instead a stronger promise we can keep:
+  - .dk: "Rejser, du ikke finder i brochurerne" / 3-4 gange om måneden: nye rejsemål, redaktionens egne fund og de gode tips, der aldrig kommer med i katalogerne. Plus vores egne rejsevideoer. / ✓ Håndplukket af redaktionen. Ingen spam, og du afmelder med ét klik.
+  - .travel: "Trips you won't find in the brochures" + the same in DE/FR/ES/IT/SV/NO/FI.
+- Saved copies of the old texts are cleared once, so the new ones show even where the settings were saved.
+
 ## 1.0.1 (16 Dec 2026)
 
 - Phones: by default a small bar at the bottom (about 15% of the screen), only after the reader has scrolled; no timer, no dark overlay, keyboard not forced open. Google can demote mobile pages whose text is covered by a popup soon after arrival. Setting "On phones": bar (default) / same popup / off.
