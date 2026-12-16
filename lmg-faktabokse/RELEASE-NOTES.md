@@ -1,5 +1,24 @@
 # LMG Faktabokse – release notes
 
+## 1.7.0 – 16 December 2026
+
+### New
+
+**A "Vil du vide mere om …?" box on every post**
+- Until now a post only got the box when its country had a country page with fact boxes. On traveltalk.dk that left 959 of 1,444 published posts without one, and on traveltalk.travel every post.
+- Now the box links to the best page there is: the country page (as before), else the destination's hub page (a page at the same address as the category, places before interests, deepest first), else the destination's category page when it has at least 3 posts.
+- When it links to a hub or category page, the text says "Gå til siden …, hvor vi har samlet artikler og gode råd om …" instead of promising fact boxes (10 languages).
+- **Settings → LMG Faktabokse → Box on every post**: how many posts link to a country page, a hub, a category page, how many have none and why, the categories behind the gaps, and the busiest destination hubs that still have no "Fakta om …".
+- A post published without a box gets a red line at the top of its editor and in its Faktabokse panel, with what to do.
+
+### What you do differently
+- Nothing. Hiding the box on a post still works. To fill the gaps: open the list and give the posts a destination category, or set up fact boxes on the hubs it names.
+
+### Good to know
+- Nothing in your posts is changed; the box is made when the page is shown.
+- Builds on 1.6.0 (and 1.5.0), which are not live yet: this update brings those too.
+- Tested on a local WordPress copy: country page, hub page and category page links, the 3-post minimum, hidden posts, the list and the editor warning. Not tested on the live site yet.
+
 ## 1.6.0 – 16 December 2026
 
 ### New
