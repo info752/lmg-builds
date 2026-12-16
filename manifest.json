@@ -811,12 +811,12 @@
   },
   "lmg-image-credits/lmg-image-credits.php": {
    "name": "LMG Image Credits",
-   "version": "1.1.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.1.1.zip",
-   "sha256": "f4e0378aafd2eaf23688c839ce2c72650310c81e8ad1c8f08bdd0acb82bae7fb",
+   "version": "1.2.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.2.0.zip",
+   "sha256": "b24bb894d737c9fce6861060f5bd2c2009d8b68c40510e681db6af55b7cada8a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-image-credits/RELEASE-NOTES.md",
-   "summary": "Admin only: finds pictures without a credit; one-click and bulk credits in the site language (Foto: Licenseret stockfoto / Photo: Licensed stock photo, Foto/Photo: Leisure Media Group). Nothing on the site.",
-   "built_from": "1.1.0 zip plus new default one-click texts (Danish on da_ sites)",
+   "summary": "1.2.0: a picture with no credit starts as 'Foto: Licenseret stockfoto' / 'Photo: Licensed stock photo' (licence: licensed stock, source not known yet), new uploads too; change it when the photographer is known. Admin only: finds pictures without a credit; one-click and bulk credits in the site language (Foto: Licenseret stockfoto / Photo: Licensed stock photo, Foto/Photo: Leisure Media Group). Nothing on the site.",
+   "built_from": "1.1.1 + preset credit and 'stock' licence option",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

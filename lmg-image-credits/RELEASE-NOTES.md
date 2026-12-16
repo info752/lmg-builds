@@ -1,5 +1,10 @@
 # LMG Image Credits – release notes
 
+## 1.2.0 – 16 Dec 2026
+
+- **Preset credit.** A picture with no credit now starts as "Foto: Licenseret stockfoto" (English sites: "Photo: Licensed stock photo"), with the licence set to "Licensed stock photo (exact source not known yet)". Change both when you know who took the picture. New uploads get the same preset, marked "check it", unless the file name tells more (Unsplash, Getty …).
+- The field is yellow while it holds the preset, red only when it is empty.
+
 ## 1.1.1 – 15 December 2026
 
 ### Changed
