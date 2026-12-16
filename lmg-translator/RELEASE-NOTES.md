@@ -2,6 +2,22 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.31.3 – 16 Dec 2026
+
+From your safari post.
+
+### Changed
+- **A clear finish.** When nothing waits for a decision, the steps end with a green **Finished** box. It sums up what was decided (the latest steps from History), lists what can only be done by hand as optional, and ends with **Publish**. At the top, a short line says "All steps are done" and takes you down to it. Before, a step that can only be done by hand (such as the author bio) kept the post from ever reading as finished.
+- **Author bio: Accept or Skip.** Pick the byline (the post's author, Gunnar Gad or Redaktionen), read the bio text, then **Accept: save bio** (it also puts the picked name on the post) or **Skip** (the step counts it as done).
+- **The English version, in plain words.** The box "traveltalk.travel" is now "Versions on traveltalk.travel" and says per language whether a version is made (published or draft, with its link) or "English: not made yet". The box "Translate to English?" is now "English version: make one?" and starts with what is true now: made (link), not made yet (in the queue / made within 30 minutes / counts when you publish).
+- **One list of languages.** "More languages (rarely)" and the "Translations" box with its "—" are now one box, **Language versions**: each language says what is true (✓ Published / ✓ Draft with a link, on this site or .travel; In the queue; Made when you publish; Not made) and has one tick. On an unpublished post the ticks are saved with the post and made about 30 minutes after you publish (English follows "English version: make one?"). On a published post, **Make the ticked versions** queues them now. No more "Publish the original first".
+- The result of a Generator step no longer also shows inside the traveltalk.travel box, where it looked like something done on .travel.
+
+### Links step
+- **Only the real hubs are required.** On the safari post the step showed red ✗ "No link up to the interest hub" for Angola, Botswana, Etiopien, Ghana and "Hvor mange lande er der i verden i 2026?". Now it requires only the pillar and the one true interest hub (a page about an interest the post shares, such as Safari). Country pages the text writes about are listed as **Optional, not required**, and general texts are never listed as hubs. The goal checks in step 1 follow the same rule.
+- **4–6 links in and out.** Propose links and Propose links to this page now offer up to 6 each. Under each list: **Need more? (out)** / **Need more? (in)** adds more to the same list. When the step is done, the same two buttons stay for later.
+- **Fewer than 4 found? It says so.** "Only 3 relevant pages found", with **Widen the search**, which also looks at the same region and related interests. A search that finds nothing says so too and offers Widen the search.
+
 ## 2.31.2 – 16 Dec 2026
 
 ### New

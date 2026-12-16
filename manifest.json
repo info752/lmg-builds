@@ -4,12 +4,12 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.31.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.31.2.zip",
-   "sha256": "ba8a1209b5f27a9940fd533a52935931b1bf3073e84d851410b9b3878b1cfe33",
+   "version": "2.31.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.31.3.zip",
+   "sha256": "5177216bcf63a2f1d57256e9a7f0baebcbcec0e8d5b3c87e51e443968b71b732",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.31.2: language button stays in the top row on laptop widths (globe only 1025-1279 px, tighter menu); Purge All runs once by itself after each Generator update. 2.31.1: Edition check fixes. German (and EN/FR/ES/IT) theme texts on traveltalk.dk language pages (header, footer, newsletter, cookie banner); the check no longer flags Norwegian words that are the same as Danish; 301 lines say where the page goes.",
-   "built_from": "2.31.0 (manifest) + class-lmgt-chrome.php da→de/en/fr/es/it pivot + class-lmgt-health.php",
+   "summary": "2.31.3 (safari post): a clear Finished box that ends with Publish; author bio Accept or Skip with a byline choice (Gunnar Gad / Redaktionen); English/.travel boxes say plainly made, draft or not made; one \"Language versions\" list replaces \"More languages (rarely)\" and \"Translations\"; Links step requires only the pillar and the true interest hub (countries optional, general posts never), offers 4-6 links in and out with Need more? and Widen the search, says when fewer are found, and places links by page name when the AI phrases do not fit. Keeps 2.31.2 (header button, auto purge) and 2.31.1 (Edition check fixes).",
+   "built_from": "2.31.2 (manifest) + class-lmgt-steps/answers/bridge/focus/admin/goals changes (2.31.3)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
