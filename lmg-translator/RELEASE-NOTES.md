@@ -2,6 +2,16 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.31.1 – 16 Dec 2026
+
+### Fixed
+- **German pages on traveltalk.dk kept Danish theme texts** ("Fortsæt til indhold", "Se søgeformular", the cookie banner and ~30 more on /de/thailand-reisen-tipps-reiseziel/). The built-in list had only Swedish, Norwegian and Finnish for the Danish site. It now also covers German, English, French, Spanish and Italian, so the header, footer, newsletter box and cookie banner follow the page's language.
+- **Edition check reported Norwegian pages for "Danish" words that are correct Norwegian** ("Vilkår og betingelser", "Administrer samtykke", "Administrer tjenester"). It now only reports texts that the page's language words differently.
+- **Edition check said only "HTTP 301".** It now says where the page goes, so you can see at once whether the page or the redirect is wrong. Nordic sub-pages set to noindex are no longer picked as samples.
+
+### What you do
+- Press Update (LMG Updates), then Generator → Edition check → **Run now**.
+
 ## 2.31.0 – 16 Dec 2026
 
 Rule from now on: a translation is a full language version. It must do no worse than its original: same headings, pictures in the same places, the same boxes, a keyword in the address, and an SEO score that is not lower.
