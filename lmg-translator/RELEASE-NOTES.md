@@ -13,6 +13,10 @@ From your safari post.
 - **One list of languages.** "More languages (rarely)" and the "Translations" box with its "—" are now one box, **Language versions**: each language says what is true (✓ Published / ✓ Draft with a link, on this site or .travel; In the queue; Made when you publish; Not made) and has one tick. On an unpublished post the ticks are saved with the post and made about 30 minutes after you publish (English follows "English version: make one?"). On a published post, **Make the ticked versions** queues them now. No more "Publish the original first".
 - The result of a Generator step no longer also shows inside the traveltalk.travel box, where it looked like something done on .travel.
 
+### Who takes you there (travel agencies)
+- **Ticked agencies no longer disappear.** Before, a tick only counted when you pressed *Put them in the box*; pressing *Write the ticked sections* or Accept instead lost it, and after Accept the suggestion list was gone. Now each tick is saved the moment you tick it ("✓ Saved: 3 in the box"), and saving the post from the editor keeps the box. A company with no website can't be ticked, because the box links to each website.
+- *Remove Map* no longer removes the "Know before you go" box instead.
+
 ### Links step
 - **Only the real hubs are required.** On the safari post the step showed red ✗ "No link up to the interest hub" for Angola, Botswana, Etiopien, Ghana and "Hvor mange lande er der i verden i 2026?". Now it requires only the pillar and the one true interest hub (a page about an interest the post shares, such as Safari). Country pages the text writes about are listed as **Optional, not required**, and general texts are never listed as hubs. The goal checks in step 1 follow the same rule.
 - **4–6 links in and out.** Propose links and Propose links to this page now offer up to 6 each. Under each list: **Need more? (out)** / **Need more? (in)** adds more to the same list. When the step is done, the same two buttons stay for later.
