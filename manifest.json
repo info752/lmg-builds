@@ -310,12 +310,12 @@
   },
   "name:LMG Faktabokse": {
    "name": "LMG Faktabokse",
-   "version": "1.5.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.5.0.zip",
-   "sha256": "9292f18e30f551da82ac5c08bb47d85d067c43ce46b3f52f1d60f51ed34a8875",
+   "version": "1.6.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.6.0.zip",
+   "sha256": "41ea08a2025390f3e89db38db3f7f6f167efdccd4e5b24a4199bb032a110f328",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-faktabokse/RELEASE-NOTES.md",
-   "summary": "\"Må vi sende dig 3 rejseforslag til …?\" mid-text box (trial: safari, on .dk only), guide list + up-links for the safari hub, agency proposals forwarded to the reader.",
-   "built_from": "github.com-new 5156187",
+   "summary": "Related previews (picture + title, same place) in the article sidebar; on by default on traveltalk.travel only (split run). Includes 1.5.0.",
+   "built_from": "github.com-new 8330a7a",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
