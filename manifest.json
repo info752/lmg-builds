@@ -4,11 +4,11 @@
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.31.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.31.1.zip",
-   "sha256": "81d303aca7dd54d9a6e08c127caeb27bc5cf8f4aee463396378fe92476c745fa",
+   "version": "2.31.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.31.2.zip",
+   "sha256": "ba8a1209b5f27a9940fd533a52935931b1bf3073e84d851410b9b3878b1cfe33",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.31.1: Edition check fixes. German (and EN/FR/ES/IT) theme texts on traveltalk.dk language pages (header, footer, newsletter, cookie banner); the check no longer flags Norwegian words that are the same as Danish; 301 lines say where the page goes.",
+   "summary": "2.31.2: language button stays in the top row on laptop widths (globe only 1025-1279 px, tighter menu); Purge All runs once by itself after each Generator update. 2.31.1: Edition check fixes. German (and EN/FR/ES/IT) theme texts on traveltalk.dk language pages (header, footer, newsletter, cookie banner); the check no longer flags Norwegian words that are the same as Danish; 301 lines say where the page goes.",
    "built_from": "2.31.0 (manifest) + class-lmgt-chrome.php da→de/en/fr/es/it pivot + class-lmgt-health.php",
    "sites": [
     "traveltalk.dk",
