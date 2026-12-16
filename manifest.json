@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.30.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.30.2.zip",
-   "sha256": "8dec75dd5c5c9a548ee9d3c3b89f1370f491fae2cf7b8407c40b243f5142a3dc",
+   "version": "2.31.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.31.0.zip",
+   "sha256": "0c48965055d43d780a7cc590a30281e8d9bdc9a528c9d0062b1ac36ab6ee3357",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.30.2: translation pictures stop loading from traveltalk.dk: on traveltalk.travel every picture is copied once (full-size original, alt, caption, credit) into the own media library, in the background every 10 minutes, slowly so the .dk CDN does not refuse. 2.30.1: Do all asks the site for far less: the server works out and runs each step itself, the browser loads no page until the end (protects against CDN rate-limit lockouts); missing boxes still get proposed.",
-   "built_from": "live 2.30.1 + class-lmgt-localpics.php (cron, texts, originals, CDN backoff); Save pictures always on (no longer a Part)",
+   "summary": "2.31.0: translations as good as the original. Draft translations show their real address (no ?p= code), Bring the score up puts the keyword in it; Publish asks 'open issues, publish anyway?' instead of silently keeping a draft; Do all runs the same steps as the manual ones (keyword, score, check fixes) and ends in one Approve all; every decision in the same yellow box; Make the text editable turns old one-block texts into real headings/paragraphs/images in place; Nordic translations flagged when the .dk original changes.",
+   "built_from": "live 2.30.2 + class-lmgt-blocks.php (classic → blocks), publish choice, draft permalinks, Do all approve-all, decide boxes, local 'original changed' flag",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
