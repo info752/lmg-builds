@@ -16,6 +16,7 @@ Rule from now on: a translation is a full language version. It must do no worse 
 - With "Update translations when the original text changes" switched on (Settings), this now also works on .travel for its own English pages.
 
 - **AI answers gave no result** (.travel, "Smallest countries in Asia"). When Claude's new opening dropped a link, it was thrown away without a trace, and the step stayed "To do", so every press asked again and showed the same. Now your opening counts as checked, and the step itself shows the last result ("Last result: …") until the next run. A placeholder link (`href="#"`) no longer blocks a new opening.
+- **Picture texts on translations stayed in Danish** (Togrejser SV), and fixing them in Media changed the Danish page too, because one picture serves both. Now each translation keeps its own picture texts: new translations get the featured picture's alt text and caption in their language by themselves, and the Pictures step (also run by Do all) has **Translate the picture texts** for older ones and for pictures you add by hand. It translates the alt texts and captions in the translation's own text and stores the featured picture's per language. The Media fields stay in the original's language; each language has its own fields under them.
 - **Author bio** is written right in the AI answers step: a ready text you can edit, and **Save bio**. No more trip to Users → Profile.
 
 ### Changed
