@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.29.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.29.2.zip",
-   "sha256": "c825254467da6e80946be97a6da6d4e5f0691c76891e195188cce9b51e22f39a",
+   "version": "2.31.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.31.2.zip",
+   "sha256": "ba8a1209b5f27a9940fd533a52935931b1bf3073e84d851410b9b3878b1cfe33",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.29.2: language button stays in the top row on laptop widths (globe only 1025-1279 px, tighter menu), Purge All runs by itself once after each Generator update. 2.29.1: Swedish front-page language link now points straight to /sv/ (no redirect), /sv/ carries the edition links; offered on all five sites from now on. 2.29.0: Two editions that help each other in search: language button in the header (every language; exact translation, else that language's home page), front pages of every language edition linked with hreflang (da, da-DK, sv, no, fi, en, de, fr, es, it; x-default .travel), /se/ /no/ /fi/ pages in their own language, theme texts (menus, footer, newsletter, cookie banner) translated on language pages, brand schema (.dk da-DK + areaServed Denmark, no Article on front pages), noindex for translations still in Danish, weekly Edition check. Includes 2.28.1.",
-   "built_from": "live 2.28.1 + includes/class-lmgt-edition.php, class-lmgt-chrome.php, class-lmgt-health.php",
+   "summary": "2.31.2: language button stays in the top row on laptop widths (globe only 1025-1279 px, tighter menu); Purge All runs once by itself after each Generator update. 2.31.1: Edition check fixes. German (and EN/FR/ES/IT) theme texts on traveltalk.dk language pages (header, footer, newsletter, cookie banner); the check no longer flags Norwegian words that are the same as Danish; 301 lines say where the page goes.",
+   "built_from": "2.31.0 (manifest) + class-lmgt-chrome.php da→de/en/fr/es/it pivot + class-lmgt-health.php",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -50,12 +50,12 @@
   },
   "lmg-updater/lmg-updater.php": {
    "name": "LMG Updater",
-   "version": "1.2.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-updater/lmg-updater-1.2.1.zip",
-   "sha256": "ceebb0d47dedfe34c6c8ce9273361a2f972b678e1720a1e790f0092372180ce6",
+   "version": "1.3.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-updater/lmg-updater-1.3.0.zip",
+   "sha256": "f41fe9329da0cf8bfecc9454946404f1de0bbff44df93e448c1ad7362df58625",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-updater/RELEASE-NOTES.md",
-   "summary": "After an update, a third link goes to the site's front page.",
-   "built_from": "github.com-new be2a88c",
+   "summary": "1.3.0: Tools → LMG Updates no longer hides a plugin that runs on a site the list does not name for it (was \"–\"); it shows the version, \"not offered here – site missing from the list\", and Issues names it. \"not here\" now reads \"not installed\", with an \"Install here\" button on this site's own column (first install from the list, fingerprint checked, left switched off). 1.2.1: front-page link after an update.",
+   "built_from": "lmg-builds lmg-updater-1.2.1.zip (= live 1.2.1 on .dk/.travel) + 1.3.0 changes",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -66,15 +66,17 @@
   },
   "name:LMG Match": {
    "name": "LMG Match",
-   "version": "0.4.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-match/lmg-match-0.4.0.zip",
-   "sha256": "25b63ba2c38a53848c497b96e420d4d841937734e363b80edbf370bbdbde80bc",
+   "version": "0.5.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-match/lmg-match-0.5.0.zip",
+   "sha256": "45a5e873f6ba7456c769bd0aa46f8f272cc3615944f670b4db8a5d1e7f2b5cb7",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-match/RELEASE-NOTES.md",
-   "summary": "Golf-finder on the Golfrejser pillar and a new ski-finder (6 questions each, our own posts as answers), \"Få dine forslag på mail\", print as PDF.",
-   "built_from": "live 0.3.1 + github.com-new claude/lmg-match-0.4.0",
+   "summary": "Ski-finder ends with \"Må vi sende dig 3 rejseforslag til …?\" for Saalbach, Ischgl and Sölden (test), with the reader's answers as wishes; same box on the three resort guides. Needs LMG Faktabokse 1.5.0+.",
+   "built_from": "github.com-new claude/lmg-match-0.5.0-ski-leads (4a92da0)",
    "sites": [
-    "traveltalk.dk"
-   ]
+    "traveltalk.dk",
+    "traveltalk.travel"
+   ],
+   "site_only": "Travel finder: its question sets and content maps are traveltalk posts, so it runs on traveltalk.dk and traveltalk.travel only."
   },
   "name:LMG Post Grid": {
    "name": "LMG Post Grid",
@@ -98,7 +100,11 @@
    "summary": "New LMG SEO menu. Svage sider lists strong posts with weak Rank Math scores and fixes one post at a time (hub/external link, longer keyword than a bare country).",
    "built_from": "live 1.0.0 (same files as lmg-rankmath-keywords-1.0.0.zip) + 1.1.0 changes",
    "sites": [
-    "traveltalk.dk"
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "name:LMG .dk Image Bank": {
@@ -163,7 +169,11 @@
    "summary": "Dropdown stays inside the screen, read left to right like traveltalk.dk. Includes 1.4.",
    "built_from": "1.4 (lmg-builds) + dropdown fit fix, 2 Dec 2026",
    "sites": [
-    "traveltalk.travel"
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "name:LeisureHealth": {
@@ -179,14 +189,18 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.10.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.10.0.zip",
-   "sha256": "79b758c937ab9d69193e8008064c9b6cabea5eef865f849aeda2bc2a6f851d88",
+   "version": "3.10.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.10.1.zip",
+   "sha256": "54dd43331443d599f9cfa27f3b4763ecb98cbcce1a9e00003162cec4c09c1fa8",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "New LeisureIntel → Outreach: up to 5 numbered link asks a week, each with a ready email (Copy / Open in my mail, then Sent). Dead pages get a one-click 301 in Rank Math; lost links, provider profiles, DataForSEO link gap (capped $5/month) and your own contacts. Nothing is sent from the site.",
-   "built_from": "lmg-builds leisureintel-3.9.0 + class-li-outreach.php",
+   "summary": "3.10.1: one stagnation alert at a time (no stacked weeks/counts/old Danish ones), week shown as \"week 51, 2026\". 3.10.0: Outreach tab.",
+   "built_from": "leisureintel-3.10.0.zip (= live on all five sites, checked file by file 15 Dec) + class-li-cadence.php fix",
    "sites": [
-    "traveltalk.dk"
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "lmg-ga4-key/lmg-ga4-key.php": {
@@ -310,12 +324,12 @@
   },
   "name:LMG Faktabokse": {
    "name": "LMG Faktabokse",
-   "version": "1.3.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.3.0.zip",
-   "sha256": "01ab384a34461d391d5da29f9c0430f8f6a7372d2b71e4be53f44d00ecfc98e8",
+   "version": "1.5.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.5.0.zip",
+   "sha256": "9292f18e30f551da82ac5c08bb47d85d067c43ce46b3f52f1d60f51ed34a8875",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-faktabokse/RELEASE-NOTES.md",
-   "summary": "Wine facts on winetalk, sport facts on worldsporttalk; travel sites unchanged.",
-   "built_from": "github.com-new 520d0d0",
+   "summary": "\"Må vi sende dig 3 rejseforslag til …?\" mid-text box (trial: safari, on .dk only), guide list + up-links for the safari hub, agency proposals forwarded to the reader.",
+   "built_from": "github.com-new 5156187",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -473,7 +487,7 @@
   },
   "name:LMG Search Suggest": {
    "name": "LMG Search Suggest",
-   "version": "1.0",
+   "version": "1.1",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -623,7 +637,7 @@
   },
   "name:LMG Ads": {
    "name": "LMG Ads",
-   "version": "1.0",
+   "version": "1.0.1",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -705,7 +719,7 @@
   },
   "name:Traveltalk 404 Logger & Redirect": {
    "name": "Traveltalk 404 Logger & Redirect",
-   "version": "1.1",
+   "version": "1.2",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -777,7 +791,11 @@
    "summary": "Interests and ski lists ranked by last month's Google searches (several search words per row add up); destinations stay on Google Trends.",
    "built_from": "info752/github.com-new claude/lmg-trends-1.0.0 f16629b",
    "sites": [
-    "traveltalk.dk"
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "lmg-page-speed/lmg-page-speed.php": {
@@ -795,15 +813,18 @@
   },
   "lmg-image-credits/lmg-image-credits.php": {
    "name": "LMG Image Credits",
-   "version": "1.1.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.1.0.zip",
-   "sha256": "e2cc337f619c708bdc8d2dcf3ab468b372204dbf10b0cededeb4595abfccfce9",
+   "version": "1.1.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.1.1.zip",
+   "sha256": "f4e0378aafd2eaf23688c839ce2c72650310c81e8ad1c8f08bdd0acb82bae7fb",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-image-credits/RELEASE-NOTES.md",
-   "summary": "Admin only: finds pictures without a credit; one-click and bulk credits (Photostock, licensed / Leisure). Nothing on the site any more, no publish check.",
-   "built_from": "1.0.0 zip minus front-end output and publish gate, plus one-click/bulk credits",
+   "summary": "Admin only: finds pictures without a credit; one-click and bulk credits in the site language (Foto: Licenseret stockfoto / Photo: Licensed stock photo, Foto/Photo: Leisure Media Group). Nothing on the site.",
+   "built_from": "1.1.0 zip plus new default one-click texts (Danish on da_ sites)",
    "sites": [
     "traveltalk.dk",
-    "traveltalk.travel"
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
   },
   "lmg-consent-keeper/lmg-consent-keeper.php": {
@@ -814,8 +835,40 @@
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-consent-keeper/RELEASE-NOTES.md",
    "summary": "Keeps the Complianz consent banner loading on traveltalk.dk (first install by zip upload).",
    "sites": [
-    "traveltalk.dk"
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
    ]
+  },
+  "name:LMG Newsletter Popup": {
+   "name": "LMG Newsletter Popup",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-newsletter-popup/lmg-newsletter-popup-1.0.0.zip",
+   "sha256": "ff0e195e4695566fe2af6638701ef8d2c01b0a9be20579b6d753f3c3fd61eac7",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-newsletter-popup/RELEASE-NOTES.md",
+   "summary": "Newsletter popup for all sites: set timing (seconds/scroll/exit), re-show after max 48 h, never again after sign-up; every sign-up kept on the site and sent to Brevo with retry. Replaces LMG Signup Popup.",
+   "built_from": "new plugin (claude/newsletter-popup-1.0.0)",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "lmg-dk-lang-redirects/lmg-dk-lang-redirects.php": {
+   "name": "LMG DK Language Redirects",
+   "version": "1.2.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-dk-lang-redirects/lmg-dk-lang-redirects-1.2.0.zip",
+   "sha256": "bfb385d0fbb57d7dcb741ce9c009f14bd6c576b94a820200a12d9472c0f18848",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-dk-lang-redirects/RELEASE-NOTES.md",
+   "summary": "1.2.0: published Swedish/Norwegian/Finnish sub-pages on traveltalk.dk (/se/resebranschen/, /no/paa-veien/, /fi/tiella/ …) are shown again instead of 301 to the language front page.",
+   "sites": [
+    "traveltalk.dk"
+   ],
+   "site_only": "redirects traveltalk.dk's own old language addresses; no other site has them"
   }
  }
 }

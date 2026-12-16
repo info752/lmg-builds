@@ -1,5 +1,16 @@
 # LMG Image Credits – release notes
 
+## 1.1.1 – 15 December 2026
+
+### Changed
+- **New one-click credits, in the site's language.** On traveltalk.dk: **Foto: Licenseret stockfoto** and **Foto: Leisure Media Group**. On the English sites: **Photo: Licensed stock photo** and **Photo: Leisure Media Group**. If you kept the old texts ("Photostock, licensed" / "Leisure"), the new ones take over by themselves. A text you typed yourself in Settings stays.
+- Still admin only. Nothing changes on the site, and no caption or article text is touched.
+
+### Good to know
+- Credits already given the old text keep it. Nothing is rewritten in bulk.
+- The general stock text is not enough for Getty editorial pictures, tourist office media banks or Wikimedia/Creative Commons pictures. Write the photographer or source there, for example "Foto: VisitDenmark".
+- Your proof against a claim is the invoice or the stock subscription's download history, not the caption. The **Licence note** field (not shown on the site) is a good place for an invoice or licence number.
+
 ## 1.1.0 – 12 December 2026
 
 Image Credits now works in the admin only. Nothing changes on the site.

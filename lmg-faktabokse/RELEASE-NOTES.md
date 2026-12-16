@@ -1,5 +1,70 @@
 # LMG Faktabokse – release notes
 
+## 1.5.0 – 14 December 2026
+
+### New
+
+**"Må vi sende dig 3 rejseforslag til …?" (trial on safari, traveltalk.dk first)**
+- Posts in the Safari category get a box in the middle of the text (before the subheading nearest the middle, never in the first quarter): "Må vi sende dig 3 rejseforslag til Botswana?". The place is found by itself: the post's Faktabokse country, else a destination hub named in the title (Kenya, Botswana), else "3 forslag til en safarirejse".
+- "Ja tak, send mig 3 forslag" opens a short form: when, days, travellers, budget band, wishes, name, email and a consent tick box.
+- The same box carries the up-link "Mere om safari: alle vores guides samlet ét sted" to /rejseinteresser/safari/, so every safari guide links up to the hub.
+- The hub /rejseinteresser/safari/ gets "Alle vores guides om safari" (every guide in the category, A–Z, page 1 only) and the box, under your intro text. Your intro text is not touched.
+- Anywhere else: [lmg_rejseforslag til="Kitzbühel"].
+
+**The flow (your design)**
+1. The reader asks us. They get a confirmation mail; you get the request in your inbox.
+2. In **Settings → LMG Faktabokse → Quote requests** you open the request and type up to 3 agencies (name + email). They get the trip wishes only, never the reader's name or email, plus a private link.
+3. The agency writes its proposal on that link (title, text, price from, link).
+4. The proposal is mailed to the reader from Traveltalk, under the agency's name, automatically (or after your check, if you untick "Forward automatically"). You get a copy of every proposal.
+- The reader is told plainly: free service, Traveltalk does not sell trips, the agency is the tour operator, data deleted after 12 months or on request. The consent text the reader ticked is stored with each request.
+
+**Pitch numbers**
+- Per destination: how many opened the form, sent a request, and how many proposals came in. Shown on the Quote requests tab.
+
+### What you do differently
+- Nothing to switch on: on traveltalk.dk the box is on from install for the Safari category. Other travel sites start with it off.
+- Check "Requests go to" on the Quote requests tab (default: the site's admin email).
+- To add more categories later: one line each, e.g. "golfrejser | en golfrejse".
+- Per post: the "Trip proposals box" panel hides the box or sets the place by hand.
+
+### Good to know
+- Nothing in your posts is changed; the box is added when the page is shown. Switched off, pages are exactly as before (checked).
+- Spam: hidden field, 3-second check and max 5 requests an hour per visitor. Works with the page cache (no expiring codes in the form).
+- Requests are not public pages and are deleted after 365 days (setting).
+- Tested on a local WordPress copy: request, wrong input, spam, mail to agencies, agency page, proposal, auto and manual forwarding, delete, clean-up. Not tested on the live site yet.
+
+## 1.4.0 – 14 December 2026
+
+### New
+
+**Clickable images in posts**
+- A click on an image in a post now opens it large over the article, with a **"Mere om Thailand →"** button under it that goes to the destination's hub page. Close with ×, Esc or a tap outside, and the reader is back where they were.
+- On the hub, a reader who came from an image sees **"← Tilbage til artiklen: …"** at the top. The browser's back button works too.
+- Which hub: an image whose alt text, title or file name names a destination with a hub goes there (an Urkulu photo with "Spanien" in its alt text goes to Spanien). Otherwise the post's own destination is used, with a Faktabokse country first, then other places under Rejsemål, and interests such as Golfrejser only when there is no place. A hub never links to itself; there the image just opens large.
+- Hubs are found automatically: the 29 Faktabokse country pages plus every published page with the same address as a category (161 on traveltalk.dk). Charterferie is excluded by default.
+- Works with all three kinds of image markup on the sites (image blocks, older caption images, plain images) and with lazy loading and webp pictures.
+- Images you already linked, small images (under 300 px), icons and the fact boxes are left alone.
+- Ten languages for the button, the larger-view label and the back link.
+
+### What you do differently
+
+Nothing is needed: images are clickable as soon as 1.4.0 is installed. To adjust, open **Settings → LMG Faktabokse → Image links**:
+- On/off, and the choice "opens large with a hub button" (default) or "goes straight to the hub".
+- **Try a post**: paste an address and see what a click on each image will do, before readers do.
+- The list of hubs found, marked Place or Interest, and a "Never send readers to" list.
+- Per post: the box **Clickable images → Leave images in this post unclickable**.
+
+### Good to know
+- Nothing in your posts is changed. It happens when the page is shown; switched off, every page is exactly as before (checked: identical HTML).
+- Saving the settings empties the page cache (Purge All) so readers see the change at once.
+- Light: one small script (about 3 KB) and a few lines of style, loaded on posts and pages only.
+- Not tested on the live sites yet. Check one post on traveltalk.dk first.
+- winetalk.dk and worldsporttalk.com don't have LMG Faktabokse yet: upload the zip once there, and later versions arrive by themselves.
+
+### Older content
+
+- Applies automatically to all existing posts and pages from installation on, old and new image styles alike. No catch-up run is needed, and nothing is stored in the posts.
+
 ## 1.3.0 – 26 November 2026
 
 ### New

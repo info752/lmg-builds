@@ -2,20 +2,96 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
-## 2.29.2 – 14 Dec 2026
+## 2.31.2 – 16 Dec 2026
 
 ### New
-- **The language button stays in the top row.** On laptop-width screens (1025–1279 px) the menu no longer drops the language button to a second line: the button shows only the globe there, and the menu items sit a little closer (slightly smaller text below 1180 px). Wider screens and mobile are unchanged.
+- **The language button stays in the top row on laptop screens.** Between 1025 and 1279 px wide the menu no longer pushes the language button to a second line: the button shows only the globe there, and the menu items sit a little closer (slightly smaller text below 1180 px). Wider screens and mobile are unchanged.
 - **The cache is emptied by itself after an update.** The first time wp-admin opens after Generator is updated, it runs LiteSpeed "Purge All" once, so no cached page keeps pointing at old design files.
 
 ### What you do differently
-- Nothing. You no longer need to purge by hand after a Generator update.
+- Nothing. No hand purge needed after a Generator update.
 
 ### Good to know
-- Tested on traveltalk.dk at 1030, 1130, 1180, 1280 px and on mobile.
+- Tested on traveltalk.dk at 1030, 1130, 1180 and 1280 px and on mobile (14 Dec, same styling). Replaces the unreleased 2.29.2.
 
 ### Older content
 - Not affected.
+
+## 2.31.1 – 16 Dec 2026
+
+### Fixed
+- **German pages on traveltalk.dk kept Danish theme texts** ("Fortsæt til indhold", "Se søgeformular", the cookie banner and ~30 more on /de/thailand-reisen-tipps-reiseziel/). The built-in list had only Swedish, Norwegian and Finnish for the Danish site. It now also covers German, English, French, Spanish and Italian, so the header, footer, newsletter box and cookie banner follow the page's language.
+- **Edition check reported Norwegian pages for "Danish" words that are correct Norwegian** ("Vilkår og betingelser", "Administrer samtykke", "Administrer tjenester"). It now only reports texts that the page's language words differently.
+- **Edition check said only "HTTP 301".** It now says where the page goes, so you can see at once whether the page or the redirect is wrong. Nordic sub-pages set to noindex are no longer picked as samples.
+
+### What you do
+- Press Update (LMG Updates), then Generator → Edition check → **Run now**.
+
+## 2.31.0 – 16 Dec 2026
+
+Rule from now on: a translation is a full language version. It must do no worse than its original: same headings, pictures in the same places, the same boxes, a keyword in the address, and an SEO score that is not lower.
+
+### Fixed
+- **The address of a draft translation was a code** (`?post_type=lmgt_translation&p=96055`). Rank Math checked that code for the keyword, so "keyword not found in the URL" could not pass. Draft translations now show their real address (/fi/junamatkat-…/), with "Permalink: Edit" under the title. Links inside the text that point at such a code are corrected when the page is saved or shown.
+- **Bring the score up puts the keyword in the address** of an unpublished translation (e.g. /fi/junamatkat-rautatiematkat-euroopassa/).
+- **Publish was silently turned back into a draft** when check flags were still open. Now Publish asks once: "You have these open issues: … Publish anyway?" Yes publishes, and the open issues are noted on the translation. The Publish step offers the same choice.
+- **Do all skipped work on translations** that the manual steps do: setting the keyword, Bring the score up, and fixing the passages the translation check flagged. It now runs them too, in the same order as the manual steps.
+- **One long block of text.** A text written in the old editor shows as one Classic block, with bold lines instead of headings. **Make the text editable** (Structure step, and the first thing Do all does) turns it into normal paragraphs, real H2/H3 headings, lists and image blocks, with every picture where it was. New translations of such texts arrive like that by themselves.
+- **Translations of an improved original.** When an original's words change, its Nordic translations on .dk (and FR/DE/ES translations of an English page on .travel) are now flagged "Original changed", with Re-translate or Dismiss. Before, only .travel translations of .dk got that flag.
+- With "Update translations when the original text changes" switched on (Settings), this now also works on .travel for its own English pages.
+
+- **AI answers gave no result** (.travel, "Smallest countries in Asia"). When Claude's new opening dropped a link, it was thrown away without a trace, and the step stayed "To do", so every press asked again and showed the same. Now your opening counts as checked, and the step itself shows the last result ("Last result: …") until the next run. A placeholder link (`href="#"`) no longer blocks a new opening.
+- **Picture texts on translations stayed in Danish** (Togrejser SV), and fixing them in Media changed the Danish page too, because one picture serves both. Now each translation keeps its own picture texts: new translations get the featured picture's alt text and caption in their language by themselves, and the Pictures step (also run by Do all) has **Translate the picture texts** for older ones and for pictures you add by hand. It translates the alt texts and captions in the translation's own text and stores the featured picture's per language. The Media fields stay in the original's language; each language has its own fields under them.
+- **Author bio** is written right in the AI answers step: a ready text you can edit, and **Save bio**. No more trip to Users → Profile.
+
+### Changed
+- "Is this post a translation?" now reads "Already a translation of another post? Link it to its original", with a line saying an original needs nothing there. The button is **Link to the original**.
+- **One final approval.** When Do all is finished, the box on top says "One approval left" and has one big **Approve all** button: it puts every waiting proposal into the text, approves the headline and intro, and marks the check as read. **Regret the whole run** sits next to it.
+- **Every decision looks the same:** a yellow "✋ Your decision" box with full-size buttons. No more Accept/Reject links in small print inside the text.
+
+## 2.30.2 – 15 Dec 2026
+
+### Changed
+- **traveltalk.travel keeps its own pictures.** Until now every picture in a translation loaded from traveltalk.dk. When .dk was slow or blocked a visitor (as it blocked yours on 15 Dec), the translations showed only captions. Now traveltalk.travel copies each picture once into its own media library and points the translation at it. This runs by itself every 10 minutes. New translations are handled within about 10 minutes of arriving.
+- **Full quality.** The copy is the full-size original from .dk. Where WordPress had shrunk it to 2,560 px ("-scaled"), the untouched original is taken. traveltalk.travel builds every size from it, thumbnail to hero.
+- **Name, alt, caption and credit come along.** File name and title come from the English alt text, and the alt text comes from the translation. The caption is the one the translation shows. The credit comes from Image Credits on .dk, else from a "Foto:"/"Photo:"/© credit in the caption. Pictures copied before 2.30.2 get their caption and credit filled the same way.
+- **Gentle with traveltalk.dk.** One picture every few seconds, about 40 seconds per run. When .dk's CDN answers 520/508/429 the copy pauses 15 minutes and goes on later, and the picture is not marked as failed. Failed pictures get a new try once a day.
+- Generator → Save pictures is no longer an optional Part. The page shows the last background runs, and its button only speeds things up.
+
+### What you do differently
+- Nothing. About 550 pictures in 237 translations take roughly half a day to a day.
+
+## 2.30.1 – 15 Dec 2026
+
+### Changed
+- **Do all asks the site for much less.** The server now works out the next step and runs it in the same request. Your browser sends one small request per step and loads no page until the end. 2.30.0 loaded the edit screen once per round and again after every step. Many requests from one address in a few minutes can trip the CDN's rate limit (QUIC.cloud), which locks you out for a while.
+- Do all now also proposes boxes that are still missing after another box went in, so the fact box no longer gets skipped.
+
+### What you do differently
+- Nothing. Do all looks and works as in 2.30.0.
+
+## 2.30.0 – 15 Dec 2026
+
+"Do all" (the big button on top of the Generator panel, called Go for it before) now finishes the job.
+
+### Fixed
+- **Do all added no new text.** It only listed the missing sections in Deepen and never wrote or added them, so the word count stayed the same. Now it finds what is missing, writes the sections, runs the obvious-advice check on them and adds them in place.
+- **Do all left the picture gaps empty.** No step placed pictures. The new **Pictures** step (also run by Do all) takes pictures attached to the post, or uploaded in the last 30 days and not used in any text yet, lets Claude look at them and puts in only those that fit a section, after its first paragraph. Each gets an alt text in the page's language and a credit under it: its caption from Media, else the Unsplash photographer from the file name ("Foto: Name / Unsplash"), else "Foto: Licenseret stockfoto". An empty caption in Media is filled with the same credit.
+- **The page jumped back and forth.** Do all reloaded the page between preparing, accepting and checking, and each reload scrolled to a step. Now it works on the open page behind a dark panel that lists every step as it is done, and reloads once at the end.
+- **A whole run could be put back without asking.** When the quality check did not score the page higher, Do all undid everything. Now the check only reports (red when it scores lower); **Regret the whole run** puts everything back in one click when you want that.
+- **Do all also writes a missing meta description** and checks the tone again after the text has changed.
+
+### What you do differently
+- Upload new pictures to the post (Add Media) or the Media Library first, then press **Do all**. Keep the page open until the panel closes (a few minutes on a long text).
+- Read the result on top: words before → after, pictures before → after, the quality score, and "What Do all did, step by step".
+
+### Good to know
+- Links from other pages to this one stay manual: they change other pages.
+- A wrong picture is worse than none: when no new picture fits a section, it is left out and the result says which places still need one.
+- Pictures need Claude as the AI engine (it is on all sites).
+
+### Older content
+- Nothing runs by itself. Each page changes only when you press Do all or a step's button.
 
 ## 2.29.1 – 14 Dec 2026
 
