@@ -66,15 +66,17 @@
   },
   "name:LMG Match": {
    "name": "LMG Match",
-   "version": "0.4.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-match/lmg-match-0.4.0.zip",
-   "sha256": "25b63ba2c38a53848c497b96e420d4d841937734e363b80edbf370bbdbde80bc",
+   "version": "0.5.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-match/lmg-match-0.5.0.zip",
+   "sha256": "45a5e873f6ba7456c769bd0aa46f8f272cc3615944f670b4db8a5d1e7f2b5cb7",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-match/RELEASE-NOTES.md",
-   "summary": "Golf-finder on the Golfrejser pillar and a new ski-finder (6 questions each, our own posts as answers), \"Få dine forslag på mail\", print as PDF.",
-   "built_from": "live 0.3.1 + github.com-new claude/lmg-match-0.4.0",
+   "summary": "Ski-finder ends with \"Må vi sende dig 3 rejseforslag til …?\" for Saalbach, Ischgl and Sölden (test), with the reader's answers as wishes; same box on the three resort guides. Needs LMG Faktabokse 1.5.0+.",
+   "built_from": "github.com-new claude/lmg-match-0.5.0-ski-leads (4a92da0)",
    "sites": [
-    "traveltalk.dk"
-   ]
+    "traveltalk.dk",
+    "traveltalk.travel"
+   ],
+   "site_only": "Travel finder: its question sets and content maps are traveltalk posts, so it runs on traveltalk.dk and traveltalk.travel only."
   },
   "name:LMG Post Grid": {
    "name": "LMG Post Grid",

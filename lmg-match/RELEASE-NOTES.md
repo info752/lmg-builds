@@ -2,6 +2,31 @@
 
 For editors and reviewers on traveltalk.dk. Newest first.
 
+## 0.5.0 – 16 Dec 2026
+
+**New**
+- **"Må vi sende dig 3 rejseforslag til …?" at the end of the ski-finder.** When the finder's answer includes Saalbach-Hinterglemm, Ischgl or Sölden, a box under the results offers the reader 3 trip proposals for that resort. If more than one of them matched, the reader picks which one. The reader's six answers go along as wishes (who, level, what matters, how they travel, when, budget), and "when" is filled in from the finder. Free and with no obligation, same wording and consent text as the safari box.
+- **The same box mid-text on the three resorts' own guides**: Saalbach, Skiferie i Ischgl and Skiferie i Sölden.
+- **Requests land where the safari requests land**: Settings → LMG Faktabokse → Quote requests, with a mail to you and a confirmation to the reader. From there you send the wishes (never the reader's name or e-mail) to up to 3 agencies and forward their proposals.
+- **Settings → LMG Match pop-up → "Trip proposals (test)"**: one line per resort (place = name = post). Add a resort with one line, empty the box to switch it off.
+
+**What you do differently**
+- Needs LMG Faktabokse 1.5.0 or newer with quote requests on (PR #75, or #83 which includes it). Without it nothing shows, and the settings line says so.
+- After the update: LiteSpeed Cache → Toolbox → Purge → Purge All.
+- Take the ski-finder once on the ski hub (Skiferie i hele verden) with "Vennerne, Øvet, Après-ski" and send yourself a request, to see both mails arrive.
+- Line up the agencies for the three resorts before the first requests come in (list delivered with this version).
+
+**Good to know**
+- Walked through in a local WordPress with Faktabokse 1.6.0: finder to results, picking another resort, sending without name or tick (clear message), sending for real (request saved, both mails written), the box on a resort guide, phone width. Not tested live.
+- Opens and requests count per resort in Faktabokse's numbers, and in LMG Match's own readout as new events, so you can show agencies the interest.
+- The finder only suggests Saalbach to groups of friends today, because our one Saalbach article is written for them. A family-friendly Saalbach article would let families reach it too.
+- Faktabokse's budget steps are safari-sized, so the request says "Ved ikke endnu" and the finder's budget answer goes in the wishes instead.
+- Limit: 5 requests an hour from the same connection.
+- traveltalk.travel: nothing changes there until resorts are filled in on its settings page (Danish only for now).
+
+**Older content**
+- Not affected. The finder, its results and the mail/PDF buttons work as before; the new box only appears for the three resorts.
+
 ## 0.4.0 – 11 Dec 2026
 
 **New**
