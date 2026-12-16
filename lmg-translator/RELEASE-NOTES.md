@@ -13,6 +13,9 @@ From your safari post.
 - **One list of languages.** "More languages (rarely)" and the "Translations" box with its "—" are now one box, **Language versions**: each language says what is true (✓ Published / ✓ Draft with a link, on this site or .travel; In the queue; Made when you publish; Not made) and has one tick. On an unpublished post the ticks are saved with the post and made about 30 minutes after you publish (English follows "English version: make one?"). On a published post, **Make the ticked versions** queues them now. No more "Publish the original first".
 - The result of a Generator step no longer also shows inside the traveltalk.travel box, where it looked like something done on .travel.
 
+### Publish is always possible
+- **Every post that is not live ends with a Publish step**, also Danish originals (before, only translations had one, so a post with unfinished steps seemed impossible to finish). With unfinished steps it names them and asks once: "You have 6 unfinished steps: … Publish now anyway?" Yes publishes. The steps stay, to finish later.
+
 ### Who takes you there (travel agencies)
 - **Ticked agencies no longer disappear.** Before, a tick only counted when you pressed *Put them in the box*; pressing *Write the ticked sections* or Accept instead lost it, and after Accept the suggestion list was gone. Now each tick is saved the moment you tick it ("✓ Saved: 3 in the box"), and saving the post from the editor keeps the box. A company with no website can't be ticked, because the box links to each website.
 - *Remove Map* no longer removes the "Know before you go" box instead.

@@ -6,9 +6,9 @@
    "name": "LMG Generator",
    "version": "2.31.3",
    "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.31.3.zip",
-   "sha256": "104f3de09c123366daa321572fce4ae6eaa335d92d0f7dd283d81a902db1892a",
+   "sha256": "d4277afed819eea55ad5368a474187b009c2a0ad640a062cbb10933fe03f5bcc",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.31.3 (safari post): a clear Finished box that ends with Publish; author bio = the byline (Gunnar Gad / Redaktionen) linked to one bio page, found by itself, Accept or Skip; English/.travel boxes say plainly made, draft or not made; one \"Language versions\" list replaces \"More languages (rarely)\" and \"Translations\"; Links step requires only the pillar and the true interest hub (countries optional, general posts never), offers 4-6 links in and out with Need more? and Widen the search, says when fewer are found, and places links by page name when the AI phrases do not fit. Ticked travel agencies (Who takes you there) are saved at once and survive an editor save. Keeps 2.31.2 (header button, auto purge) and 2.31.1 (Edition check fixes).",
+   "summary": "2.31.3 (safari post): Publish always possible on every post (unfinished steps named, 'Publish now anyway?'); a clear Finished box that ends with Publish; author bio = the byline (Gunnar Gad / Redaktionen) linked to one bio page, found by itself, Accept or Skip; English/.travel boxes say plainly made, draft or not made; one \"Language versions\" list replaces \"More languages (rarely)\" and \"Translations\"; Links step requires only the pillar and the true interest hub (countries optional, general posts never), offers 4-6 links in and out with Need more? and Widen the search, says when fewer are found, and places links by page name when the AI phrases do not fit. Ticked travel agencies (Who takes you there) are saved at once and survive an editor save. Keeps 2.31.2 (header button, auto purge) and 2.31.1 (Edition check fixes).",
    "built_from": "2.31.2 (manifest) + class-lmgt-steps/answers/bridge/focus/admin/goals changes (2.31.3)",
    "sites": [
     "traveltalk.dk",
