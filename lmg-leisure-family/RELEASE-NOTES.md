@@ -2,6 +2,38 @@
 
 For editors and G. Newest first.
 
+## 1.6 – 17 Dec 2026
+
+### New
+- **Pages follow the centred article width.** Text pages that ran across the whole screen now sit in the same centred column as the articles (794 px of text, heading lined up above it). Measured on the live sites, before → after, desktop:
+  - traveltalk.dk Om os, /no/, /se/, /fi/ and their sub-pages, Find din rejse: 1376 px → 794 px.
+  - traveltalk.dk continent pages such as /europa/: 1178 px → 794 px.
+  - worldsporttalk.com text pages (Privacy, Terms, Contact, results pages): 1178 px → 794 px.
+- Articles, the front page, pages with a sidebar and pages built in Elementor (WST Browse sports, think-smarter, leisuretalk) are not touched.
+- Phones and small tablets are unchanged (they are already narrow).
+
+### What you do differently
+- Nothing. Press Update, then purge LiteSpeed.
+
+### Good to know
+- To give one page full width again, switch it to Elementor or give it a sidebar; tell me and I'll add an exception.
+- Undo: install 1.5.1 again.
+
+## 1.5.1 – 17 Dec 2026
+
+### New
+- **Every site's X icon now goes to its own X profile:** traveltalk.dk → @TravelTalk_DK, traveltalk.travel → @TravelTalk_Int, winetalk.dk → @WineTalkDK, worldsporttalk.com → @WorldSportTalk, think-smarter.net → @ThinkSmarterNet, leisuretalk.net → @LeisureTalkHQ.
+  - traveltalk.dk's footer X icon pointed to x.com/traveltalkdk (no underscore, not our profile); footer and heading now both go to @TravelTalk_DK.
+  - Sites with no X icon yet (.travel, WST, think-smarter) get one beside the heading, after Instagram.
+- LinkedIn links in Settings → General → Profile links now get a LinkedIn icon.
+
+### What you do differently
+- Nothing for X. For LinkedIn on think-smarter.net: paste the page address into Settings → General → Profile links and save.
+
+### Good to know
+- A link typed in Profile links wins over the built-in X profile.
+- Tested on live pages of .dk, .travel and WST (heading and footer links) and in a test WordPress set up as think-smarter (X alone, then X + LinkedIn).
+
 ## 1.5 – 17 Dec 2026
 
 ### New
