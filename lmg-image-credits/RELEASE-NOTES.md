@@ -1,5 +1,12 @@
 # LMG Image Credits – release notes
 
+## 1.2.2 – 17 Dec 2026
+
+- **Credits written in the wrong field are found first.** Before a picture gets the preset, the plugin looks for a credit in its title, alt text, description, camera data, file name and in captions inside published articles ("Foto: …", "Photo by …", "©…", Unsplash, Getty …). If it finds one, that credit is copied into **Photo credit** instead of the preset. The original text stays where it is.
+- **Pictures that already got the preset from 1.2.1 are checked again.** Where the preset is still unchanged and a credit is found in another field, the found credit replaces the preset.
+- Image check → Settings shows how many credits were found this way. **Undo** also takes those copies off again.
+- Count on 17 Dec (outside read): about 200 .dk pictures and 54 .travel pictures have a credit in another field, plus 59 / 30 pictures credited only in an article caption.
+
 ## 1.2.1 – 16 Dec 2026
 
 - **The preset is now on every picture without a credit.** After the update, all pictures that have no credit (not in the credit field, not in the caption) get **Foto: Licenseret stockfoto** (English sites: **Photo: Licensed stock photo**) and the licence **Licensed stock photo**, stored with the picture. It runs by itself in the admin, 300 pictures at a time. Real credits and licences someone chose are never touched.
