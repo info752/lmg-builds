@@ -2,6 +2,25 @@
 
 For editors and G. Newest first.
 
+## 1.4 – 17 Dec 2026
+
+### New
+- **Breathing room between pictures and text** on articles and pages, every site. Measured before/after on the live sites:
+  - Top picture → first text on traveltalk.dk: 0 px → 44 px on desktop, 28 px on mobile (every post had the text glued to the picture).
+  - The same spot on traveltalk.travel: 32 → 44 px (desktop), 24 → 28 px (mobile), so both sites look alike.
+  - Pictures with a caption inside the text: 14-26 px → 36 px below, 36 px above.
+  - think-smarter.net: featured picture → article heading 8 px → 44 px (desktop) / 32 px (mobile).
+  - worldsporttalk.com already had 32 px; unchanged.
+- Pictures floated left/right of the text get 20 px below them.
+
+### What you do differently
+- Nothing. Press Update, then purge LiteSpeed.
+
+### Good to know
+- Not on the front page (TT Front Hero has its own layout).
+- winetalk.dk could not be opened from our test machine; it uses the same rules and gets the change too, check one post there.
+- Undo: install 1.3 again.
+
 ## 1.3 – 13 Nov 2026
 
 ### New
