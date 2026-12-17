@@ -5,10 +5,17 @@ For editors and G. Newest first.
 ## 1.5.1 – 17 Dec 2026
 
 ### New
-- LinkedIn links in Settings → General → Profile links now get a LinkedIn icon (for think-smarter.net, which has X and LinkedIn but no footer icons).
+- **Every site's X icon now goes to its own X profile:** traveltalk.dk → @TravelTalk_DK, traveltalk.travel → @TravelTalk_Int, winetalk.dk → @WineTalkDK, worldsporttalk.com → @WorldSportTalk, think-smarter.net → @ThinkSmarterNet, leisuretalk.net → @LeisureTalkHQ.
+  - traveltalk.dk's footer X icon pointed to x.com/traveltalkdk (no underscore, not our profile); footer and heading now both go to @TravelTalk_DK.
+  - Sites with no X icon yet (.travel, WST, think-smarter) get one beside the heading, after Instagram.
+- LinkedIn links in Settings → General → Profile links now get a LinkedIn icon.
 
 ### What you do differently
-- On think-smarter.net: paste the X and LinkedIn page addresses into Settings → General → Profile links (one per line) and save. The icons then show right of the heading.
+- Nothing for X. For LinkedIn on think-smarter.net: paste the page address into Settings → General → Profile links and save.
+
+### Good to know
+- A link typed in Profile links wins over the built-in X profile.
+- Tested on live pages of .dk, .travel and WST (heading and footer links) and in a test WordPress set up as think-smarter (X alone, then X + LinkedIn).
 
 ## 1.5 – 17 Dec 2026
 

@@ -22,9 +22,9 @@
    "name": "LMG Leisure Family",
    "version": "1.5.1",
    "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.5.1.zip",
-   "sha256": "0036ae534ad362ae0a90a45dc149a5ff3d8163f0f3b1d5887149456e52bf2d87",
+   "sha256": "783a150bd028e0e652b8f237d29d664f2ebf132efc616bb0eb7a743619780017",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
-   "summary": "Social icons right of the page heading; LinkedIn icon for profile links.",
+   "summary": "Each site’s X icon goes to its own profile; LinkedIn icon for profile links.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
