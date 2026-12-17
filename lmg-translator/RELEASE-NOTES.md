@@ -2,6 +2,14 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.31.5 – 17 Dec 2026
+
+From Safari i Afrika 2027 on traveltalk.dk.
+
+- **Structure no longer cuts a box in two.** Moving a section to the end cut from its heading to the next heading, and that heading sat inside the questions box. The start of the box went to the end as an empty box, and the questions were left in the middle without it. Now a move stops where a box begins, so the box stays whole where it is. A heading inside a box is never moved, and Claude is no longer shown box headings as sections.
+- **No step can save a split box.** If the boxes (questions, facts, who takes you there, map) were whole before a save and would not be after it, nothing is saved, whichever step it is. A post that is already broken can still be edited and repaired.
+- **AI answers no longer says the same thing twice.** The "new sentence under it" was added even when the paragraph below the question already said it (Tanzania and Botswana in the safari post). When most of its words are already in that paragraph, no sentence is added.
+
 ## 2.31.4 – 16 Dec 2026
 
 From a stress test of every step (links first), on a test site with a safari-shaped draft, a long classic post and twelve related pages.
