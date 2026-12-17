@@ -2,6 +2,18 @@
 
 For G and the editors. Newest first.
 
+## 1.4.0 – 17 Dec 2026
+
+### New
+- **"← Back to where you were" after updates, on every site.** The Updater remembers the last page you worked on (an admin screen such as a post you were editing, or a page on the site itself). On the update screens (Dashboard → Updates, Plugins, Add Plugins, Tools → LMG Updates) a blue **Back to where you were** button names that page, and the admin bar has the same link. When WordPress reports an update done, the first link under it is the same Back link.
+
+### What you do differently
+- Nothing. Update LMG Updater on each site, then work as usual: check or update a plugin, press Back.
+
+### Good to know
+- Per user, kept for 12 hours. Update screens, "Add New" and one-off actions (trash, activate, links with a security code) are never remembered, so Back never repeats an action.
+- Tested in a local WordPress: post edit → Plugins → Back, front page → Updates → Back (admin bar), Settings → LMG Updates → Updates → Plugins → Back (lands on Settings), a real plugin update → "Back to where you were" on the done screen → back in the post.
+
 ## 1.3.0 – 15 Dec 2026
 
 ### Fixed
