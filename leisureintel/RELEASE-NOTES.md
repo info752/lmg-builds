@@ -1,5 +1,21 @@
 # LeisureIntel – release notes
 
+## 3.11.0 – 17 Dec 2026
+
+**New: LeisureIntel → Movers** (what is moving in Google, and what to do about it)
+- **Whole site**: impressions, clicks and average position, last 28 days against the 28 before, plus a 120-day curve of impressions a day.
+- **Pattern changes**: days where the whole site stepped up or down (35% or more in a week). Each one is matched with Google updates (a list you can edit under Settings) and our own changes that week (published, edited, taken down). A bulk change is flagged as a likely cause.
+- **Falling pages**: pages that lost 30% or more of their impressions or clicks, with a likely cause: lost position, fewer people searching (same position), seasonal (the same weeks fell last year too), page changed, the whole site is down, or gone from Google. Shows the search words each page lost most on.
+- **Taking off: work these**: our own search words with 50% more impressions, new ones, or a climb of 5+ positions. Each has a concrete "work it" step by where it ranks (top 3, page 1, close to page 1, being tested), **Edit** (opens the page with Generator), **To Idea bank** and **Not relevant** (hidden from then on).
+- **Two pages, one word**: search words where two or more of our pages compete. The likely main page is starred.
+- **All sites**: one row per site (impressions, clicks, position, counts). Other sites answer with the shared key from Pitch facts → Settings.
+- **Alert**: checked every Wednesday. LeisureIntel raises one Movers alert (it replaces the earlier one) with an Open button, only when something moved.
+
+**Good to know**
+- Free: reads only the Search Console data Rank Math already stores. Reads and suggests; never changes content.
+- Low-traffic sites: judged on impressions and positions; clicks count only where there are 10+ before. All thresholds are under Settings.
+- Built from 3.10.1; nothing else changed except that Movers alerts get no "Find partners" button. Tested in a local WordPress with synthetic Search Console data (every button walked through); not yet on live data.
+
 ## 3.10.1 – 15 Dec 2026
 
 **Fixed**
