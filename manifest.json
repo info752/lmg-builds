@@ -242,12 +242,12 @@
   },
   "name:LeisureSocial": {
    "name": "LeisureSocial",
-   "version": "2.0.4",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisuresocial/leisuresocial-2.0.4.zip",
-   "sha256": "18b785dd3962c2eb5986a94615f90db652d736e5413c6d34c79cc630643ef0e0",
+   "version": "2.1.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisuresocial/leisuresocial-2.1.0.zip",
+   "sha256": "18bd1f93350e7e85588e3798b2cf78d794ba254ec619abc328ecc6898ab5f5c4",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisuresocial/RELEASE-NOTES.md",
-   "summary": "Captions follow the site language: English on traveltalk.travel and other English sites, Danish on Danish sites.",
-   "built_from": "github.com-new c3cb2e2",
+   "summary": "Post queue: approve a post once, it goes to the Facebook Page and X on a weekly rhythm (Mon/Wed/Fri 09:00), with visits and reactions measured per post.",
+   "built_from": "leisuresocial-2.0.4 zip + queue.php (17 Dec 2026)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
