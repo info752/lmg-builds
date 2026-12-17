@@ -20,11 +20,11 @@
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
    "name": "LMG Leisure Family",
-   "version": "1.4",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.4.zip",
-   "sha256": "8aee2efdc58b94d944256f1fbb0ae8ff5322bfee5264ee0e87c33aa8af9e52ec",
+   "version": "1.5",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.5.zip",
+   "sha256": "c26ed053265e8defa2aeaf22dc13c23bf2903dfd460dac98ce6c477eca6e5fa5",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
-   "summary": "Breathing room between pictures and text on articles and pages.",
+   "summary": "Social icons right of the page heading on every page (plus 1.4 picture spacing).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

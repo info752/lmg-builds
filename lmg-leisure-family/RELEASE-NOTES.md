@@ -2,6 +2,22 @@
 
 For editors and G. Newest first.
 
+## 1.5 – 17 Dec 2026
+
+### New
+- **The site's social icons once more, right of the page's main heading (H1)** on every page and post, the front page included. Round icons in the heading's own colour; each turns its brand colour on hover. They open the profile in a new tab.
+  - traveltalk.dk: Facebook, Instagram, X, YouTube, Pinterest. traveltalk.travel: Facebook, Instagram, YouTube. worldsporttalk.com: Facebook, YouTube. winetalk.dk: whatever its footer shows.
+  - On Kadence sites the set is copied from the footer icons, so links and order always match the footer (Customizer → Footer → Social). The old Twitter bird is shown as the X logo.
+  - On a photo hero the icons sit on the heading's line at the right, white with dark symbols. On phones they sit in a small right-aligned row just above the heading.
+
+### What you do differently
+- Nothing. Press Update, then purge LiteSpeed.
+- To switch off on one site: Settings → General → "Social icons beside the page heading" → untick "Show icons".
+
+### Good to know
+- think-smarter.net has no social icons in its footer and no profiles linked anywhere, so nothing shows there until links are added in Settings → General → Profile links (one per line).
+- Tested on live pages of .dk, .travel and WST from the cloud (desktop + phone), and the settings screen in a test WordPress (add links, save, switch off, switch on). winetalk.dk can't be reached from the test machine.
+
 ## 1.4 – 17 Dec 2026
 
 ### New
