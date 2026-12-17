@@ -813,12 +813,12 @@
   },
   "lmg-image-credits/lmg-image-credits.php": {
    "name": "LMG Image Credits",
-   "version": "1.2.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.2.1.zip",
-   "sha256": "934ebeea8f9962783f8460c7f1c9619700bdc9b7e78c6cbceb608abc8b0103d9",
+   "version": "1.2.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.2.2.zip",
+   "sha256": "403e4c0e03bf7ab55eda8291f83f6cf682e5572c6f11c41526853510fab4d060",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-image-credits/RELEASE-NOTES.md",
-   "summary": "1.2.1: every picture without a credit (field or caption) gets the stored preset 'Foto: Licenseret stockfoto' / 'Photo: Licensed stock photo' with licence 'Licensed stock photo', in the background after the update; real credits and chosen licences untouched; Undo the preset in Image check → Settings. Licence label is just 'Licensed stock photo'; Image check never shows an empty '— choose —'. Admin only, nothing on the site.",
-   "built_from": "1.2.0 + class-lmgic-preset.php (bulk preset, undo)",
+   "summary": "1.2.2: before the preset, credits written in the title, alt, description, camera data, file name or an article caption are copied into Photo credit (originals untouched, Undo). 1.2.1: preset \"Foto: Licenseret stockfoto\"/\"Photo: Licensed stock photo\" + licence \"Licensed stock photo\" on every picture without a credit, 300 per admin view, Undo. Admin only, nothing on the site.",
+   "built_from": "1.2.1 zip + found_elsewhere (core), preset copy step, on_upload check",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
