@@ -2,6 +2,14 @@
 
 For editors and G. Newest first.
 
+## 1.5.1 – 17 Dec 2026
+
+### New
+- LinkedIn links in Settings → General → Profile links now get a LinkedIn icon (for think-smarter.net, which has X and LinkedIn but no footer icons).
+
+### What you do differently
+- On think-smarter.net: paste the X and LinkedIn page addresses into Settings → General → Profile links (one per line) and save. The icons then show right of the heading.
+
 ## 1.5 – 17 Dec 2026
 
 ### New
