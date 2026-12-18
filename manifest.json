@@ -780,7 +780,8 @@
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
-   ]
+   ],
+   "site_only": "Travel provider finder: runs on the two travel sites only (Gunnar 10 Dec 2026, .dk first)."
   },
   "lmg-trends/lmg-trends.php": {
    "name": "LMG Trends",
