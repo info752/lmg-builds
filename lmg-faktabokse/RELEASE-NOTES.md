@@ -1,5 +1,32 @@
 # LMG Faktabokse – release notes
 
+## 1.5.1 – 18 December 2026
+
+### New
+
+**Images in list posts lead to the right place** ("De 10 smukkeste steder i Danmark" and the like)
+- A photo now also looks at its caption and at the heading it sits under. A Nyhavn photo under "1. København" gets "Mere om København →", not "Mere om Danmark".
+- Landmarks count as their place: Nyhavn, Tivoli, Den Lille Havfrue, Amalienborg and Copenhagen mean København; Den Gamle By and ARoS mean Aarhus; Grenen means Skagen; Hammershus and Gudhjem mean Bornholm; Kronborg means Helsingør. You can add more.
+- The most specific place wins: København beats Danmark when both are named.
+- A place without a hub page (for example a category København with articles but no page /koebenhavn/) now sends the reader to its list of articles, instead of the country's hub or nothing.
+
+### What you do differently
+
+- Nothing: it works from install on.
+- To add a landmark, open **Settings → LMG Faktabokse → Image links → Landmarks and other names** and add a line such as "Louisiana, Humlebæk = Nordsjælland".
+- To check a post, paste its address under **Try a post**: each image now says why it goes where it goes (the image or its caption, the heading above it, the file name, or the post's own place).
+
+### Good to know
+
+- Nothing in your posts is changed.
+- A hub page still beats an article list. An article list is only used when it is more specific than any hub that fits (København's articles rather than Danmark's hub).
+- Article lists are used only for categories with at least 3 articles, and only in the site's own language (translations still go to translated hubs only).
+- Tested on a local WordPress copy with a "10 smukkeste steder" post (København by landmark, Skagen by caption, Aarhus by heading, Møns Klint falling back to Danmark). Not tested on the live site yet: the read of traveltalk.dk was waiting for approval on the Mac.
+
+### Older content
+
+- Applies automatically to all existing posts from installation on. No catch-up run, nothing stored in the posts.
+
 ## 1.5.0 – 14 December 2026
 
 ### New

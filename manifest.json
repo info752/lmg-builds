@@ -324,12 +324,12 @@
   },
   "name:LMG Faktabokse": {
    "name": "LMG Faktabokse",
-   "version": "1.5.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.5.0.zip",
-   "sha256": "9292f18e30f551da82ac5c08bb47d85d067c43ce46b3f52f1d60f51ed34a8875",
+   "version": "1.5.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.5.1.zip",
+   "sha256": "5a7924b9bcb9a17cd15995ce389e894276d91e9362b53efc0afbe938c3f5dce6",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-faktabokse/RELEASE-NOTES.md",
-   "summary": "\"Må vi sende dig 3 rejseforslag til …?\" mid-text box (trial: safari, on .dk only), guide list + up-links for the safari hub, agency proposals forwarded to the reader.",
-   "built_from": "github.com-new 5156187",
+   "summary": "Image links in list posts: caption, heading and landmarks (Nyhavn = København) pick the place; places without a hub page get their article list.",
+   "built_from": "github.com-new ff08894",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
