@@ -1,5 +1,21 @@
 # LMG Weekly Link Sweep – release notes
 
+## 1.3.1 – 18 December 2026
+
+### New
+- **Links to pictures and files that exist no longer count as dead.** The checker looked up every link as if it were a page, so a link to an existing picture or PDF was reported as "page does not exist" (107 of the 836 dead links on traveltalk.dk on 14 December). A link to a file is now checked on disk: present = fine, missing = "Missing pictures or files".
+- **The link checker ships inside the plugin**, so every site gets the same, fixed version through LMG Updater. Until now it was a separate file placed on each server by hand, so sites without it got no link report at all.
+- **"Check links now"** under "Links inside posts and pages" runs the link check straight away instead of waiting for Monday. It reads the database only, with no page requests, so it doesn't load the site.
+
+### What you do differently
+- After updating, press "Check links now" to see the corrected numbers.
+
+### Good to know
+- Tested in a local WordPress: a link to an existing picture (two spellings) is not flagged, a missing PDF and a missing picture show under "Missing pictures or files", a dead page link still shows as dead. Not yet run on the live sites.
+
+### Older content
+- The next check counts all existing posts and pages again, so last week's number will drop on the first run.
+
 ## 1.3.0 – 18 December 2026
 
 ### New
