@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -771,16 +771,17 @@
   },
   "lmg-buildtrip/lmg-buildtrip.php": {
    "name": "LMG BuildTrip",
-   "version": "1.2.4",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.2.4.zip",
-   "sha256": "6d5ac2a7f25fb6100e4cee17d20e33db10904503dcafb9e5b95439cff873b851",
+   "version": "1.3.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.3.0.zip",
+   "sha256": "5a3a5c6c94e093d43090b1759a14794ab0d7241e3371c4ab3f27b2c0e8b1b25d",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-buildtrip/RELEASE-NOTES.md",
-   "summary": "Front-page box fits narrow columns (cards stack, no split words, buttons wrap); choice a reads \"Jeg planlægger selv\" / \"Se hvem der rejser dertil\"; \"dertil\" instead of \"derhen\".",
-   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit b61c02a",
+   "summary": "bookdinrejse.dk links taken out on every page (dead site); money boxes \"Hvem kan tage dig til …?\" near the top + full provider box at the end on safari, dream-island and luxury articles; BuildTrip → Money boxes page with clicks per article.",
+   "built_from": "lmg-buildtrip-1.2.4.zip + money boxes (source in this zip)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
-   ]
+   ],
+   "site_only": "Travel provider finder: runs on the two travel sites only (Gunnar 10 Dec 2026, .dk first)."
   },
   "lmg-trends/lmg-trends.php": {
    "name": "LMG Trends",
