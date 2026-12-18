@@ -1,5 +1,48 @@
 # LMG BuildTrip – release notes
 
+## 1.5.0 – 18 December 2026
+
+### New
+- **Floating "Book her" box.** On articles with money boxes and on provider pages, a small box appears at the side once the reader has scrolled past the top box: "Book her – Din rejse til Maldiverne – Priser fra … (kan variere) – Se hvem der kan tage dig ↓". A click glides down to the booking box at the end, which folds open with a short animation. The floating box hides while that booking box is on screen. On phones it is a small "Book her ↓" pill at the bottom of the screen. Pages without a booking offer get no floating box, so the side stays clean.
+- **"Priser fra" per provider.** BuildTrip → Providers → a provider has a new field, Prices from (e.g. "24.995 kr."). When filled in, the boxes and the floating box show "Priser fra 24.995 kr. (kan variere)". Empty = no price shown.
+- **The provider's own booking widget.** A provider can have its own search or booking box (the kind providers give their partners) pasted into the new field "Their booking widget". It then shows inside the booking box at the end of the provider's page, and at the end of articles where that provider comes first, so readers can search and book without leaving us. Empty = the button goes to their website as before.
+- **Floating-box clicks are counted** and shown in the "Floating box" column on BuildTrip → Money boxes.
+
+### What you do differently
+- Optional: fill in "Prices from" for providers where you know a current starting price, and paste a booking widget where a provider offers one.
+
+### Good to know
+- Prices are typed in by hand and don't update themselves: keep them current, or leave them empty.
+- Clicks inside a provider's own widget can't be counted (it is their box). The button under it is still counted.
+- A provider's widget may set its own cookies: check that the cookie banner covers it before pasting one in.
+- Only administrators can paste or change a widget.
+- Switch the floating box off under Settings at the bottom of BuildTrip → Money boxes.
+- On .dk a "Find din rejse" button already sits at the bottom right on phones; the pill sits in the middle above it. Look at it once on your phone after the update.
+- Tested in a test WordPress on desktop and phone: appears after the top box, glides down, hides at the end box, counted, price shown, widget shown and saved. Not tested on the live site or with a real provider widget.
+
+### Older content
+Applies automatically from installation on. Nothing in the saved articles changes.
+
+## 1.4.0 – 18 December 2026
+
+### New
+- **"Book hos …" box on provider pages.** Every travel agency and airline page (categories Rejsebureauer and Flyselskaber) gets a clear booking offer near the top and again at the end: "Book hos Togrejser Europa – Se rejser, priser og afgange. Du booker direkte hos Togrejser Europa." with the button "Se rejser og priser hos Togrejser Europa →". The reader books on the provider's own website.
+- **Every booking click is counted.** The button in both boxes and the page's own links to the provider's website ("Gå til … hjemmeside") now pass through Traveltalk first, so each click is counted before the reader goes on. Links to Facebook, Instagram, YouTube and the like are left as they are.
+- **BuildTrip → Money boxes** has a new list, "Booking box on provider pages": each page, the website it books at, how often the box was shown, and the clicks from the top box, the end box and the links in the text. This is the material for showing providers what we send them.
+
+### What you do differently
+- Nothing. After the update, look at the list once and check that "Books at" shows the right website for each provider. Where it is wrong, the first outside link on that page points somewhere else: put the provider's own website first, or take the box off that page.
+
+### Good to know
+- Of the 83 travel agency pages on .dk, 76 get the box. 7 have no link to their own website (Nortlander, Nortlander Business, Danski, DFDS, Glamping Rejser, Globetrotter, Suncharter), so they get no box until a link is added.
+- One provider, one button. There is no "book everything" button across providers: each part is booked direct with its own provider.
+- A paid provider's box is marked "Annonce".
+- Switch it off under Settings at the bottom of BuildTrip → Money boxes ("Booking box on provider pages"), or take the box off a single page from the list.
+- Tested in a test WordPress: box at top and end, all three kinds of click counted and sent on to the provider, social links untouched, page without a website gets no box, take off / show again, switch off / on. Not tested on the live site.
+
+### Older content
+Applies automatically to all existing provider pages from installation on. The saved text is not changed.
+
 ## 1.3.0 – 18 December 2026
 
 ### New
@@ -8,7 +51,7 @@
 - **Starter set:** articles in the categories safari, maldiverne, seychellerne, mauritius, polynesien, fiji-oeerne, caribien, tanzania, sydafrika, kenya, botswana and dubai. Kenya and Botswana sit outside Rejsemål, so they use Afrika's providers but the box still says "Kenya".
 - **BuildTrip → Money boxes** (new page): which articles show boxes and how many providers, times shown, clicks from the top box and from the end box; a Waiting list with the reason (no destination, or no checked providers yet); change an article's destination; take boxes off an article or show them again; add any article by its number; the list of pages that still hold the old links in their saved text; settings.
 
-### Rules kept
+### Good to know
 - Most relevant provider first. A paid provider only moves up among equally relevant ones and is marked "Annonce".
 - No providers = no box. Providers with no website and no page here are left out of the boxes.
 - Translations (other languages) get no box for now.
@@ -17,8 +60,8 @@
 ### What you do differently
 - Nothing to start. Look at BuildTrip → Money boxes to see which articles show boxes, and add providers for the Waiting ones under Overview.
 
-### Undo
-- Settings at the bottom of BuildTrip → Money boxes: untick "Show money boxes" or "Take them out when pages are shown". The saved article text was never changed.
+### Older content
+Applies automatically from installation on; the saved article text is not changed. To undo: Settings at the bottom of BuildTrip → Money boxes: untick "Show money boxes" or "Take them out when pages are shown". The saved article text was never changed.
 
 ## 1.2.4 – 12 December 2026
 
