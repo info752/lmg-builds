@@ -1,5 +1,25 @@
 # LMG BuildTrip – release notes
 
+## 1.3.0 – 18 December 2026
+
+### New
+- **bookdinrejse.dk links are gone.** The site is dormant, so every link to it was dead. They are now taken out whenever a page is shown, on every page of the site. A short "book here" line ("Se rejser, priser og afgange til San Sebastian", "Bookdinrejse.dk", "Book din rejse her") disappears completely; in longer text only the sentence that sent readers there goes, and an address in brackets is simply dropped ("Brug søgemaskiner som Momondo eller Google Flights"). FAQ questions whose answer pointed there go too. Cookie and privacy pages are left alone. Tested on all 140 .dk pages that have such links: none left.
+- **Money boxes.** On chosen articles, a short box "Hvem kan tage dig til [sted]?" sits near the top (where the old booking line was, otherwise right after the intro) with the 3 best providers, and a full box "Book din rejse til [sted]" in the box area at the end, grouped by travel agencies, flights, cruise, train, ferry and hotels, with "Byg hele rejsen" to the builder. Each provider has a "Se rejser og priser →" button straight to the provider's own site, where the reader books direct.
+- **Starter set:** articles in the categories safari, maldiverne, seychellerne, mauritius, polynesien, fiji-oeerne, caribien, tanzania, sydafrika, kenya, botswana and dubai. Kenya and Botswana sit outside Rejsemål, so they use Afrika's providers but the box still says "Kenya".
+- **BuildTrip → Money boxes** (new page): which articles show boxes and how many providers, times shown, clicks from the top box and from the end box; a Waiting list with the reason (no destination, or no checked providers yet); change an article's destination; take boxes off an article or show them again; add any article by its number; the list of pages that still hold the old links in their saved text; settings.
+
+### Rules kept
+- Most relevant provider first. A paid provider only moves up among equally relevant ones and is marked "Annonce".
+- No providers = no box. Providers with no website and no page here are left out of the boxes.
+- Translations (other languages) get no box for now.
+- Editors and bots are not counted.
+
+### What you do differently
+- Nothing to start. Look at BuildTrip → Money boxes to see which articles show boxes, and add providers for the Waiting ones under Overview.
+
+### Undo
+- Settings at the bottom of BuildTrip → Money boxes: untick "Show money boxes" or "Take them out when pages are shown". The saved article text was never changed.
+
 ## 1.2.4 – 12 December 2026
 
 ### New
