@@ -1,5 +1,25 @@
 # LMG BuildTrip – release notes
 
+## 1.4.0 – 18 December 2026
+
+### New
+- **"Book hos …" box on provider pages.** Every travel agency and airline page (categories Rejsebureauer and Flyselskaber) gets a clear booking offer near the top and again at the end: "Book hos Togrejser Europa – Se rejser, priser og afgange. Du booker direkte hos Togrejser Europa." with the button "Se rejser og priser hos Togrejser Europa →". The reader books on the provider's own website.
+- **Every booking click is counted.** The button in both boxes and the page's own links to the provider's website ("Gå til … hjemmeside") now pass through Traveltalk first, so each click is counted before the reader goes on. Links to Facebook, Instagram, YouTube and the like are left as they are.
+- **BuildTrip → Money boxes** has a new list, "Booking box on provider pages": each page, the website it books at, how often the box was shown, and the clicks from the top box, the end box and the links in the text. This is the material for showing providers what we send them.
+
+### What you do differently
+- Nothing. After the update, look at the list once and check that "Books at" shows the right website for each provider. Where it is wrong, the first outside link on that page points somewhere else: put the provider's own website first, or take the box off that page.
+
+### Good to know
+- Of the 83 travel agency pages on .dk, 76 get the box. 7 have no link to their own website (Nortlander, Nortlander Business, Danski, DFDS, Glamping Rejser, Globetrotter, Suncharter), so they get no box until a link is added.
+- One provider, one button. There is no "book everything" button across providers: each part is booked direct with its own provider.
+- A paid provider's box is marked "Annonce".
+- Switch it off under Settings at the bottom of BuildTrip → Money boxes ("Booking box on provider pages"), or take the box off a single page from the list.
+- Tested in a test WordPress: box at top and end, all three kinds of click counted and sent on to the provider, social links untouched, page without a website gets no box, take off / show again, switch off / on. Not tested on the live site.
+
+### Older content
+Applies automatically to all existing provider pages from installation on. The saved text is not changed.
+
 ## 1.3.0 – 18 December 2026
 
 ### New
@@ -8,7 +28,7 @@
 - **Starter set:** articles in the categories safari, maldiverne, seychellerne, mauritius, polynesien, fiji-oeerne, caribien, tanzania, sydafrika, kenya, botswana and dubai. Kenya and Botswana sit outside Rejsemål, so they use Afrika's providers but the box still says "Kenya".
 - **BuildTrip → Money boxes** (new page): which articles show boxes and how many providers, times shown, clicks from the top box and from the end box; a Waiting list with the reason (no destination, or no checked providers yet); change an article's destination; take boxes off an article or show them again; add any article by its number; the list of pages that still hold the old links in their saved text; settings.
 
-### Rules kept
+### Good to know
 - Most relevant provider first. A paid provider only moves up among equally relevant ones and is marked "Annonce".
 - No providers = no box. Providers with no website and no page here are left out of the boxes.
 - Translations (other languages) get no box for now.
@@ -17,8 +37,8 @@
 ### What you do differently
 - Nothing to start. Look at BuildTrip → Money boxes to see which articles show boxes, and add providers for the Waiting ones under Overview.
 
-### Undo
-- Settings at the bottom of BuildTrip → Money boxes: untick "Show money boxes" or "Take them out when pages are shown". The saved article text was never changed.
+### Older content
+Applies automatically from installation on; the saved article text is not changed. To undo: Settings at the bottom of BuildTrip → Money boxes: untick "Show money boxes" or "Take them out when pages are shown". The saved article text was never changed.
 
 ## 1.2.4 – 12 December 2026
 
