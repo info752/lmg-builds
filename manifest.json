@@ -520,11 +520,11 @@
   },
   "name:LMG Weekly Link Sweep": {
    "name": "LMG Weekly Link Sweep",
-   "version": "1.3.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.3.0.zip",
-   "sha256": "d8838603714b4a3d8d50051b34740743d14be2a2afaf9167d5c20fa0ded6fbe8",
+   "version": "1.3.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.3.1.zip",
+   "sha256": "4544f65bc003d5dac41b87186b378637f819ea751c1a9643797af97551d11767",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-weekly-link-sweep/RELEASE-NOTES.md",
-   "summary": "Link sweep report: every address is now clickable (opens in a new tab), and each post lists all its problem links (dead, missing images, no address, empty, detours). Includes 1.2.1 (busy server = untested, name twins in full).",
+   "summary": "Links to existing pictures/files no longer count as dead; the link checker ships inside the plugin (all sites get it); \"Check links now\" button. Includes 1.3.0 clickable addresses.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
