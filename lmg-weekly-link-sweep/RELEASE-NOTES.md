@@ -1,5 +1,39 @@
 # LMG Weekly Link Sweep – release notes
 
+## 1.3.0 – 18 December 2026
+
+### New
+- **Every address in the report is clickable.** In Traffic health (findings, details and fixes) and in "Posts to fix first", each address opens in a new tab, so you can click it and see for yourself whether it is broken, missing or forwarding.
+- **Each post lists all its problem links**, not just the first three: dead links, outside sites that don't answer, missing images, link text with no address, empty links and detours, each with the link text and the address it points to. Short lists open by themselves; longer ones open with one click ("N links to check").
+- Addresses the checker stored without the site name (e.g. /europa/italien/cinque-terre/) are opened on this site.
+
+### What you do differently
+- Click an address to check it. "Edit" next to the post still opens the post to fix it.
+
+### Good to know
+- Includes 1.2.1 (busy server counted as untested, page/category name twins), which was never merged on its own.
+- Tested in a local WordPress with a seeded report: all 11 addresses open in a new tab, the post title opens the post, Edit opens the editor. Not yet tested on the live sites.
+
+### Older content
+- Shows on the next visit to Tools → Link sweep; the last report is reused, nothing needs to run again.
+
+## 1.2.1 – 15 December 2026
+
+### New
+- **"Server busy" is no longer a fault.** When the site answers "busy" (508, 503 or 429) during the check, the check waits a few seconds and tries once more. If it is still busy, the address goes on a separate "Could not be tested" note instead of being called a forwarding or a broken sitemap. Until now, a busy moment showed up as false alarms, for example 6 "language links point to forwarding addresses" on traveltalk.travel and "the sitemap does not open" on worldsporttalk.com.
+- **Same name on a page and a category** (was "Same destination has two hub pages"). The check now flags a pair only when the page and the category also have the same name, e.g. a page "Italien" and a category "Italien". A category that already has its own name, such as "Rejser til Italien", counts as solved. The list shows every pair, not just the first 25, with the number of articles in each category, biggest first.
+- The advice now follows what was agreed on 14 December: keep both. The page stays the guide named after the place. Rename the category to "Rejser til …" (Danish sites) or "Travel to …" (English sites) under Posts → Categories → Name. The address does not change.
+
+### What you do differently
+- Nothing new. If a "Could not be tested" note shows up week after week, tell us: it can mean the hosting plan is hitting its limits.
+
+### Good to know
+- A run can take a little longer on a busy day, by up to a few seconds per busy address.
+- Tested in a local WordPress: a busy sitemap is reported as untested, a page and category both called "Italien" are flagged, and a page "Spanien – Rejseguide" next to a category "Rejser til Spanien" is not. Not yet tested on the live sites.
+
+### Older content
+- Applies from the next run: press "Run health check now" under Tools → Link sweep to see the new lists straight away.
+
 ## 1.2.0 – 12 December 2026
 
 ### New
