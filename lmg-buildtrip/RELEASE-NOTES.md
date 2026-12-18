@@ -1,5 +1,28 @@
 # LMG BuildTrip – release notes
 
+## 1.5.0 – 18 December 2026
+
+### New
+- **Floating "Book her" box.** On articles with money boxes and on provider pages, a small box appears at the side once the reader has scrolled past the top box: "Book her – Din rejse til Maldiverne – Priser fra … (kan variere) – Se hvem der kan tage dig ↓". A click glides down to the booking box at the end, which folds open with a short animation. The floating box hides while that booking box is on screen. On phones it is a small "Book her ↓" pill at the bottom of the screen. Pages without a booking offer get no floating box, so the side stays clean.
+- **"Priser fra" per provider.** BuildTrip → Providers → a provider has a new field, Prices from (e.g. "24.995 kr."). When filled in, the boxes and the floating box show "Priser fra 24.995 kr. (kan variere)". Empty = no price shown.
+- **The provider's own booking widget.** A provider can have its own search or booking box (the kind providers give their partners) pasted into the new field "Their booking widget". It then shows inside the booking box at the end of the provider's page, and at the end of articles where that provider comes first, so readers can search and book without leaving us. Empty = the button goes to their website as before.
+- **Floating-box clicks are counted** and shown in the "Floating box" column on BuildTrip → Money boxes.
+
+### What you do differently
+- Optional: fill in "Prices from" for providers where you know a current starting price, and paste a booking widget where a provider offers one.
+
+### Good to know
+- Prices are typed in by hand and don't update themselves: keep them current, or leave them empty.
+- Clicks inside a provider's own widget can't be counted (it is their box). The button under it is still counted.
+- A provider's widget may set its own cookies: check that the cookie banner covers it before pasting one in.
+- Only administrators can paste or change a widget.
+- Switch the floating box off under Settings at the bottom of BuildTrip → Money boxes.
+- On .dk a "Find din rejse" button already sits at the bottom right on phones; the pill sits in the middle above it. Look at it once on your phone after the update.
+- Tested in a test WordPress on desktop and phone: appears after the top box, glides down, hides at the end box, counted, price shown, widget shown and saved. Not tested on the live site or with a real provider widget.
+
+### Older content
+Applies automatically from installation on. Nothing in the saved articles changes.
+
 ## 1.4.0 – 18 December 2026
 
 ### New
