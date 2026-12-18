@@ -1,5 +1,31 @@
 # LMG Faktabokse – release notes
 
+## 1.5.2 – 18 December 2026
+
+### New
+
+**City and region photos go to our best article about the place**
+- traveltalk.dk has no hub page or category below country level (no København, Bornholm, Skagen, Aarhus or Odense), so until now a Nyhavn or Bornholm photo could only lead to Danmark.
+- Now a photo that names a city or region (in its alt text, caption or the heading above it) leads to our best article about it, with "Mere om København →" on the button. Best means the place's name is in the title. A page beats a post, and a title that starts with the name or reads like a guide wins, then the longest article. Airport, parking and tax-free articles are never picked.
+- A city beats the country: "Geranium København" goes to København, not Danmark.
+- "Københavns", "Danmarks" and other forms with s count, and Århus counts as Aarhus.
+
+### What you do differently
+
+- Nothing: it works from install on, with a starting list of 22 places (Danish cities and islands plus Paris, London, Rom, Barcelona, Toscana, Berlin, New York, Bangkok, Phuket and Tokyo).
+- To add a place or choose the article yourself, open **Settings → LMG Faktabokse → Image links → Cities and regions**. One per line: "Bornholm", or "København = https://www.traveltalk.dk/…".
+- When you write a real guide page for a city (for example a page titled "København"), it takes over by itself, because a page beats the posts.
+
+### Good to know
+
+- A place with no article with its name in the title gets no special link: its photos go to the country as before.
+- The list of best articles is worked out again once a day and whenever a page changes, so a new city article can take up to a day to be picked.
+- Tested on a local WordPress copy (København to the museums article, not the airport parking one; Bornholm to the Bornholm article; Dodekalitten falls back to Danmark). Not tested on the live site yet.
+
+### Older content
+
+- Applies automatically to all existing posts from installation on. No catch-up run, nothing stored in the posts.
+
 ## 1.5.1 – 18 December 2026
 
 ### New
