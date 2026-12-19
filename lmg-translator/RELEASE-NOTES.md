@@ -2,6 +2,19 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.32.0 – 19 Dec 2026
+
+From "it has to work like a sportscar" (a post takes about 15 minutes) and the new Bora Bora post on traveltalk.dk.
+
+- **Do all and Prepare all are much faster.** The proposals that only read the text (Tone, keyword, links out, links to this page, Know before you go, fact box, map, AI answers) now run four at a time instead of one after another. The steps that rewrite the text (editable blocks, Fix, Deepen, Structure) still go first, one by one, and every Accept still goes in one by one. On a long post this takes the proposal part from several minutes to about one round. The panel lists every step with its own state (waiting, working with seconds, done).
+- **You see at once that a click works.** The step you click gets a dark "Working · 12 s" line in its row, and the row is outlined, besides the bar at the top. When the result comes back, it stays in that step's row as "Just now: …" (green done, amber nothing changed, red not done), so you no longer have to catch an 8-second message.
+- **Links to this page finds the older twin.** Bora Bora: an older published post with the same title ("Rejsen til Bora Bora midt i Polynesien", the July 2026 one) held every "Bora Bora" link on the Polynesia pages, so there were no free words for a new link and the search came back empty. Now the Links step says "Two texts compete" and names the older text, and Propose links to this page first offers every page that links to it: Use these points those links here instead (all links to the old text on that page; the words stay). This needs no Claude call, so it shows in a few seconds. The same check runs on any post with a twin (same title, or same focus keyword).
+- **Links to this page asks Claude less.** Each related page is sent as the paragraphs that touch the subject (place, interest, keyword), at most 3,000 characters, instead of its first 5,000 characters. Faster answers, and the fitting sentence is usually in those paragraphs anyway.
+- Stamps (the "Last run" lines) are saved under a short lock, so steps finishing side by side do not overwrite each other.
+
+### Walked through
+Local WordPress with a copy of the real Polynesia pages from traveltalk.dk (the new and the old Bora Bora post, Oceanien, Polynesien, Moorea, Samoa, Cook Islands, Tahiti and others) and a mocked Claude that takes 6 seconds per answer: Propose links to this page (9 pages found in 3 s), untick one, Use these (8 pages now link to the new post, the unticked one is not proposed again); Prepare all (5 proposals in 6 s instead of about 18 s); Do all twice in a row (the batch ran side by side and its lines are in "What Do all did"); single step clicks (row shows Working, then Just now). Not tested: real Claude answers and the live server's speed with four requests at once.
+
 ## 2.31.5 – 17 Dec 2026
 
 From Safari i Afrika 2027 on traveltalk.dk.
