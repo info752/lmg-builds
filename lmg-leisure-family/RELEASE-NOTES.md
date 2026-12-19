@@ -2,6 +2,41 @@
 
 For editors and G. Newest first.
 
+## 1.5 – 17 Dec 2026
+
+### New
+- **The site's social icons once more, right of the page's main heading (H1)** on every page and post, the front page included. Round icons in the heading's own colour; each turns its brand colour on hover. They open the profile in a new tab.
+  - traveltalk.dk: Facebook, Instagram, X, YouTube, Pinterest. traveltalk.travel: Facebook, Instagram, YouTube. worldsporttalk.com: Facebook, YouTube. winetalk.dk: whatever its footer shows.
+  - On Kadence sites the set is copied from the footer icons, so links and order always match the footer (Customizer → Footer → Social). The old Twitter bird is shown as the X logo.
+  - On a photo hero the icons sit on the heading's line at the right, white with dark symbols. On phones they sit in a small right-aligned row just above the heading.
+
+### What you do differently
+- Nothing. Press Update, then purge LiteSpeed.
+- To switch off on one site: Settings → General → "Social icons beside the page heading" → untick "Show icons".
+
+### Good to know
+- think-smarter.net has no social icons in its footer and no profiles linked anywhere, so nothing shows there until links are added in Settings → General → Profile links (one per line).
+- Tested on live pages of .dk, .travel and WST from the cloud (desktop + phone), and the settings screen in a test WordPress (add links, save, switch off, switch on). winetalk.dk can't be reached from the test machine.
+
+## 1.4 – 17 Dec 2026
+
+### New
+- **Breathing room between pictures and text** on articles and pages, every site. Measured before/after on the live sites:
+  - Top picture → first text on traveltalk.dk: 0 px → 44 px on desktop, 28 px on mobile (every post had the text glued to the picture).
+  - The same spot on traveltalk.travel: 32 → 44 px (desktop), 24 → 28 px (mobile), so both sites look alike.
+  - Pictures with a caption inside the text: 14-26 px → 36 px below, 36 px above.
+  - think-smarter.net: featured picture → article heading 8 px → 44 px (desktop) / 32 px (mobile).
+  - worldsporttalk.com already had 32 px; unchanged.
+- Pictures floated left/right of the text get 20 px below them.
+
+### What you do differently
+- Nothing. Press Update, then purge LiteSpeed.
+
+### Good to know
+- Not on the front page (TT Front Hero has its own layout).
+- winetalk.dk could not be opened from our test machine; it uses the same rules and gets the change too, check one post there.
+- Undo: install 1.3 again.
+
 ## 1.3 – 13 Nov 2026
 
 ### New

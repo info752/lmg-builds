@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -8,7 +8,7 @@
    "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.32.0.zip",
    "sha256": "bfb0783f286ee02f0c2c98c5a3344b9217c9b2942d0ebd541df1c20b4c447f33",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.32.0 (sportscar): Do all and Prepare all run the read-only proposals four at a time instead of one after another; the row you click shows Working with seconds and keeps the result as Just now; Links to this page finds an older twin post (same title or focus keyword) and moves its links here (Bora Bora); smaller Claude prompts for links in. Includes 2.31.5 (Structure never splits a box). 2.31.5 (Safari i Afrika 2027): Structure never cuts a box in two (a moved section stops where a box begins); no step can save a split box; AI answers adds no sentence that repeats the paragraph under the question. 2.31.4 (stress test): every tick is saved at once (links out and in, Tone, keyword, AI answers, Deepen) and survives other steps, Need more and the next post; Use these, Accept and Do all use your ticks; unticked links are not proposed again; steps no longer take turns (AI answers vs Tone, AI answers vs keyword subheading, Structure's second practical part); Do all ends with Tone che",
+   "summary": "2.32.0 (sportscar): Do all and Prepare all run the read-only proposals four at a time instead of one after another; the row you click shows Working with seconds and keeps the result as Just now; Links to this page finds an older twin post (same title or focus keyword) and moves its links here (Bora Bora); smaller Claude prompts for links in. Includes 2.31.5 (Structure never splits a box; no step saves a split box; AI answers adds no repeated sentence). 2.31.4 (stress test): every tick is saved at once (links out and in, Tone, keyword, AI answers, Deepen) and survives other steps, Need more and the next post; Use these, Accept and Do all use your ticks; unticked links are not proposed again; steps no longer take turns (AI answers vs Tone, AI answers vs keyword subheading, Structure's second practical part); Do all ends with Tone checked. 2.31.3 (safari post): Publish always possible on every post (unfinished steps named, 'Publish now anyway?'); a clear Finished box that ends with Publish; author bio = the byline (Gunnar Gad / Redaktionen) lin",
    "built_from": "2.31.5 (lmg-builds PR #94, on live 2.31.4)",
    "sites": [
     "traveltalk.dk",
@@ -20,11 +20,11 @@
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
    "name": "LMG Leisure Family",
-   "version": "1.3",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.3.zip",
-   "sha256": "2c2fcdd61be05d2c00d77888bdc5a55e7a2173ce865edacb29e05db415208b57",
+   "version": "1.5",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.5.zip",
+   "sha256": "c26ed053265e8defa2aeaf22dc13c23bf2903dfd460dac98ce6c477eca6e5fa5",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
-   "summary": "The family block is always last under an article.",
+   "summary": "Social icons right of the page heading on every page (plus 1.4 picture spacing).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -189,12 +189,12 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.10.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.10.1.zip",
-   "sha256": "54dd43331443d599f9cfa27f3b4763ecb98cbcce1a9e00003162cec4c09c1fa8",
+   "version": "3.11.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.11.0.zip",
+   "sha256": "527e582ed88cede05ffc41ad2ff04330c14c453a7e6e7326084d566032306d0c",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "3.10.1: one stagnation alert at a time (no stacked weeks/counts/old Danish ones), week shown as \"week 51, 2026\". 3.10.0: Outreach tab.",
-   "built_from": "leisureintel-3.10.0.zip (= live on all five sites, checked file by file 15 Dec) + class-li-cadence.php fix",
+   "summary": "3.11.0: Movers tab: falling pages with likely cause, search words taking off (work it, Idea bank), two pages one word, site-wide pattern changes vs Google updates, all-sites row, one weekly alert. 3.10.1: one stagnation alert at a time.",
+   "built_from": "leisureintel-3.10.1.zip + includes/class-li-movers.php (new), leisureintel.php (load/boot), class-li-alerts.php (no partner button on movers alerts)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -520,11 +520,11 @@
   },
   "name:LMG Weekly Link Sweep": {
    "name": "LMG Weekly Link Sweep",
-   "version": "1.2.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.2.0.zip",
-   "sha256": "b543dfdf8532665544b7eca468a80bb5e9668eeb7324b3381087aef64054fc89",
+   "version": "1.3.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.3.1.zip",
+   "sha256": "4544f65bc003d5dac41b87186b378637f819ea751c1a9643797af97551d11767",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-weekly-link-sweep/RELEASE-NOTES.md",
-   "summary": "Weekly traffic health check under Tools → Link sweep: indexing, one address (www/no-www via QUIC.cloud), sitemap addresses, tracking held back by LiteSpeed, Consent Mode, double Google tags, server speed, duplicate hubs, broken-link trend, 404s. Includes 1.1.0 (menu links).",
+   "summary": "Links to existing pictures/files no longer count as dead; the link checker ships inside the plugin (all sites get it); \"Check links now\" button. Includes 1.3.0 clickable addresses.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -771,16 +771,17 @@
   },
   "lmg-buildtrip/lmg-buildtrip.php": {
    "name": "LMG BuildTrip",
-   "version": "1.2.4",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.2.4.zip",
-   "sha256": "6d5ac2a7f25fb6100e4cee17d20e33db10904503dcafb9e5b95439cff873b851",
+   "version": "1.3.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.3.0.zip",
+   "sha256": "5a3a5c6c94e093d43090b1759a14794ab0d7241e3371c4ab3f27b2c0e8b1b25d",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-buildtrip/RELEASE-NOTES.md",
-   "summary": "Front-page box fits narrow columns (cards stack, no split words, buttons wrap); choice a reads \"Jeg planlægger selv\" / \"Se hvem der rejser dertil\"; \"dertil\" instead of \"derhen\".",
-   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit b61c02a",
+   "summary": "bookdinrejse.dk links taken out on every page (dead site); money boxes \"Hvem kan tage dig til …?\" near the top + full provider box at the end on safari, dream-island and luxury articles; BuildTrip → Money boxes page with clicks per article.",
+   "built_from": "lmg-buildtrip-1.2.4.zip + money boxes (source in this zip)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
-   ]
+   ],
+   "site_only": "Travel provider finder: runs on the two travel sites only (Gunnar 10 Dec 2026, .dk first)."
   },
   "lmg-trends/lmg-trends.php": {
    "name": "LMG Trends",
@@ -813,12 +814,12 @@
   },
   "lmg-image-credits/lmg-image-credits.php": {
    "name": "LMG Image Credits",
-   "version": "1.2.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.2.0.zip",
-   "sha256": "b24bb894d737c9fce6861060f5bd2c2009d8b68c40510e681db6af55b7cada8a",
+   "version": "1.2.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.2.1.zip",
+   "sha256": "934ebeea8f9962783f8460c7f1c9619700bdc9b7e78c6cbceb608abc8b0103d9",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-image-credits/RELEASE-NOTES.md",
-   "summary": "1.2.0: a picture with no credit starts as 'Foto: Licenseret stockfoto' / 'Photo: Licensed stock photo' (licence: licensed stock, source not known yet), new uploads too; change it when the photographer is known. Admin only: finds pictures without a credit; one-click and bulk credits in the site language (Foto: Licenseret stockfoto / Photo: Licensed stock photo, Foto/Photo: Leisure Media Group). Nothing on the site.",
-   "built_from": "1.1.1 + preset credit and 'stock' licence option",
+   "summary": "1.2.1: every picture without a credit (field or caption) gets the stored preset 'Foto: Licenseret stockfoto' / 'Photo: Licensed stock photo' with licence 'Licensed stock photo', in the background after the update; real credits and chosen licences untouched; Undo the preset in Image check → Settings. Licence label is just 'Licensed stock photo'; Image check never shows an empty '— choose —'. Admin only, nothing on the site.",
+   "built_from": "1.2.0 + class-lmgic-preset.php (bulk preset, undo)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
