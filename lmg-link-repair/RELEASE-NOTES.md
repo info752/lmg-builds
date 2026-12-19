@@ -2,6 +2,16 @@
 
 For G and the editors. Newest first.
 
+## 1.3.3 – 19 Dec 2026
+
+### Fixed
+- **Apply looked like it did nothing.** Apply did change the links, but the list of detours stayed on screen afterwards, so the next Apply found them already fixed and reported "0 links fixed". Apply now takes fixed links off the list. When none are left you see "No detours left" and the Apply button goes away.
+- Links written with single quotes are now counted correctly as already fixed.
+- After Undo, the page tells you to press "Scan again" to list the links that were put back.
+
+### What you do differently
+- Nothing. On traveltalk.dk the 338 detours in the list were already fixed by an earlier Apply (checked on the live pages). After updating, press Apply once and the list clears, or press "Scan again".
+
 ## 1.3.2 – 13 Dec 2026
 
 ### Fixed
