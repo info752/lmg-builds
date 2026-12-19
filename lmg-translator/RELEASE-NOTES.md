@@ -2,6 +2,24 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.32.3 – 19 Dec 2026
+
+From "what is the preventive plan?" after the faults on traveltalk.dk.
+
+- **Structure runs the same content check as the weekly Link sweep list, with fix buttons.** Before publishing, the Structure step lists paragraphs in the wrong language, leftover AI/SEO notes, staff names (Mio) in the title, SEO title, headings and link texts, and broken or empty boxes. Each line has its own button (Remove it, Take "Mio" out, Translate into Danish …), It's fine and Edit, and every fix can be taken back with Regret under Tools → Link sweep. These are To do, so a translation with them is not published.
+- Needs LMG Weekly Link Sweep 1.4.0 on the site. Without it, Structure shows the 2.32.2 lines as before.
+- Includes 2.32.2 (no blank page, steps table width).
+
+## 2.32.2 – 19 Dec 2026
+
+From "the site simply gets blank while doing the first part" and "the margins slim down after a section is worked".
+
+- **No more blank page.** Steps that change the text (add sections, Use these, Approve all and the rest) used to leave the page while the server worked, so the browser showed white for up to a minute. Now the page stays as it is, the step works on the server, and the result opens by itself when it is ready. You can read on, or work in another tab; the step finishes on the server either way.
+- **The steps table keeps its full width.** A long section heading in "Already there under another name?" widened the table, so the buttons on the right and the side column were cut off. The picker now has a fixed width, and the table can never push the page sideways.
+- **Structure says when a Danish text has English in it, or an old draft's working notes.** From "Den store migration" on traveltalk.dk, which had 15 English paragraphs and headings from its 2025 draft and notes like "URL: /migration/", "Parent cluster", "These links strengthen the SEO cluster" and "Schema Markup", all visible to readers. The Structure step now names them ("15 paragraphs or headings are in English, e.g. …", "Working notes are visible to readers: …"). Nothing is changed by the check; boxes are left out of it. No false alarms on the Polynesia test posts.
+- **The green result note sits top right**, over the side column, instead of over the steps table. It still fades after 8 seconds and stays in the step's row as "Just now".
+- Walked through in a test WordPress: Use these 9 (page stayed open 8.7 s, then the result), Approve all, Do all (40 s), a long heading at 1000/1200/1440 px wide (no sideways scroll), all twice.
+
 ## 2.32.1 – 19 Dec 2026
 
 From the five other posts with broken boxes on traveltalk.dk (Golfrejser, Sikreste flyselskaber i verden, Europas mest ikoniske teatre, Golf i Indien NO, Semester i Thailand SV).
