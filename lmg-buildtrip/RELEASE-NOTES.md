@@ -1,5 +1,27 @@
 # LMG BuildTrip – release notes
 
+## 1.6.0 – 19 December 2026
+
+### New
+- **Agency names in posts get a link.** When a post or page names a travel agency without linking it, for example "specialister som Nyhavn Rejser, Kipling Travel, Africa Tours og Profil Rejser", the first mention of each agency gets a link when the page is shown. It goes to the agency's own profile under Rejsebureauer where we have one, and to the Rejsebureauer front page where we don't.
+- The names come from the agency profiles in the Rejsebureauer category (Travel agencies on .travel) and from the travel agencies in BuildTrip. A new profile is picked up by itself.
+- **BuildTrip → Money boxes** has a new list, "Agency names in posts", showing each name and where it links.
+
+### What you do differently
+- Nothing. If you would rather send every name to the Rejsebureauer front page, choose "Always to the travel agencies front page" under Settings at the bottom of BuildTrip → Money boxes.
+
+### Good to know
+- The saved text is not changed. Switch it off under Settings and the links are gone.
+- An agency already linked anywhere on the page (to its profile, its own website or with a link on its name) is left alone. So are names in headings, picture captions, boxes and existing links. A profile page does not link to itself.
+- At most 8 new links per page (you can change this in Settings), and only the first mention of each agency.
+- Capitals must match: "Glamping Rejser" is linked, "glamping rejser" in a sentence is not. "KILROY" counts as Kilroy.
+- Names that are also everyday words are never linked. "Tid til Ro, Local Living, Kingfish" are on that list in Settings, and you can add more.
+- The "(Partner-plads)" note in the safari post is text in the post itself. The plugin leaves it, so remove it in the editor when you want readers not to see it.
+- Tested in a test WordPress: the safari list from post 96029, headings, captions, boxes, an agency already linked, lowercase words, the front-page setting, the cap of links per page, and saving the settings. Not tested on the live site.
+
+### Older content
+Works on all published posts and pages from installation on.
+
 ## 1.5.0 – 18 December 2026
 
 ### New

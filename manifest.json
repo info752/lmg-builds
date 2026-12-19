@@ -771,12 +771,12 @@
   },
   "lmg-buildtrip/lmg-buildtrip.php": {
    "name": "LMG BuildTrip",
-   "version": "1.5.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.5.0.zip",
-   "sha256": "ee3beb244d91919e1c2fcfdef5714282469054607e2306299b374c37b47417d3",
+   "version": "1.6.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.6.0.zip",
+   "sha256": "98e48e6b28aa840d62abfe600ac268313c145fbaf5bcfd8d7344996664e3105f",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-buildtrip/RELEASE-NOTES.md",
-   "summary": "Floating \"Book her\" box that glides to the booking box at the end; optional \"Priser fra\" per provider; provider booking widgets in the end box; plus 1.4.0 booking box on provider pages with counted clicks.",
-   "built_from": "lmg-buildtrip-1.4.0 + floating box, prices, widgets (source in this zip)",
+   "summary": "Agency names in posts get a link: first unlinked mention goes to the agency profile under Rejsebureauer, else the Rejsebureauer front page; plus 1.5.0 floating box and 1.4.0 booking box.",
+   "built_from": "lmg-buildtrip-1.5.0 + agency name links (source in this zip)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
