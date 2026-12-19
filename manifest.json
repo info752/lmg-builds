@@ -520,11 +520,11 @@
   },
   "name:LMG Weekly Link Sweep": {
    "name": "LMG Weekly Link Sweep",
-   "version": "1.3.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.3.1.zip",
-   "sha256": "4544f65bc003d5dac41b87186b378637f819ea751c1a9643797af97551d11767",
+   "version": "1.4.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.4.0.zip",
+   "sha256": "22d755d2a315086b7db56e8a4f3aabcc1bad6ac15228c41ee9395e7bbc007666",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-weekly-link-sweep/RELEASE-NOTES.md",
-   "summary": "Links to existing pictures/files no longer count as dead; the link checker ships inside the plugin (all sites get it); \"Check links now\" button. Includes 1.3.0 clickable addresses.",
+   "summary": "Weekly Content check: wrong-language paragraphs, leftover AI/SEO notes, staff names in titles and link texts, broken boxes and dead links, each with a fix button, a kept copy and Regret. Includes 1.3.1.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

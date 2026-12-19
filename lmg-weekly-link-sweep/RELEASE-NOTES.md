@@ -1,5 +1,33 @@
 # LMG Weekly Link Sweep – release notes
 
+## 1.4.0 – 19 December 2026
+
+### New
+- **Content check**, at the top of Tools → Link sweep. Once a week (and with "Check content now") it reads every published text and lists what readers should never see:
+  - **Wrong language**: a paragraph, heading, list line or SEO description that is not in the page's language (English left in Danish "Den store migration"). Translations are checked against their own language.
+  - **Leftover AI/SEO notes**: "URL: /migration/", "Parent cluster:", "These links strengthen the SEO cluster", "Schema Markup", "Meta description: …", a lone "2" and the like.
+  - **Staff names** in titles, SEO titles, headings and link texts ("Mio" in a Læs også link). The names are set under "Names that must never be shown to readers" (Mio to start with).
+  - **Broken boxes**: a questions, facts or "who takes you there" box that lost its start or end, or is empty.
+  - **Dead links**, from the weekly link report, with a button to Link repair.
+- **A fix button on every line**, showing what it will do: Remove it, Remove those lines, Take "Mio" out (with the new wording shown), Change the link text, Remove the stray marker, Translate into Danish (done by the Generator). "Fix all" for notes, names and boxes. "It's fine" hides a line for good while the text stays the same.
+- **Regret** under "Fixed lately" takes a fix back. Every fix keeps a copy of the field as it was, and WordPress keeps a revision.
+- A red line on the Dashboard and Plugins screens while broken boxes, notes or staff names are listed.
+- The same check shows in the Generator's Structure step (Generator 2.32.3), so it is caught before a text is published.
+
+### What you do differently
+- After updating, press "Check content now" once. Then fix from the top: red lines first.
+- Wrong-language lines are fixed one by one, because each is translated. Where the English text only repeats a Danish paragraph already there, use Edit and delete it instead.
+
+### Good to know
+- It reads the database only, with no page requests, so it cannot slow the sites.
+- Nothing is ever changed by the weekly run. Only a button you press changes text, and only the piece shown.
+- Pages built with Elementor are listed but fixed in Elementor.
+- Danish, Norwegian and Swedish look alike, so a Danish paragraph in a Norwegian translation is only caught when it is clearly Danish.
+- Tested in a local WordPress with a copy of the "Den store migration" faults, a Mio title and link, a broken and an empty box, a Gutenberg note block and a clean classic text (no false alarms): every button pressed twice, the screen reopened, Regret pressed twice. Not yet run on the live sites.
+
+### Older content
+- The first check lists everything already on the site, old posts included.
+
 ## 1.3.1 – 18 December 2026
 
 ### New
