@@ -2,6 +2,15 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.32.1 – 19 Dec 2026
+
+From the five other posts with broken boxes on traveltalk.dk (Golfrejser, Sikreste flyselskaber i verden, Europas mest ikoniske teatre, Golf i Indien NO, Semester i Thailand SV).
+
+- **"Who takes you there" is never put into a text whose boxes are already broken.** It used to add a second box start inside the broken one, which made it worse.
+- **A translation pass that loses a box start or end is not saved** over a translation whose boxes are whole. It says so; translate again.
+- **Market fixes on translations cannot split a box either.**
+- **The Structure box says when a box is broken** ("A box … has lost its start or end"), so it is seen before readers see it.
+
 ## 2.32.0 – 19 Dec 2026
 
 From "it has to work like a sportscar" (a post takes about 15 minutes) and the new Bora Bora post on traveltalk.dk.
