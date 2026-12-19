@@ -189,12 +189,12 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.11.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.11.0.zip",
-   "sha256": "527e582ed88cede05ffc41ad2ff04330c14c453a7e6e7326084d566032306d0c",
+   "version": "3.12.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.12.0.zip",
+   "sha256": "82d360ce5c5ca4f48760f848c44e67f4c515d9c3981f613b53d75a08493d11dc",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "3.11.0: Movers tab: falling pages with likely cause, search words taking off (work it, Idea bank), two pages one word, site-wide pattern changes vs Google updates, all-sites row, one weekly alert. 3.10.1: one stagnation alert at a time.",
-   "built_from": "leisureintel-3.10.1.zip + includes/class-li-movers.php (new), leisureintel.php (load/boot), class-li-alerts.php (no partner button on movers alerts)",
+   "summary": "3.12.0: all LMG plugins grouped under four menus (LMG Health, LMG Content, LMG Business, LMG Insight) with an overview per group and an SEO page in Insight; only the menu changes, old places hidden, Menu grouping screen to move plugins or switch off. 3.11.0: Movers tab.",
+   "built_from": "leisureintel-3.11.0.zip + includes/class-li-hubs.php (new), leisureintel.php (load/boot)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

@@ -1,5 +1,22 @@
 # LeisureIntel – release notes
 
+## 3.12.0 – 19 Dec 2026
+
+**New: all LMG plugins grouped under four menus**
+- The left menu now has **LMG Health** (speed, errors, redirects, consent), **LMG Content** (Generator, pictures, menus, languages, front hero), **LMG Business** (Faktabokse, BuildTrip, Fly There, offers, Match, newsletter, social, Aianna) and **LMG Insight** (LeisureIntel and its tools).
+- Each group opens on an **Overview**: one card per plugin with its version, a line on what it does and links to all its screens, then the plugins that only run in the background, then any that are switched off.
+- **LMG Insight → SEO**: every SEO tool on the site in one place (Movers, Outreach, backlinks, positions, language redirects, Link Repair, Link Sweep, Edition check, Rank Math Keywords, Rank Math).
+- Only the menu changes. Every plugin keeps its own screens, settings, links and bookmarks. The old menu entries are hidden, not removed.
+- LMG Updater stays where it was (Tools → LMG Updates) so it can always roll back an update; it is also listed under LMG Health.
+- A new LMG plugin turns up by itself: listed by name, or under "Not sorted yet" in Insight.
+
+**What you do differently**
+- Find a plugin under its group in the left menu. **LMG Insight → Menu grouping**: move any plugin to another group, show the old menu places too, or switch the grouping off (the old menu comes back at once).
+
+**Good to know**
+- Admin only; nothing changes for readers or Google.
+- Built from 3.11.0 + includes/class-li-hubs.php (new) and leisureintel.php (load/boot). Tested in a local WordPress 6.9.4 with 31 LMG plugins: all 74 screens open from the cards, the right group lights up on every screen, settings saved twice, grouping off/on and moving a plugin walked through.
+
 ## 3.11.0 – 17 Dec 2026
 
 **New: LeisureIntel → Movers** (what is moving in Google, and what to do about it)
