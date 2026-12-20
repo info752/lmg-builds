@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -870,6 +870,22 @@
     "traveltalk.dk"
    ],
    "site_only": "redirects traveltalk.dk's own old language addresses; no other site has them"
+  },
+  "name:LMG Relate badge cache": {
+   "name": "LMG Relate badge cache",
+   "version": "1.1.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-relate-badge-cache/lmg-relate-badge-cache-1.1.0.zip",
+   "sha256": "fb927be2566bc0643997692c5deb4e3175f8940a9a0e01adea8633905279c1e8",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-relate-badge-cache/RELEASE-NOTES.md",
+   "summary": "1.1.0: admin pages never wait for leisuretalk.net. The LeisureRelate menu number is shown from the last answer at once and refreshed in the background (was: one page in every 10 minutes waited 0.5-0.9 s).",
+   "built_from": "live 1.0.0 from traveltalk.dk (single file), rewritten",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
   }
  }
 }
