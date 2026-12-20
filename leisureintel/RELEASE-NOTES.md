@@ -1,5 +1,14 @@
 # LeisureIntel – release notes
 
+## 3.12.1 – 20 Dec 2026
+
+From "plugins should not add substantial load times in admin".
+
+- **No more once-a-day freeze in wp-admin.** The publishing-rhythm check asked the five sites for their post counts (about 20 calls, one after another, up to 15 s each) on the first admin page someone opened each day. On traveltalk.travel that page took 16 seconds. The check now runs in the background twice a day, and admin pages never wait for it.
+- The stagnation alert works as before. It is now raised from the background run.
+- **Publishing rhythm** (LMG Insight) shows the stored numbers. If there are none yet, it says they are being collected, and **Update now** fetches them on the spot.
+- Each call now gives up after 8 seconds instead of 15.
+
 ## 3.12.0 – 19 Dec 2026
 
 **New: all LMG plugins grouped under four menus**

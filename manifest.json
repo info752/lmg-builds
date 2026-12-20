@@ -189,12 +189,12 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.12.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.12.0.zip",
-   "sha256": "82d360ce5c5ca4f48760f848c44e67f4c515d9c3981f613b53d75a08493d11dc",
+   "version": "3.12.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.12.1.zip",
+   "sha256": "10820a8822386a3387445b46f71a9003ce8f23cf8a6d57133c19574879443c41",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "3.12.0: all LMG plugins grouped under four menus (LMG Health, LMG Content, LMG Business, LMG Insight) with an overview per group and an SEO page in Insight; only the menu changes, old places hidden, Menu grouping screen to move plugins or switch off. 3.11.0: Movers tab.",
-   "built_from": "leisureintel-3.11.0.zip + includes/class-li-hubs.php (new), leisureintel.php (load/boot)",
+   "summary": "3.12.1: admin pages no longer freeze once a day. The publishing-rhythm check (about 20 calls to the sister sites, measured 16 s on .travel) runs in the background twice a day instead of on the first admin page; the Publishing rhythm screen shows the stored numbers. 3.12.0: all LMG plugins grouped under four menus (LMG Health, LMG Content, LMG Business, LMG Insight) with an overview per group and an SEO page in Insight; only the menu changes, old places hidden, Menu grouping screen to move plugins or switch off. 3.11.0: Movers tab.",
+   "built_from": "leisureintel-3.12.0.zip + includes/class-li-cadence.php (cron instead of admin_init), leisureintel.php (version)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
