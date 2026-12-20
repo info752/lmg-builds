@@ -2,6 +2,18 @@
 
 For G and the editors. Newest first.
 
+## 1.4.0 – 20 Dec 2026
+
+### New
+- **"Go back" after an update.** The "Alle opdateringer er installeret" screen keeps its links (Plugins page, WordPress Updates page, front page) and now ends with a blue **← Go back to …** button. It leads to the admin page you were working on before the update, for example "Go back to Link repair". Nothing happens by itself; you press it.
+
+### What you do differently
+- Nothing. Update LMG Updater on each site. The button shows from the next update after that, once you have opened an ordinary admin page.
+
+### Good to know
+- The Updates, Plugins, plugin-install and admin-post screens are never counted as "the page you were on".
+- Tested outside WordPress (the page is remembered and the button comes last in the row). Not yet tested inside WordPress itself.
+
 ## 1.3.0 – 15 Dec 2026
 
 ### Fixed
