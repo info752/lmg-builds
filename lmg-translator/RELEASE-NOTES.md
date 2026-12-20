@@ -2,6 +2,45 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.32.4 – 20 Dec 2026
+
+From "plugins should not add substantial load times in admin" and "it feels nice and right to work in admin".
+
+- **The edit screen opens fast again.** On traveltalk.dk, opening a post took 18 seconds. The Pictures step checked up to 100 recent pictures one by one, and for each one it read the full text of every post on the site to see if the picture was already used (about 25 slow searches of 0.5–0.8 s each, on every page open). Without that, the same page opens in about 1.5 s.
+- Now a list of the pictures used in texts is built once in the background (about a minute after the first page open) and kept for 12 hours. Saving a post adds its pictures to the list straight away. Each check is now a quick lookup.
+- While the list is being built, the Pictures step says "New pictures are being checked in the background" and **Place pictures** still works (it builds the list itself when pressed).
+- A picture taken out of a text counts as used until the next rebuild (at most 12 hours), so it is never placed twice.
+- **The English match on .travel** (the "Same subject and scope on .travel?" box on .dk originals) is kept for 1 hour instead of being asked on every page open (0.7 s each time). When .travel refuses the call, the message is kept for 15 minutes.
+- Includes 2.32.3 (content check in Structure).
+- Measured on the server with the admin-load profiler (tools/admin-load on the Mac). Before: post.php on .dk 18.1 s median over 8 opens; the same screen with this step removed: 1.5 s.
+
+## 2.32.3 – 19 Dec 2026
+
+From "what is the preventive plan?" after the faults on traveltalk.dk.
+
+- **Structure runs the same content check as the weekly Link sweep list, with fix buttons.** Before publishing, the Structure step lists paragraphs in the wrong language, leftover AI/SEO notes, staff names (Mio) in the title, SEO title, headings and link texts, and broken or empty boxes. Each line has its own button (Remove it, Take "Mio" out, Translate into Danish …), It's fine and Edit, and every fix can be taken back with Regret under Tools → Link sweep. These are To do, so a translation with them is not published.
+- Needs LMG Weekly Link Sweep 1.4.0 on the site. Without it, Structure shows the 2.32.2 lines as before.
+- Includes 2.32.2 (no blank page, steps table width).
+
+## 2.32.2 – 19 Dec 2026
+
+From "the site simply gets blank while doing the first part" and "the margins slim down after a section is worked".
+
+- **No more blank page.** Steps that change the text (add sections, Use these, Approve all and the rest) used to leave the page while the server worked, so the browser showed white for up to a minute. Now the page stays as it is, the step works on the server, and the result opens by itself when it is ready. You can read on, or work in another tab; the step finishes on the server either way.
+- **The steps table keeps its full width.** A long section heading in "Already there under another name?" widened the table, so the buttons on the right and the side column were cut off. The picker now has a fixed width, and the table can never push the page sideways.
+- **Structure says when a Danish text has English in it, or an old draft's working notes.** From "Den store migration" on traveltalk.dk, which had 15 English paragraphs and headings from its 2025 draft and notes like "URL: /migration/", "Parent cluster", "These links strengthen the SEO cluster" and "Schema Markup", all visible to readers. The Structure step now names them ("15 paragraphs or headings are in English, e.g. …", "Working notes are visible to readers: …"). Nothing is changed by the check; boxes are left out of it. No false alarms on the Polynesia test posts.
+- **The green result note sits top right**, over the side column, instead of over the steps table. It still fades after 8 seconds and stays in the step's row as "Just now".
+- Walked through in a test WordPress: Use these 9 (page stayed open 8.7 s, then the result), Approve all, Do all (40 s), a long heading at 1000/1200/1440 px wide (no sideways scroll), all twice.
+
+## 2.32.1 – 19 Dec 2026
+
+From the five other posts with broken boxes on traveltalk.dk (Golfrejser, Sikreste flyselskaber i verden, Europas mest ikoniske teatre, Golf i Indien NO, Semester i Thailand SV).
+
+- **"Who takes you there" is never put into a text whose boxes are already broken.** It used to add a second box start inside the broken one, which made it worse.
+- **A translation pass that loses a box start or end is not saved** over a translation whose boxes are whole. It says so; translate again.
+- **Market fixes on translations cannot split a box either.**
+- **The Structure box says when a box is broken** ("A box … has lost its start or end"), so it is seen before readers see it.
+
 ## 2.32.0 – 19 Dec 2026
 
 From "it has to work like a sportscar" (a post takes about 15 minutes) and the new Bora Bora post on traveltalk.dk.

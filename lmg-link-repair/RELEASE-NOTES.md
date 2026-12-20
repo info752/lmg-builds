@@ -2,6 +2,17 @@
 
 For G and the editors. Newest first.
 
+## 1.3.3 – 20 Dec 2026
+
+### Fixed
+- **Apply no longer looks like it did nothing.** After Apply, the same detours stayed in the list, so pressing Apply again said "0 links fixed, 338 already fixed" and it was impossible to tell whether anything had happened. Now every detour Apply has dealt with is removed from the list as soon as it finishes. The notice says how many were fixed now, how many were already fixed by an earlier run, and how many were no longer in the post text. When nothing is left it says "No detours left" and the Apply button disappears.
+
+### What you do differently
+- After updating, press **Scan again** once. The list then shows only what is really left.
+
+### Good to know
+- The "338 already fixed" result on traveltalk.dk on 20 Dec means the links were fixed by an earlier Apply press. Those posts already point straight at the right page.
+
 ## 1.3.2 – 13 Dec 2026
 
 ### Fixed

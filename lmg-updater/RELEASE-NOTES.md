@@ -2,17 +2,32 @@
 
 For G and the editors. Newest first.
 
-## 1.4.0 – 17 Dec 2026
+## 1.4.1 – 20 Dec 2026
 
 ### New
-- **"← Back to where you were" after updates, on every site.** The Updater remembers the last page you worked on (an admin screen such as a post you were editing, or a page on the site itself). On the update screens (Dashboard → Updates, Plugins, Add Plugins, Tools → LMG Updates) a blue **Back to where you were** button names that page, and the admin bar has the same link. When WordPress reports an update done, the first link under it is the same Back link.
+- **"← Go back to …" on the update screens themselves.** Dashboard → Updates, Plugins, Add Plugins and Tools → LMG Updates now show the blue Go back button at the top, and the admin bar has "← Back: …". So it also works when you press "Update now" on the Plugins page, where WordPress shows no update-done screen.
+- **Pages on the site count too.** If you were reading a page on the site (admin bar showing) and then went to update, Go back takes you to that page.
+
+### Fixed
+- The remembered page is kept 12 hours, then forgotten. "Add New" and links that do something (trash, activate, links with a security code) are never remembered, so Go back never repeats an action.
 
 ### What you do differently
-- Nothing. Update LMG Updater on each site, then work as usual: check or update a plugin, press Back.
+- Nothing. Update LMG Updater on each site.
 
 ### Good to know
-- Per user, kept for 12 hours. Update screens, "Add New" and one-off actions (trash, activate, links with a security code) are never remembered, so Back never repeats an action.
-- Tested in a local WordPress: post edit → Plugins → Back, front page → Updates → Back (admin bar), Settings → LMG Updates → Updates → Plugins → Back (lands on Settings), a real plugin update → "Back to where you were" on the done screen → back in the post.
+- Tested in a local WordPress: post edit → Plugins → Go back, front page → Updates → admin-bar Back, Settings → LMG Updates → Updates → Plugins → Go back (lands on Settings), a real plugin update → blue Go back button on the done screen → back in the post.
+
+## 1.4.0 – 20 Dec 2026
+
+### New
+- **"Go back" after an update.** The "Alle opdateringer er installeret" screen keeps its links (Plugins page, WordPress Updates page, front page) and now ends with a blue **← Go back to …** button. It leads to the admin page you were working on before the update, for example "Go back to Link repair". Nothing happens by itself; you press it.
+
+### What you do differently
+- Nothing. Update LMG Updater on each site. The button shows from the next update after that, once you have opened an ordinary admin page.
+
+### Good to know
+- The Updates, Plugins, plugin-install and admin-post screens are never counted as "the page you were on".
+- Tested outside WordPress (the page is remembered and the button comes last in the row). Not yet tested inside WordPress itself.
 
 ## 1.3.0 – 15 Dec 2026
 
