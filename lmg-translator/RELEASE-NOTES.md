@@ -2,6 +2,10 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.2 – 21 Dec 2026
+- Do all now also does **links in** (Gunnar: "G promises it now, but does not deliver"): it proposes which older posts should link to this one and puts the links into those posts, with Regret. Before, Do all only did links out, so new posts stayed without links in. Test: links to the post went from 1 to 9 in one Do all.
+- Includes 2.34.1.
+
 ## 2.34.1 – 21 Dec 2026
 - Goal → Supporting post: the pillar list also offers the site's country and region pages (pages in the page tree), with a search box. The page you pick is marked as pillar when you save. Before, a site with no page marked as pillar offered nothing to pick.
 - "News: kept as written" only when the text is mainly news: its Rank Math primary category is a news category, or all its categories are, or (no primary set) it is under 1,000 words. A long guide that also sits in a news category is treated as an article. The row now says why a step is skipped (news category, or "Translate as written" ticked).
