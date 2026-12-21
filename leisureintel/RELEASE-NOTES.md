@@ -1,5 +1,54 @@
 # LeisureIntel – release notes
 
+## 3.14.0 – 21 Dec 2026
+
+From "make sure Intel lives up to its name, updated relevant travel intel … perhaps just dates, not older than, or state this is from 2018". Case: Intel called Boracay and the Shangri-La there "mass-market, no experiential luxury", which describes the island before its 2018 clean-up.
+
+**Why it happened**
+- Intel's verdicts on places come from the AI model's own memory. No prompt gave it today's date or asked how old a fact is, so an old reputation could come out as today's truth.
+
+**New: fresh facts (a light touch, nothing else changes)**
+- **Date rule in every Intel prompt.** The model is told today's date, that places change (clean-ups, visitor caps, renovations, rebrands, closures), and to judge each place by the latest situation. A fact it can only date to 3 or more years back gets its year in the text, e.g. "(pr. 2018)" / "(as of 2018)" in the output language.
+- **Orange badge.** On Intel's screens such a marker gets "8 years old — check" next to it, so you see at a glance what to double-check before using it in a pitch.
+- **Quick web check on one-off verdicts.** Opportunity analysis, partner suggestions and partner fit may run up to 2 web searches to confirm a place's current state before answering. Only when something time-sensitive is involved, never in the weekly runs. On by default; Settings → "Fresh facts" turns it off and sets a monthly cap (default 150 searches, about $1.50). Over the cap, or if a search fails, Intel answers as before.
+- **Article writer.** Writes places as they are now; an uncertain older fact is given with its year in the sentence ("since 2018 …") or left out. No markers in article text.
+
+**What you do differently**
+- Nothing. Update under Dashboard → Updates (or the night run).
+
+**Good to know**
+- Cost: the date rule adds about 120 words to each prompt (a fraction of a cent). Web searches cost $10 per 1,000; the month's count and cost are shown under Settings.
+- Built from 3.13.0 (PR #122); files changed: includes/class-li-freshness.php (new), class-li-claude.php, class-li-writer.php, class-li-admin.php (one settings row), leisureintel.php. Tested outside the live sites: the answer with and without a search, a failed search (falls back), switched off, over the cap, and the badge on loaded and later-loaded results. Not yet run against the live AI.
+
+## 3.13.0 – 21 Dec 2026
+
+From "a results management function for Intel: what works on social media and in the newsletter, what does not, then a schedule based on insight".
+
+**New: LMG Insight → Results: social & mail**
+- **Overview**: what works and what does not, across Facebook, Instagram, YouTube, X and the newsletter. Every post is compared with the usual result on its own platform (1.0× = a normal post there), grouped by format (video, reel, photo…), topic, day, time of day, text length and link. Each line shows how many posts it is based on, plus site visits and conversions per post.
+- **Changes and sign-outs**: shifting behaviour (last 4 weeks against the 12 before, 30% or more), mails that lost unusually many readers, and newsletter topics that cost readers.
+- **Schedule**: per platform and for the newsletter, how often, which days, which time, which topics and formats, with how sure it is (number of posts). Rebuilt every Monday, so it follows the readers.
+- **Social posts**: every group in a table, the 10 best and 10 weakest posts with links.
+- **Newsletter**: Brevo lists (subscribers, unsubscribed), sign-ups on this site and the pages they happen on, every mail with open rate, click rate, clicks to providers and unsubscribes (warnings in red), and groups by topic, day, time, subject length and time since the last mail.
+- **Visits & conversions**: GA4 visits from each social platform and from the newsletter, engagement, and conversion actions (clicks to other sites, sign-ups, leads), against the 12 weeks before.
+- One alert at a time in the LeisureIntel panel when a mail loses many readers or behaviour shifts.
+
+**What it reads (nothing new is tracked on the site)**
+- Facebook Page posts and the linked Instagram account: the Page token LeisureSocial already holds. Reach needs the token to have `read_insights`; without it posts are compared on reactions, comments and shares, and the Overview says so.
+- YouTube: public numbers, needs a free YouTube Data API key (Settings).
+- X: the numbers LeisureSocial's post queue fetches (2.1.0, not installed yet), no extra X calls.
+- Newsletter: Brevo campaigns and lists with the key LMG Brevo Bridge already uses (`lmg_brevo_api_key`). Mails are judged on clicks, because Apple Mail opens every mail by itself.
+- Visits and conversions: GA4 with the key LeisureIntel already uses. Site Kit and Rank Math are not touched or duplicated.
+- Sign-ups: LMG Newsletter Popup's table where it exists, otherwise LMG Brevo Bridge's sign-up log.
+
+**What you do differently**
+- Open **LMG Insight → Results: social & mail** and press **Update now** once. After that it updates every Monday morning.
+- Optional, under its **Settings** tab: a YouTube API key, extra Facebook Pages, which GA4 events count as conversions.
+
+**Good to know**
+- Reads only; never posts or mails. Admin only: nothing changes for readers. No calls to other services while admin pages load (weekly cron, or the button).
+- Built from 3.12.1 + includes/class-li-results.php (new), leisureintel.php (load/boot), class-li-alerts.php (no "Find partners" on this alert). Tested in a local WordPress with simulated Facebook, Instagram, YouTube, Brevo and GA4 answers (every tab, Update now, Settings saved, missing token, wrong Brevo key, token without insights). Not yet run against the live accounts.
+
 ## 3.12.1 – 20 Dec 2026
 
 From "plugins should not add substantial load times in admin".

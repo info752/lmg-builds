@@ -191,12 +191,12 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.12.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.12.1.zip",
-   "sha256": "10820a8822386a3387445b46f71a9003ce8f23cf8a6d57133c19574879443c41",
+   "version": "3.14.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.14.0.zip",
+   "sha256": "bbd234ed9edf8e3a730b4ca0326e692b7d7d4766a3e1a987d1f66ab2f396a540",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "3.12.1: admin pages no longer freeze once a day. The publishing-rhythm check (about 20 calls to the sister sites, measured 16 s on .travel) runs in the background twice a day instead of on the first admin page; the Publishing rhythm screen shows the stored numbers. 3.12.0: all LMG plugins grouped under four menus (LMG Health, LMG Content, LMG Business, LMG Insight) with an overview per group and an SEO page in Insight; only the menu changes, old places hidden, Menu grouping screen to move plugins or switch off. 3.11.0: Movers tab.",
-   "built_from": "leisureintel-3.12.0.zip + includes/class-li-cadence.php (cron instead of admin_init), leisureintel.php (version)",
+   "summary": "3.14.0: fresh facts. Every Intel prompt gets today's date and judges places by their latest situation; facts 3+ years old are marked \"(as of YYYY)\" with an orange \"N years old \u2014 check\" badge; Opportunity and partner verdicts may confirm a place with up to 2 web searches (monthly cap, Settings \u2192 Fresh facts). 3.13.0: new LMG Insight \u2192 Results: social & mail (what works on Facebook, Instagram, YouTube, X and the newsletter, schedule per platform, GA4 visits and conversions; weekly cron). 3.12.1: admin pages no longer freeze once a day. The publishing-rhythm check (about 20 calls to the sister sites, measured 16 s on .travel) runs in the background twice a day instead of on the first admin page; the Publishing rhythm screen shows the stored numbers. 3.12.0: all LMG plugins grouped under four menus (LMG Health, LMG Content, LMG Business, LMG Insight) with an overview per group and an SEO page in Insight; only the menu changes, old places hidden, Menu grouping screen to move plugins or switch off. 3.11.0: Movers tab.",
+   "built_from": "leisureintel-3.13.0.zip (PR #122) + includes/class-li-freshness.php (new), class-li-claude.php (date rule, fresh check), class-li-writer.php (date rule), class-li-admin.php (settings row), leisureintel.php (load/boot/version)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
