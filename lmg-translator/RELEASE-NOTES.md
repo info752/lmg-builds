@@ -2,6 +2,32 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.0 – 21 Dec 2026
+Pro-style steps box (Gunnar: "same type of click option in same kind of boxes … same placement, something you learn to expect"). Includes 2.33.0 (Newsletters) and 2.32.5 (Needs Claude).
+- Every step row looks the same: number, name, a status pill (Done, Your decision, To do, Not needed, Edit by hand, Needs Claude), a one-line result (click it for the details), and the action column on the right.
+- The action column always holds one main button, the same width in every row: filled blue = waits for you (Review), blue outline = you can start it, grey = done (check again). Everything else, Regret included, sits under **More**. When the step last ran is shown under the buttons.
+- Every proposal ends in the same decision panel: Reject on the left, Accept on the right, "Nothing changes until you accept" in between.
+- One card on top: Next step with its own button, Do all next to it, More (Prepare all, Accept all waiting, routes), and a progress bar.
+- Figure boxes say what they measure: Average position (last 90 days, all search words). Rank Math's post view shows about 30 days and the best single search word, so its numbers differ; Generator's match the Search Console data.
+- Everything works in place: no page changes, no pop-up for "nothing to prepare". Links that leave the editor open in a new tab, marked ↗.
+- The panels under the steps (English version, Language versions …) are cards in the same style.
+
+## 2.33.0 – 21 Dec 2026
+
+From "newsletters super + we use generator + for btb".
+
+- **New: Generator → Newsletters.** One screen for two newsletters: **Readers** (the site's own newsletter, to the Brevo list the sign-up popup fills) and **Trade (B2B)**, the *Traveltalk Partner Brief* for tourist offices, agencies, airlines and hotels.
+- **Generator writes the issue.** Tick the articles (the most read of the last 14 days, with a picture, are ticked for you; 31 days for the Partner Brief), press *Write the issue with Generator*: three subject lines, a preview line, an opening, one short line per article and one real find from the articles (Readers) or a "Work with us" note (Trade). Same voice and "no stating the obvious" rules as the articles; facts only from the articles; no numbers in the Partner Brief except the ones you type in "Numbers we stand behind".
+- **Everything can be changed**: subject, every line, order, drop or add articles, *Rewrite with Generator*. A live preview of the email sits beside it.
+- **Brevo in four steps, never by itself:** *Put in Brevo as draft* → *Send me a test* → tick **Approved** → *Send now* or *Schedule*. Without the Approved tick nothing is sent. Changing a scheduled issue takes it off the schedule in Brevo too, so it is approved again. After sending, *Fetch numbers from Brevo* shows delivered, opened, clicked and unsubscribed.
+- **Lists are picked by name** from Brevo (Newsletters → Settings), never by number alone; a list cannot be both a reader list and a trade list. Sender info@leisuretalk.net, replies to hello@leisuretalk.net (both can be changed).
+- **Brevo key:** uses the key the Brevo Bridge already holds on the site; a different key can be pasted in Settings.
+- **Partner Brief sign-ups:** "Someone said yes" adds a contact who answered your personal email; ready PS lines (English and Danish) for those emails; optional public form with the shortcode `[lmg_trade_newsletter]` (bot guard as the popup).
+- A Danish site can send the Partner Brief in English: article titles are given in English with a small "In Danish" tag.
+- Pictures in WebP are flagged (Outlook on Windows does not show them).
+- Part "Newsletters" under Generator → Parts can switch it all off. Admin code runs only on its own screen.
+- Walked through in a test WordPress with Claude and Brevo answered locally: write, edit, save, Brevo draft (twice), test, send without and with approval, schedule, edit after scheduling, remove, numbers (twice), add a trade contact (Brevo account without a COMPANY field), public form (bot and human). Not tested against the real Brevo account: do one test send per site first.
+
 ## 2.32.4 – 20 Dec 2026
 
 From "plugins should not add substantial load times in admin" and "it feels nice and right to work in admin".
