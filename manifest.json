@@ -730,11 +730,11 @@
   },
   "lmg-link-repair/lmg-link-repair.php": {
    "name": "LMG Link Repair",
-   "version": "1.3.3",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-link-repair/lmg-link-repair-1.3.3.zip",
-   "sha256": "b717a5e7dc5784c6b02f04cdc88a557711c7faf4000ca35461f9263f297e13fa",
+   "version": "1.4.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-link-repair/lmg-link-repair-1.4.0.zip",
+   "sha256": "262ae043f7789c72345512676b94d9ef4a2d037f1afc1155799b7a11456a9c6e",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-link-repair/RELEASE-NOTES.md",
-   "summary": "Apply now clears fixed detours from the list and says plainly what happened (1.3.3); safe Undo (1.3.2); live dead-link check (1.3.1).",
+   "summary": "Apply all sure suggestions fixes every dead link in one click, loose matches held back, Undo removes forwards too (1.4.0); clears fixed detours (1.3.3).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
