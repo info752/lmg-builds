@@ -2,6 +2,12 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.5
+
+- Structure: after Put the text in blocks the step no longer stays To do (pictures, groups and boxes that stay classic on purpose no longer count). The button is now called "Put the text in blocks".
+- Status words back: ✓ Optimized (done), ✓ OK (not needed), Can improve (to do).
+- "Where you are": one line of coloured chips in the top card, one per step; a click jumps to the step.
+
 ## 2.34.4
 
 - Posts and Pages lists: a "Translations (N: M published)" link next to All / Published / Drafts opens the translations list.
