@@ -773,7 +773,7 @@
    "name": "LMG BuildTrip",
    "version": "1.7.0",
    "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.7.0.zip",
-   "sha256": "a31a3bcad32cd2c5538a69ef922dbefc32fc08e26e967ed70e0f2951026d52bc",
+   "sha256": "5c6efad8edafc049f74e5632d2dda337fd2bf58c06dcecc33ce5d90a4a95cc8a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-buildtrip/RELEASE-NOTES.md",
    "summary": "Byg din rejse: \"kommer januar 2027\" on unmapped transport, \"Vis mig vejledende prisforslag\" with dated guide prices per provider and destination, plan link to share, \"Få planen på mail\" with destination watch (email-confirmed, weekly news + reminder before travel, off until switched on), BuildTrip → Requests.",
    "built_from": "lmg-buildtrip-1.6.0 + guide prices, send/share plan, destination watch (source in this zip)",
