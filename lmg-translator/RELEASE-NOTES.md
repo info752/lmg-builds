@@ -2,6 +2,11 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.4
+
+- Posts and Pages lists: a "Translations (N: M published)" link next to All / Published / Drafts opens the translations list.
+- Translations column: a post brought over from .dk now also shows the translations filed under its .dk original (traveltalk.travel: 308 of 390 translations are filed that way).
+
 ## 2.34.3
 
 - Links in: the linked words must name the target's own place or subject, or be neutral words ("the Mediterranean coast"). A phrase naming another place ("Lefkada" → Costa Brava) is refused, and one-word phrases too. Found on vacation-talk.com, Costa Brava, 21 Dec 2026.
