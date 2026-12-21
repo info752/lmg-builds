@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -189,12 +189,12 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.12.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.12.1.zip",
-   "sha256": "10820a8822386a3387445b46f71a9003ce8f23cf8a6d57133c19574879443c41",
+   "version": "3.13.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.13.0.zip",
+   "sha256": "52808e27fc88440776080a09d4480ac62c4ec7f80941a2219aef8a99eaa5f289",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "3.12.1: admin pages no longer freeze once a day. The publishing-rhythm check (about 20 calls to the sister sites, measured 16 s on .travel) runs in the background twice a day instead of on the first admin page; the Publishing rhythm screen shows the stored numbers. 3.12.0: all LMG plugins grouped under four menus (LMG Health, LMG Content, LMG Business, LMG Insight) with an overview per group and an SEO page in Insight; only the menu changes, old places hidden, Menu grouping screen to move plugins or switch off. 3.11.0: Movers tab.",
-   "built_from": "leisureintel-3.12.0.zip + includes/class-li-cadence.php (cron instead of admin_init), leisureintel.php (version)",
+   "summary": "3.13.0: new LMG Insight → Results: social & mail. What works and what does not on Facebook, Instagram, YouTube, X and in the newsletter (format, topic, day, time, length), shifting behaviour, mails that cost readers, a schedule per platform, and GA4 visits and conversions from social and mail. Reads Meta, YouTube, Brevo and GA4 with keys the sites already hold; weekly cron. 3.12.1: admin pages no longer freeze once a day. The publishing-rhythm check (about 20 calls to the sister sites, measured 16 s on .travel) runs in the background twice a day instead of on the first admin page; the Publishing rhythm screen shows the stored numbers. 3.12.0: all LMG plugins grouped under four menus (LMG Health, LMG Content, LMG Business, LMG Insight) with an overview per group and an SEO page in Insight; only the menu changes, old places hidden, Menu grouping screen to move plugins or switch off. 3.11.0: Movers tab.",
+   "built_from": "leisureintel-3.12.1.zip + includes/class-li-results.php (new), leisureintel.php (load/boot/version), includes/class-li-alerts.php (results alert without Find partners)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
