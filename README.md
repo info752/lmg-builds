@@ -8,7 +8,7 @@ Since 25 Nov 2026 (LMG Updater 1.2.0) the list holds every Leisure Media Group p
 
 Rule: every build handed to G goes into this list in the same turn, so the list is never behind the sites.
 
-Rule (14 Dec 2026): a new version lists all five sites (traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com, think-smarter.net), so one merge offers it everywhere and nothing is uploaded by hand. A plugin that belongs to fewer sites carries `"site_only": "reason"` in its entry. `tools/check_manifest.py` checks this on every pull request (Manifest check) and fails a release that skips a site or drops one.
+Rule (14 Dec 2026): a new version lists all five sites (traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com, think-smarter.net), so one merge offers it everywhere and nothing is uploaded by hand. A plugin that belongs to fewer sites carries `"site_only": "reason"` in its entry. `tools/check_manifest.py` checks this on every pull request (Manifest check) and fails a release that skips a site or drops one. vacation-talk.com (21 Dec 2026) is opt-in per plugin: a plugin may list it, none has to, so LMG tools reach it one at a time (Gunnar wants its admin kept light). Generator and LMG Updater list it.
 
 
 ## Admin load budget (Gunnar, 20 Dec 2026)

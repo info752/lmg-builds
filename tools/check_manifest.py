@@ -13,6 +13,9 @@ Usage: python3 tools/check_manifest.py [base-manifest.json]
 import json, subprocess, sys
 
 ALL = ["traveltalk.dk", "traveltalk.travel", "winetalk.dk", "worldsporttalk.com", "think-smarter.net"]
+# vacation-talk.com (21 Dec 2026): opt-in per plugin. Gunnar wants its admin kept light, so LMG tools go there
+# one at a time; a plugin may list it, none has to.
+OPTIONAL = ["vacation-talk.com"]
 
 def load_base(arg):
     if arg:
@@ -27,7 +30,7 @@ old = load_base(sys.argv[1] if len(sys.argv) > 1 else "").get("plugins", {})
 errors = []
 for key, e in new.items():
     sites = e.get("sites") or []
-    unknown = [s for s in sites if s not in ALL]
+    unknown = [s for s in sites if s not in ALL + OPTIONAL]
     if unknown:
         errors.append(f"{key}: unknown site(s) {unknown}")
     if e.get("site_only"):
