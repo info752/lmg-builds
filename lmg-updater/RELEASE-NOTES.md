@@ -2,6 +2,27 @@
 
 For G and the editors. Newest first.
 
+## 1.5.0 – 21 Dec 2026
+
+### New
+- **Night updates.** At a quiet hour (04:00 site time unless you change it) each site installs the LMG updates waiting for it, by itself, one plugin at a time. LMG Updater itself goes last.
+- **Safety check after every plugin.** Before the first update the site checks its own front page and wp-admin Dashboard. After each plugin it checks both again. If either is worse (PHP fatal, error page, no answer), the old version is put back at once. You get a red notice in wp-admin, an e-mail to the site's admin address, and a line under Issues on Tools → LMG Updates on every site. That version is not tried again by night.
+- **Nothing installed on a sick site.** If the front page is not healthy before the run, the site installs nothing that night and says so.
+- **Night updates box** on Tools → LMG Updates: on/off, the hour, the next run, "Run the night update now" and the last runs.
+
+### Kept
+- **"Update all now"** in the yellow notice and **Update now** under Dashboard → Updates work as before, for when you need a plugin straight away. The yellow notice adds "or leave it: installs by itself at 04:00".
+
+### What you do differently
+- Update LMG Updater once on each site (Dashboard → Updates). From then on, updates arrive by themselves at night.
+- A plugin that must never go in unattended can carry `"auto": false` in the list.
+
+### Good to know
+- A run that starts more than 3 hours after the quiet hour (no visits to wake WP-Cron) waits for the next night.
+- Copies of the old version are kept in uploads/lmg-updater-backups/night (two per plugin, web access blocked); a broken version is moved aside there, never deleted.
+- No extra load on admin pages: all the work runs in WP-Cron.
+- Tested in a local WordPress 6.9: a good update installed; an update that broke the front page and one that broke only wp-admin were both put back in about 10 s with notice + e-mail; a single-file plugin updated; a sick site got nothing installed; a late run waited; the box, Save, Run now, OK-hide and on/off all walked through.
+
 ## 1.4.1 – 20 Dec 2026
 
 ### New

@@ -51,12 +51,12 @@
   },
   "lmg-updater/lmg-updater.php": {
    "name": "LMG Updater",
-   "version": "1.4.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-updater/lmg-updater-1.4.1.zip",
-   "sha256": "a1ec2442fc5a4ed05c70e6efe060ecd55a700b6e2a0bd65e7e249874ce913227",
+   "version": "1.5.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-updater/lmg-updater-1.5.0.zip",
+   "sha256": "b7c80cee533d477c14ae2ad821805057f61387a5f8448143de97cc0ea57e8376",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-updater/RELEASE-NOTES.md",
-   "summary": "1.4.1: the blue \"← Go back to …\" also sits at the top of Updates, Plugins, Add Plugins and LMG Updates and in the admin bar (works with \"Update now\" on the Plugins page); front pages count too; kept 12 hours; action links never remembered. 1.4.0: the update-done screen ends with a blue \"← Go back to …\" button to the admin page you were on before the update. 1.3.0: Tools → LMG Updates no longer hides a plugin that runs on a site the list does not name for it (was \"–\"); it shows the version, \"not offered here – site missing from the list\", and Issues names it. \"not here\" now reads \"not installed\", with an \"Install here\" button on this site's own column (first install from the list, fingerprint checked, left switched off). 1.2.1: front-page link after an update.",
-   "built_from": "lmg-builds lmg-updater-1.4.0.zip + 1.4.1 changes",
+   "summary": "1.5.0: night updates – at a quiet hour (04:00 site time) each site installs waiting LMG updates by itself, one at a time, checks front page + wp-admin after each and puts the old version back at once if the site got worse (notice, e-mail, Issues). \"Update all now\" stays for when you need a plugin straight away. 1.4.1: the blue \"← Go back to …\" also sits at the top of Updates, Plugins, Add Plugins and LMG Updates and in the admin bar (works with \"Update now\" on the Plugins page); front pages count too; kept 12 hours; action links never remembered. 1.4.0: the update-done screen ends with a blue \"← Go back to …\" button to the admin page you were on before the update. 1.3.0: Tools → LMG Updates no longer hides a plugin that runs on a site the list does not name for it (was \"–\"); it shows the version, \"not offered here – site missing from the list\", and Issues names it. \"not here\" now reads \"not installed\", with an \"Install here\" button on this site's own column (first install from the list, fingerprint checked, left switched off). 1.2.1: front-page link after an update.",
+   "built_from": "lmg-builds lmg-updater-1.4.1.zip + 1.5.0 changes",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
