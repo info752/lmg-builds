@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -771,12 +771,12 @@
   },
   "lmg-buildtrip/lmg-buildtrip.php": {
    "name": "LMG BuildTrip",
-   "version": "1.6.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.6.0.zip",
-   "sha256": "98e48e6b28aa840d62abfe600ac268313c145fbaf5bcfd8d7344996664e3105f",
+   "version": "1.7.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.7.0.zip",
+   "sha256": "5c6efad8edafc049f74e5632d2dda337fd2bf58c06dcecc33ce5d90a4a95cc8a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-buildtrip/RELEASE-NOTES.md",
-   "summary": "Agency names in posts get a link: first unlinked mention goes to the agency profile under Rejsebureauer, else the Rejsebureauer front page; plus 1.5.0 floating box and 1.4.0 booking box.",
-   "built_from": "lmg-buildtrip-1.5.0 + agency name links (source in this zip)",
+   "summary": "Byg din rejse: \"kommer januar 2027\" on unmapped transport, \"Vis mig vejledende prisforslag\" with dated guide prices per provider and destination, plan link to share, \"Få planen på mail\" with destination watch (email-confirmed, weekly news + reminder before travel, off until switched on), BuildTrip → Requests.",
+   "built_from": "lmg-buildtrip-1.6.0 + guide prices, send/share plan, destination watch (source in this zip)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"

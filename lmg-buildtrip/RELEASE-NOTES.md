@@ -1,5 +1,36 @@
 # LMG BuildTrip – release notes
 
+## 1.7.0 – 21 December 2026
+
+### New
+- **"Kommer januar 2027" on transport we have not mapped yet.** On Byg din rejse, the Fly, Tog, Bus, Færge and Krydstogt ticks stay, but where we have no providers yet the tick says "(kommer januar 2027)". After a search, those modes are gathered in one honest box, "Kommer januar 2027", instead of an empty list or "Vi har ikke kortlagt udbydere".
+- **"Vis mig vejledende prisforslag".** A new tick on the builder. With it on, each provider shows "Vejledende pris fra 29.995 kr. · 12 dage inkl. fly (kan variere) · Senest tjekket 20. dec 2026". Each provider has its own price and its own link: no total and no "book all". Where a destination has no prices yet, the reader sees "Vejledende priser til Madagaskar kommer januar 2027" and a pointer to "Hold mig opdateret".
+- **Choose one or more, then send or share.** Readers add proposals to "Min rejseplan" as before; the plan now carries the guide price. New "Kopiér link til planen" gives a link that opens the same plan in any browser (with the prices as they are that day).
+- **"Få planen på mail".** Under the plan: email, "Hvornår vil du rejse?" (month or "Ved ikke endnu"), and two ticks, both off by default:
+  - "Hold mig opdateret om Madagaskar: nye priser, artikler og en påmindelse før afrejse" (the destination watch). The reader confirms with a button in the email before anything else is sent.
+  - "Send mig også Traveltalks nyhedsbrev", handed to LMG Newsletter Popup / Brevo, which keep their own confirmation.
+- **Weekly destination email** to readers who confirmed the watch: only when there is something new (new articles in their destination, new guide prices), at most one a week, plus one reminder about six weeks before the month they said they travel, with their plan and the latest prices. One click unsubscribes.
+- **BuildTrip → Requests.** Plans sent per destination, travel months, who keeps watch, CSV download. This is what readers want, per destination and month: material for partner talks. Also the settings below and "Send me a sample".
+- **Guide prices per provider and destination**: BuildTrip → Providers → a provider → "Guide prices per destination" (one line each: destination | price | note | date checked | source page), or a price list loaded on the Requests page.
+
+### What you do differently
+- After the update, open BuildTrip → Requests and press "Send it to me" under "Send me a sample" for a destination with recent articles. If the sample arrives and looks right, tick "Send it" under "Weekly email to readers who keep watch" and Save. Until then no weekly emails go out (the plan email itself always goes out when a reader asks for it).
+- When the date moves, change "Coming when" on the same page (empty = januar 2027).
+- Fill in guide prices where you know them. A price is hidden 120 days after its check date (setting), because an old price hurts more than no price.
+
+### Good to know
+- Email addresses are only kept for readers who tick "Hold mig opdateret". Others leave only destination, month and how many items, for the counts.
+- "Remove" on the Requests page deletes an address and stops all mail to it.
+- The emails go out through WordPress' own mail (wp_mail). If the sample doesn't arrive, the site needs an SMTP/mail plugin before the watch can work; the reader then sees "Mailen kunne ikke sendes. Brug Gem som PDF i stedet."
+- Spam guard: hidden field, a short time check, max 6 plans an hour from one address, and Gmail addresses cut up by dots are ignored (same rule as the newsletter popup). The email content is always built on the server from the plan, never from text a browser sends.
+- Links in a plan follow the same rule as before: a provider's own page here, or their website only while a paid tier runs.
+- Result pages, shared plan links and the thank-you pages are noindex.
+- **Guide prices included for .dk**: 119 prices checked on 21 December on the agencies' own pages, loaded automatically on update (only where no newer price is set): Jysk Rejsebureau 42, Stjernegaard Rejser 40, Nyhavn Rejser 35, NYATI Safari 2. Each is the cheapest trip on that agency's country page whose title names the country, per person. Popular destinations such as Thailand, Japan, Sri Lanka, Maldiverne and Mexico now show three agencies side by side. Albatros and Blixen Tours show no prices on their country pages; KILROY was left out because its country pages mix in trips to neighbouring countries and local activities without flights, so a "fra"-price would mislead. A price is hidden after 120 days, so the list must be checked again before about 20 April 2027.
+- Tested in a test WordPress (Danish words): kommer-ticks with and without a destination, prices on/off, old prices hidden, add/remove, copy link, opening a shared link in a new browser, a broken link, bad email, sending with both ticks, confirm, unsubscribe, a wrong confirm link, weekly off/on, reminder once, digest with new article and new price, Requests page, sample, settings, provider price lines, phone width. Not tested on the live sites or against real mail delivery. Admin load not profiled on the server; the new admin code only runs on its own page or when its own form is posted.
+
+### Older content
+Works from installation on. Existing trip plans in readers' browsers keep working and get the new buttons.
+
 ## 1.6.0 – 19 December 2026
 
 ### New
