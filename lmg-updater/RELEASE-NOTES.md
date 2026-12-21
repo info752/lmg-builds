@@ -2,6 +2,21 @@
 
 For G and the editors. Newest first.
 
+## 1.4.1 – 20 Dec 2026
+
+### New
+- **"← Go back to …" on the update screens themselves.** Dashboard → Updates, Plugins, Add Plugins and Tools → LMG Updates now show the blue Go back button at the top, and the admin bar has "← Back: …". So it also works when you press "Update now" on the Plugins page, where WordPress shows no update-done screen.
+- **Pages on the site count too.** If you were reading a page on the site (admin bar showing) and then went to update, Go back takes you to that page.
+
+### Fixed
+- The remembered page is kept 12 hours, then forgotten. "Add New" and links that do something (trash, activate, links with a security code) are never remembered, so Go back never repeats an action.
+
+### What you do differently
+- Nothing. Update LMG Updater on each site.
+
+### Good to know
+- Tested in a local WordPress: post edit → Plugins → Go back, front page → Updates → admin-bar Back, Settings → LMG Updates → Updates → Plugins → Go back (lands on Settings), a real plugin update → blue Go back button on the done screen → back in the post.
+
 ## 1.4.0 – 20 Dec 2026
 
 ### New
