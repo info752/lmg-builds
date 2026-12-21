@@ -1,5 +1,19 @@
 # TT Front Hero – release notes
 
+## 1.6.4 – 21 December 2026
+
+**New**
+- worldsporttalk.com turns every slide at 4 seconds. It is a sports site, so a bit more pace fits. traveltalk.dk and traveltalk.travel keep 5 seconds.
+- The first slide, the one you see when the front page opens, now also stays 4 seconds on worldsporttalk.com (5 on the travel sites). Before, it waited until the slider script had loaded, and page-speed tools could hold that script back until the visitor scrolled, so slide 1 stood much longer than the rest.
+
+**What you do differently**
+- Nothing. Update from the list and purge the cache (LiteSpeed Cache → Toolbox → Purge All).
+- To change the speed on one site: Appearance → Forsidens hero → Sekunder pr. slide. Each site has its own value.
+
+**Good to know**
+- The 4 seconds are set once at the update, only on worldsporttalk.com. A later change in the settings is kept.
+- Tested in headless Chrome with the script arriving 1.5 s late: slides turn at 4.0, 8.0 and 12.0 s from page open, carousel and hero alike. Not tested behind LiteSpeed on the live sites.
+
 ## 1.6.3 – 9 December 2026
 
 **New**

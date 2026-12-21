@@ -603,17 +603,18 @@
   },
   "name:TT Front Hero": {
    "name": "TT Front Hero",
-   "version": "1.6.3",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.6.3.zip",
-   "sha256": "a38490dceb97be5182a9c04fe01545e68fc77002ad70ffe1d2a55e036032cab8",
+   "version": "1.6.4",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.6.4.zip",
+   "sha256": "ddccbbb1328a0faa45c92c9eaaf85150c55fd32911b0182f6160ccb2ef2d00ca",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
-   "summary": "Slider line \"Din næste rejse til [sted]\" / \"Your next trip to [place]\", plain text (9 Dec 2026).",
-   "built_from": "github.com-new 923a9d1",
+   "summary": "worldsporttalk.com turns slides at 4 s (travel sites keep 5 s); first slide timed from page open, slider script no longer held back by LiteSpeed (21 Dec 2026).",
+   "built_from": "github.com-new 7701cca",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
     "worldsporttalk.com"
-   ]
+   ],
+   "site_only": "Front slider: only traveltalk.dk, traveltalk.travel and worldsporttalk.com have one; winetalk.dk and think-smarter.net have no front slider."
   },
   "name:TT Nordic hreflang": {
    "name": "TT Nordic hreflang",
