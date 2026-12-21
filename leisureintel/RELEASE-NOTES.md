@@ -13,12 +13,16 @@ From "make sure Intel lives up to its name, updated relevant travel intel … pe
 - **Quick web check on one-off verdicts.** Opportunity analysis, partner suggestions and partner fit may run up to 2 web searches to confirm a place's current state before answering. Only when something time-sensitive is involved, never in the weekly runs. On by default; Settings → "Fresh facts" turns it off and sets a monthly cap (default 150 searches, about $1.50). Over the cap, or if a search fails, Intel answers as before.
 - **Article writer.** Writes places as they are now; an uncertain older fact is given with its year in the sentence ("since 2018 …") or left out. No markers in article text.
 
+**New: Intel suggestions get their own place in Posts**
+- Posts now shows **Intel suggestions (N)** right after Drafts. It lists Intel's article ideas that nobody has written yet, its revision reports and blocked think-smarter logs. **Drafts** no longer counts or lists them, so real drafts stop drowning.
+- When Intel's writer turns a suggestion into an article, it becomes a normal draft and moves to Drafts by itself. All still shows everything. "Mine" and the other WordPress links stay as they are.
+
 **What you do differently**
 - Nothing. Update under Dashboard → Updates (or the night run).
 
 **Good to know**
 - Cost: the date rule adds about 120 words to each prompt (a fraction of a cent). Web searches cost $10 per 1,000; the month's count and cost are shown under Settings.
-- Built from 3.13.0 (PR #122); files changed: includes/class-li-freshness.php (new), class-li-claude.php, class-li-writer.php, class-li-admin.php (one settings row), leisureintel.php. Tested outside the live sites: the answer with and without a search, a failed search (falls back), switched off, over the cap, and the badge on loaded and later-loaded results. Not yet run against the live AI.
+- Built from 3.13.0 (PR #122); files changed: includes/class-li-freshness.php (new), includes/class-li-suggestions-view.php (new), class-li-claude.php, class-li-writer.php, class-li-admin.php (one settings row), leisureintel.php. Tested outside the live sites: the answer with and without a search, a failed search (falls back), switched off, over the cap, and the badge on loaded and later-loaded results. Posts list walked through in a local WordPress 6.9: All, Drafts (real drafts plus written briefs) and Intel suggestions (unwritten briefs and revision reports) show the right posts and counts. Not yet run against the live AI.
 
 ## 3.13.0 – 21 Dec 2026
 
