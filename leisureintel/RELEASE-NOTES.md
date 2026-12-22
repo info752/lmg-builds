@@ -1,5 +1,21 @@
 # LeisureIntel – release notes
 
+## 3.14.2 – 22 Dec 2026
+
+From "we need Intel on vacation too".
+
+**New: vacation-talk.com has its own profile**
+- Intel had no profile for vacation-talk.com, so it fell back to traveltalk.dk: Danish texts, the traveltalk.dk voice and, if Settings had ever been saved there, traveltalk.dk's Analytics numbers.
+- Now it writes English and suggests what belongs there: when to go, what kind of holiday, where the money goes furthest. Luxury and in-depth destination topics are left to traveltalk.travel.
+- On its first run on vacation-talk.com it switches the profile, the language, the site description (only if empty or the old Danish text) and the Analytics property (only if empty or traveltalk.dk's; it takes the one connected in Site Kit). The old values are kept in the option `li_vt_before_3142`.
+
+**What you do differently**
+- Nothing. It arrives with the night update.
+
+**Good to know**
+- Nothing changes on the other sites. Includes 3.14.1.
+- Tested in a local WordPress as vacation-talk.com, going from 3.7.2 straight to 3.14.2 with the old Danish settings saved: all Intel screens open, the settings switch once. Not run against the live AI or the live Analytics.
+
 ## 3.14.1 – 21 Dec 2026
 
 From "Intel's suggested posts are in English and can't go to Danish with a click like the other way round … the sites should not be identical twins".

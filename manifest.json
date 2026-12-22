@@ -31,7 +31,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "lmg-concierge/lmg-concierge.php": {
@@ -106,7 +107,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG .dk Image Bank": {
@@ -159,7 +161,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:TT Travel Destinations Menu": {
@@ -186,23 +189,25 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.14.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.14.1.zip",
-   "sha256": "efa1a856fe7dd6d3a77ce671948099085dd6c7b6b8b0b5c595fcd36a7361b9bd",
+   "version": "3.14.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.14.2.zip",
+   "sha256": "1d29a492ae6c8dbc860efb51f0527781b13f08b75ab3123ed0e158294afc2667",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "3.14.1: Suggest on traveltalk.dk / .travel. One click in Posts sends an Intel idea to the sister site, whose Intel rewrites it for its own language and readers (not a translation) and files it under Intel suggestions. Needs the shared key (Pitch facts). 3.14.0: fresh facts. Every Intel prompt gets today's date and judges places by their latest situation; facts 3+ years old are marked \"(as of YYYY)\" with an orange \"N years old \u2014 check\" badge; Opportunity and partner verdicts may confirm a place with up to 2 web searches (monthly cap, Settings \u2192 Fresh facts). Posts list gets \"Intel suggestions (N)\" next to Drafts; Drafts no longer counts unwritten Intel briefs. 3.13.0: new LMG Insight \u2192 Results: social & mail (what works on Facebook, Instagram, YouTube, X and the newsletter, schedule per platform, GA4 visits and conversions; weekly cron). 3.12.1: admin pages no longer freeze once a day. The publishing-rhythm check (about 20 calls to the sister sites, measured 16 s on .travel) runs in the background twice a day instead of on the first admin page; the Publishing rhythm screen shows the stored numbers. 3.12.0: all LMG plugins grouped under four menus (LMG Health, LMG Content, LMG Business, LMG Insight) with an overview per group and an SEO page in Insight; only the menu changes, old places hidden, Menu grouping screen to move plugins or switch off. 3.11.0: Movers tab.",
-   "built_from": "leisureintel-3.14.0.zip + includes/class-li-sister-idea.php (new), class-li-claude.php (adapt_idea), leisureintel.php (load/boot/version)",
+   "summary": "3.14.2: vacation-talk.com gets its own profile (English, value-for-money role, its own Analytics) instead of running as traveltalk.dk; nothing changes on the other sites. 3.14.1: Suggest on traveltalk.dk / .travel. One click in Posts sends an Intel idea to the sister site, whose Intel rewrites it for its own language and readers (not a translation) and files it under Intel suggestions. Needs the shared key (Pitch facts). 3.14.0: fresh facts. Every Intel prompt gets today's date and judges places by their latest situation; facts 3+ years old are marked \"(as of YYYY)\" with an orange \"N years old — check\" badge; Opportunity and partner verdicts may confirm a place with up to 2 web searches (monthly cap, Settings → Fresh facts). Posts list gets \"Intel suggestions (N)\" next to Drafts; Drafts no longer counts unwritten Intel briefs. 3.13.0: new LMG Insight → Results: social & mail (what works on Facebook, Instagram, YouTube, X and the newsletter, schedule per platform, GA4 visits and conversions; weekly cron). 3.12.1: admin pages no longer freeze once a day. The publishing-rhythm check (about 20 calls to the sister sites, measured 16 s on .travel) runs in the background twice a day instead of on the first admin page; the Publishing rhythm screen shows the stored numbers. 3.12.0: all LMG plugins grouped under four menus (LMG Health, LMG Content, LMG Business, LMG Insight) with an overview per group and an SEO page in Insight; only the menu changes, old places hidden, Menu grouping screen to move plugins or switch off. 3.11.0: Movers tab.",
+   "built_from": "leisureintel-3.14.1.zip (PR #136) + li-i18n.php (profile, one-time upgrade), li-editorial-standards.php (vacation_talk voice), class-li-claude.php (brand name), leisureintel.php (version)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "lmg-ga4-key/lmg-ga4-key.php": {
@@ -228,7 +233,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LeisureRelate Satellite": {
@@ -255,7 +261,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG Aianna Sidebar": {
@@ -277,7 +284,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG Cadence Status": {
@@ -364,7 +372,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG Ghost Block Fix": {
@@ -386,7 +395,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG LiteSpeed Config Guard": {
@@ -408,7 +418,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG Plumbing": {
@@ -451,7 +462,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG Rejsefilm": {
@@ -484,7 +496,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG Search Suggest": {
@@ -495,7 +508,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG Signup Popup": {
@@ -517,7 +531,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG Weekly Link Sweep": {
@@ -532,7 +547,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG WST Speed": {
@@ -554,7 +570,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG — Find din rejse (leverer)": {
@@ -695,7 +712,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG — No 404 URL Guessing": {
@@ -706,7 +724,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:TravelTalk.travel Performance Hints": {
@@ -743,7 +762,8 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "lmg-backlinks/lmg-backlinks.php": {
