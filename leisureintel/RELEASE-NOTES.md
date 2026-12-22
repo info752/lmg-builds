@@ -1,5 +1,21 @@
 # LeisureIntel – release notes
 
+## 3.14.1 – 21 Dec 2026
+
+From "Intel's suggested posts are in English and can't go to Danish with a click like the other way round … the sites should not be identical twins".
+
+**New: Suggest on traveltalk.dk / traveltalk.travel**
+- In Posts, an Intel post (a suggestion or an article written from one) has a new link under its title: **Suggest on traveltalk.dk** (on .travel) or **Suggest on traveltalk.travel** (on .dk). On .travel the link is also on every post written there first, since those have no Danish original.
+- One click sends the idea, not the text. The other site's Intel rewrites it for its own readers: language, market, departure airports, currency and the words they search for, with its own title, angle and headings. It lands under **Posts → Intel suggestions** there, and Intel's writer turns it into a native article. So the two sites cover the same ground without being twins.
+- The link then reads "Suggested on … ✓". Ideas that came from the sister site have no link, so nothing bounces back and forth.
+
+**What you do differently**
+- Both sites need the same shared key under LeisureIntel → Pitch facts → Settings (it is already used by Pitch facts and Movers). Without it the link tells you so.
+
+**Good to know**
+- Cost: one short AI call on the receiving site per idea (well under a cent).
+- Built from 3.14.0; files: includes/class-li-sister-idea.php (new), class-li-claude.php (adapt_idea), leisureintel.php. Tested in a local WordPress 6.9: the link shows on the right posts, the click files a rewritten suggestion with a success notice, a wrong key is refused, a missing key or old Intel on the other site gives a clear message. The AI answer was simulated.
+
 ## 3.14.0 – 21 Dec 2026
 
 From "make sure Intel lives up to its name, updated relevant travel intel … perhaps just dates, not older than, or state this is from 2018". Case: Intel called Boracay and the Shangri-La there "mass-market, no experiential luxury", which describes the island before its 2018 clean-up.
