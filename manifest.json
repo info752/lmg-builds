@@ -1,21 +1,22 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
    "name": "LMG Generator",
-   "version": "2.31.4",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.31.4.zip",
-   "sha256": "1dd43462a217caf18cc68f7a57cda584ae509e686c47b5a8dd08a73f1552c854",
+   "version": "2.34.5",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-translator/lmg-translator-2.34.5.zip",
+   "sha256": "9fb8418feee8a879b754087b4742b662c0eaeaa33ab2d9376e4d0b2e178e6fa4",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-translator/RELEASE-NOTES.md",
-   "summary": "2.31.4 (stress test): every tick is saved at once (links out and in, Tone, keyword, AI answers, Deepen) and survives other steps, Need more and the next post; Use these, Accept and Do all use your ticks; unticked links are not proposed again; steps no longer take turns (AI answers vs Tone, AI answers vs keyword subheading, Structure's second practical part); Do all ends with Tone checked. 2.31.3 (safari post): Publish always possible on every post (unfinished steps named, 'Publish now anyway?'); a clear Finished box that ends with Publish; author bio = the byline (Gunnar Gad / Redaktionen) linked to one bio page, found by itself, Accept or Skip; English/.travel boxes say plainly made, draft or not made; one \"Language versions\" list replaces \"More languages (rarely)\" and \"Translations\"; Links step requires only the pillar and the true interest hub (countries optional, general posts never), offers 4-6 links in and out with Need more? and Widen the search, says when fewer are found, and places links by page name when the AI phrases do not fit. Ticked travel agencies (Who takes you there) are saved at once and survive an editor save. Keeps 2.31.2 (header button, auto purge) and 2.31.1 (Edition check fixes).",
-   "built_from": "2.31.3 (PR #91 head 9bd8b59) + class-lmgt-ticks (new), steps/answers/tone/structure/doall/admin changes (2.31.4)",
+   "summary": "2.34.5: \"Where you are\" chips in the top card (one per step, coloured by status, click jumps there); status words ✓ Optimized / ✓ OK / Can improve; Structure no longer stays To do after \"Put the text in blocks\" (new name). 2.34.4: Posts and Pages lists link to the translations (\"Translations (N: M published)\"); the Translations column also shows translations filed under a post's .dk original. 2.34.3: links in only on words that name this page's own place or subject, or neutral words; a phrase naming another place (\"Lefkada\" linking to Costa Brava) is refused. 2.34.2: Do all also does links in (proposes older posts that should link here and puts the links in, with Regret). 2.34.1: pillar picker offers the country and region pages (page tree) with a search box, the page picked becomes pillar; \"News: kept as written\" only for texts that are mainly news (primary category, all categories, or short), and the row says why. 2.34.0 (pro-style steps box): every step row looks the same (number, name, status pill, one-line result, action column); one main button per row in the same place and width (filled = waits for you, outline = start, grey = done), everything else incl. Regret under More; every proposal ends in the same decision panel (Reject left, Accept right); one card on top with Next step, Do all and More (Prepare all, Accept all waiting); figure boxes say Average position, last 90 days; links that leave the editor open in a new tab. Includes 2.33.0 (Newsletters via Brevo) and 2.32.5 (Needs Claude when no key). 2.32.4: the edit screen opens fast again (.dk: 18 s to about 1.5 s). The Pictures step no longer searches every post once per picture on each page open; a picture index is built in the background and kept fresh on save. The English match on .travel is kept for 1 hour. 2.32.3: Structure shows the Link sweep content check (wrong language, AI/SEO notes, staff names, broken boxes) with a fix button and Regret per line, before publishing; needs Link Sweep 1.4.0. 2.32.2: no blank page while a step changes the text (the page stays open and opens the result by itself); the steps table keeps its full width (long heading in the practical-part picker cut off the buttons); the green result note sits top right, not over the table; Structure flags English paragraphs in a Danish (or other non-English) text and an old draft's visible working notes (URL:, Parent cluster, SEO cluster, Schema Markup). 2.32.1: \"Who takes you there\" never put into a text with a broken box; a translation pass that loses a box start/end is not saved; market fixes cannot split a box; Structure box warns when a box is broken. 2.32.0 (sportscar): Do all and Prepare all run the read-only proposals four at a time instead of one after another; the row you click shows Working with seconds and keeps the result as Just now; Links to this page finds an older twin post (same title or focus keyword) and moves its links here (Bora Bora); smaller Claude prompts for links in. Includes 2.31.5 (Structure never splits a box; no step saves a split box; AI answers adds no repeated sentence). 2.31.4 (stress test): every tick is saved at once (links out and in, Tone, keyword, AI answers, Deepen) and survives other steps, Need more and the next post; Use these, Accept and Do all use your ticks; unticked links are not proposed again; steps no longer take turns (AI answers vs Tone, AI answers vs keyword subheading, Structure's second practical part); Do all ends with Tone checked. 2.31.3 (safari post): Publish always possible on every post (unfinished steps named, 'Publish now anyway?'); a clear Finished box that ends with Publish; author bio = the byline (Gunnar Gad / Redaktionen) lin",
+   "built_from": "lmg-translator-2.34.4.zip + includes/class-lmgt-steps.php, class-lmgt-blocks.php",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
@@ -50,18 +51,19 @@
   },
   "lmg-updater/lmg-updater.php": {
    "name": "LMG Updater",
-   "version": "1.3.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-updater/lmg-updater-1.3.0.zip",
-   "sha256": "f41fe9329da0cf8bfecc9454946404f1de0bbff44df93e448c1ad7362df58625",
+   "version": "1.5.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-updater/lmg-updater-1.5.0.zip",
+   "sha256": "b7c80cee533d477c14ae2ad821805057f61387a5f8448143de97cc0ea57e8376",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-updater/RELEASE-NOTES.md",
-   "summary": "1.3.0: Tools → LMG Updates no longer hides a plugin that runs on a site the list does not name for it (was \"–\"); it shows the version, \"not offered here – site missing from the list\", and Issues names it. \"not here\" now reads \"not installed\", with an \"Install here\" button on this site's own column (first install from the list, fingerprint checked, left switched off). 1.2.1: front-page link after an update.",
-   "built_from": "lmg-builds lmg-updater-1.2.1.zip (= live 1.2.1 on .dk/.travel) + 1.3.0 changes",
+   "summary": "1.5.0: night updates – at a quiet hour (04:00 site time) each site installs waiting LMG updates by itself, one at a time, checks front page + wp-admin after each and puts the old version back at once if the site got worse (notice, e-mail, Issues). \"Update all now\" stays for when you need a plugin straight away. 1.4.1: the blue \"← Go back to …\" also sits at the top of Updates, Plugins, Add Plugins and LMG Updates and in the admin bar (works with \"Update now\" on the Plugins page); front pages count too; kept 12 hours; action links never remembered. 1.4.0: the update-done screen ends with a blue \"← Go back to …\" button to the admin page you were on before the update. 1.3.0: Tools → LMG Updates no longer hides a plugin that runs on a site the list does not name for it (was \"–\"); it shows the version, \"not offered here – site missing from the list\", and Issues names it. \"not here\" now reads \"not installed\", with an \"Install here\" button on this site's own column (first install from the list, fingerprint checked, left switched off). 1.2.1: front-page link after an update.",
+   "built_from": "lmg-builds lmg-updater-1.4.1.zip + 1.5.0 changes",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
-    "think-smarter.net"
+    "think-smarter.net",
+    "vacation-talk.com"
    ]
   },
   "name:LMG Match": {
@@ -189,12 +191,12 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.11.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.11.0.zip",
-   "sha256": "527e582ed88cede05ffc41ad2ff04330c14c453a7e6e7326084d566032306d0c",
+   "version": "3.14.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.14.0.zip",
+   "sha256": "75d1ec498529206268c733e5354242063fd0df2dbca255832732d6c723d1b9fb",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "3.11.0: Movers tab: falling pages with likely cause, search words taking off (work it, Idea bank), two pages one word, site-wide pattern changes vs Google updates, all-sites row, one weekly alert. 3.10.1: one stagnation alert at a time.",
-   "built_from": "leisureintel-3.10.1.zip + includes/class-li-movers.php (new), leisureintel.php (load/boot), class-li-alerts.php (no partner button on movers alerts)",
+   "summary": "3.14.0: fresh facts. Every Intel prompt gets today's date and judges places by their latest situation; facts 3+ years old are marked \"(as of YYYY)\" with an orange \"N years old \u2014 check\" badge; Opportunity and partner verdicts may confirm a place with up to 2 web searches (monthly cap, Settings \u2192 Fresh facts). Posts list gets \"Intel suggestions (N)\" next to Drafts; Drafts no longer counts unwritten Intel briefs. 3.13.0: new LMG Insight \u2192 Results: social & mail (what works on Facebook, Instagram, YouTube, X and the newsletter, schedule per platform, GA4 visits and conversions; weekly cron). 3.12.1: admin pages no longer freeze once a day. The publishing-rhythm check (about 20 calls to the sister sites, measured 16 s on .travel) runs in the background twice a day instead of on the first admin page; the Publishing rhythm screen shows the stored numbers. 3.12.0: all LMG plugins grouped under four menus (LMG Health, LMG Content, LMG Business, LMG Insight) with an overview per group and an SEO page in Insight; only the menu changes, old places hidden, Menu grouping screen to move plugins or switch off. 3.11.0: Movers tab.",
+   "built_from": "leisureintel-3.13.0.zip (PR #122) + includes/class-li-freshness.php (new), includes/class-li-suggestions-view.php (new), class-li-claude.php (date rule, fresh check), class-li-writer.php (date rule), class-li-admin.php (settings row), leisureintel.php (load/boot/version)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -324,12 +326,12 @@
   },
   "name:LMG Faktabokse": {
    "name": "LMG Faktabokse",
-   "version": "1.5.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.5.0.zip",
-   "sha256": "9292f18e30f551da82ac5c08bb47d85d067c43ce46b3f52f1d60f51ed34a8875",
+   "version": "1.5.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-faktabokse/lmg-faktabokse-1.5.2.zip",
+   "sha256": "92340f7153749ca867766aefb66cdd484076e0e2ba01820e4eea2685c1504c95",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-faktabokse/RELEASE-NOTES.md",
-   "summary": "\"Må vi sende dig 3 rejseforslag til …?\" mid-text box (trial: safari, on .dk only), guide list + up-links for the safari hub, agency proposals forwarded to the reader.",
-   "built_from": "github.com-new 5156187",
+   "summary": "Image links in list posts: caption, heading and landmarks pick the place; city/region photos go to our best article about the place (København, Bornholm …).",
+   "built_from": "github.com-new edca8d0",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -520,11 +522,11 @@
   },
   "name:LMG Weekly Link Sweep": {
    "name": "LMG Weekly Link Sweep",
-   "version": "1.2.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.2.0.zip",
-   "sha256": "b543dfdf8532665544b7eca468a80bb5e9668eeb7324b3381087aef64054fc89",
+   "version": "1.4.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.4.0.zip",
+   "sha256": "22d755d2a315086b7db56e8a4f3aabcc1bad6ac15228c41ee9395e7bbc007666",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-weekly-link-sweep/RELEASE-NOTES.md",
-   "summary": "Weekly traffic health check under Tools → Link sweep: indexing, one address (www/no-www via QUIC.cloud), sitemap addresses, tracking held back by LiteSpeed, Consent Mode, double Google tags, server speed, duplicate hubs, broken-link trend, 404s. Includes 1.1.0 (menu links).",
+   "summary": "Weekly Content check: wrong-language paragraphs, leftover AI/SEO notes, staff names in titles and link texts, broken boxes and dead links, each with a fix button, a kept copy and Regret. Includes 1.3.1.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -601,17 +603,18 @@
   },
   "name:TT Front Hero": {
    "name": "TT Front Hero",
-   "version": "1.6.3",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.6.3.zip",
-   "sha256": "a38490dceb97be5182a9c04fe01545e68fc77002ad70ffe1d2a55e036032cab8",
+   "version": "1.6.4",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.6.4.zip",
+   "sha256": "ddccbbb1328a0faa45c92c9eaaf85150c55fd32911b0182f6160ccb2ef2d00ca",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
-   "summary": "Slider line \"Din næste rejse til [sted]\" / \"Your next trip to [place]\", plain text (9 Dec 2026).",
-   "built_from": "github.com-new 923a9d1",
+   "summary": "worldsporttalk.com turns slides at 4 s (travel sites keep 5 s); first slide timed from page open, slider script no longer held back by LiteSpeed (21 Dec 2026).",
+   "built_from": "github.com-new 7701cca",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
     "worldsporttalk.com"
-   ]
+   ],
+   "site_only": "Front slider: only traveltalk.dk, traveltalk.travel and worldsporttalk.com have one; winetalk.dk and think-smarter.net have no front slider."
   },
   "name:TT Nordic hreflang": {
    "name": "TT Nordic hreflang",
@@ -730,11 +733,11 @@
   },
   "lmg-link-repair/lmg-link-repair.php": {
    "name": "LMG Link Repair",
-   "version": "1.3.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-link-repair/lmg-link-repair-1.3.2.zip",
-   "sha256": "5db451789062ae11253d756ec87ab7bffe81d01a151ca142fbb3c8e3e11d8127",
+   "version": "1.4.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-link-repair/lmg-link-repair-1.4.0.zip",
+   "sha256": "262ae043f7789c72345512676b94d9ef4a2d037f1afc1155799b7a11456a9c6e",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-link-repair/RELEASE-NOTES.md",
-   "summary": "Safe Undo: reverses only Link repair's own link changes and keeps later edits; dead links checked on the live site before listing (1.3.1); fix options per dead address (1.3.0).",
+   "summary": "Apply all sure suggestions fixes every dead link in one click, loose matches held back, Undo removes forwards too (1.4.0); clears fixed detours (1.3.3).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -771,16 +774,17 @@
   },
   "lmg-buildtrip/lmg-buildtrip.php": {
    "name": "LMG BuildTrip",
-   "version": "1.2.4",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.2.4.zip",
-   "sha256": "6d5ac2a7f25fb6100e4cee17d20e33db10904503dcafb9e5b95439cff873b851",
+   "version": "1.7.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.7.0.zip",
+   "sha256": "5c6efad8edafc049f74e5632d2dda337fd2bf58c06dcecc33ce5d90a4a95cc8a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-buildtrip/RELEASE-NOTES.md",
-   "summary": "Front-page box fits narrow columns (cards stack, no split words, buttons wrap); choice a reads \"Jeg planlægger selv\" / \"Se hvem der rejser dertil\"; \"dertil\" instead of \"derhen\".",
-   "built_from": "info752/github.com-new branch claude/lmg-rejsebygger-1.0.0, commit b61c02a",
+   "summary": "Byg din rejse: \"kommer januar 2027\" on unmapped transport, \"Vis mig vejledende prisforslag\" with dated guide prices per provider and destination, plan link to share, \"Få planen på mail\" with destination watch (email-confirmed, weekly news + reminder before travel, off until switched on), BuildTrip → Requests.",
+   "built_from": "lmg-buildtrip-1.6.0 + guide prices, send/share plan, destination watch (source in this zip)",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel"
-   ]
+   ],
+   "site_only": "Travel provider finder: runs on the two travel sites only (Gunnar 10 Dec 2026, .dk first)."
   },
   "lmg-trends/lmg-trends.php": {
    "name": "LMG Trends",
@@ -869,6 +873,22 @@
     "traveltalk.dk"
    ],
    "site_only": "redirects traveltalk.dk's own old language addresses; no other site has them"
+  },
+  "name:LMG Relate badge cache": {
+   "name": "LMG Relate badge cache",
+   "version": "1.1.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-relate-badge-cache/lmg-relate-badge-cache-1.1.0.zip",
+   "sha256": "fb927be2566bc0643997692c5deb4e3175f8940a9a0e01adea8633905279c1e8",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-relate-badge-cache/RELEASE-NOTES.md",
+   "summary": "1.1.0: admin pages never wait for leisuretalk.net. The LeisureRelate menu number is shown from the last answer at once and refreshed in the background (was: one page in every 10 minutes waited 0.5-0.9 s).",
+   "built_from": "live 1.0.0 from traveltalk.dk (single file), rewritten",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel",
+    "winetalk.dk",
+    "worldsporttalk.com",
+    "think-smarter.net"
+   ]
   }
  }
 }

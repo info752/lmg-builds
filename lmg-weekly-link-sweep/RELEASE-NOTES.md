@@ -1,5 +1,83 @@
 # LMG Weekly Link Sweep – release notes
 
+## 1.4.0 – 19 December 2026
+
+### New
+- **Content check**, at the top of Tools → Link sweep. Once a week (and with "Check content now") it reads every published text and lists what readers should never see:
+  - **Wrong language**: a paragraph, heading, list line or SEO description that is not in the page's language (English left in Danish "Den store migration"). Translations are checked against their own language.
+  - **Leftover AI/SEO notes**: "URL: /migration/", "Parent cluster:", "These links strengthen the SEO cluster", "Schema Markup", "Meta description: …", a lone "2" and the like.
+  - **Staff names** in titles, SEO titles, headings and link texts ("Mio" in a Læs også link). The names are set under "Names that must never be shown to readers" (Mio to start with).
+  - **Broken boxes**: a questions, facts or "who takes you there" box that lost its start or end, or is empty.
+  - **Dead links**, from the weekly link report, with a button to Link repair.
+- **A fix button on every line**, showing what it will do: Remove it, Remove those lines, Take "Mio" out (with the new wording shown), Change the link text, Remove the stray marker, Translate into Danish (done by the Generator). "Fix all" for notes, names and boxes. "It's fine" hides a line for good while the text stays the same.
+- **Regret** under "Fixed lately" takes a fix back. Every fix keeps a copy of the field as it was, and WordPress keeps a revision.
+- A red line on the Dashboard and Plugins screens while broken boxes, notes or staff names are listed.
+- The same check shows in the Generator's Structure step (Generator 2.32.3), so it is caught before a text is published.
+
+### What you do differently
+- After updating, press "Check content now" once. Then fix from the top: red lines first.
+- Wrong-language lines are fixed one by one, because each is translated. Where the English text only repeats a Danish paragraph already there, use Edit and delete it instead.
+
+### Good to know
+- It reads the database only, with no page requests, so it cannot slow the sites.
+- Nothing is ever changed by the weekly run. Only a button you press changes text, and only the piece shown.
+- Pages built with Elementor are listed but fixed in Elementor.
+- Danish, Norwegian and Swedish look alike, so a Danish paragraph in a Norwegian translation is only caught when it is clearly Danish.
+- Tested in a local WordPress with a copy of the "Den store migration" faults, a Mio title and link, a broken and an empty box, a Gutenberg note block and a clean classic text (no false alarms): every button pressed twice, the screen reopened, Regret pressed twice. Not yet run on the live sites.
+
+### Older content
+- The first check lists everything already on the site, old posts included.
+
+## 1.3.1 – 18 December 2026
+
+### New
+- **Links to pictures and files that exist no longer count as dead.** The checker looked up every link as if it were a page, so a link to an existing picture or PDF was reported as "page does not exist" (107 of the 836 dead links on traveltalk.dk on 14 December). A link to a file is now checked on disk: present = fine, missing = "Missing pictures or files".
+- **The link checker ships inside the plugin**, so every site gets the same, fixed version through LMG Updater. Until now it was a separate file placed on each server by hand, so sites without it got no link report at all.
+- **"Check links now"** under "Links inside posts and pages" runs the link check straight away instead of waiting for Monday. It reads the database only, with no page requests, so it doesn't load the site.
+
+### What you do differently
+- After updating, press "Check links now" to see the corrected numbers.
+
+### Good to know
+- Tested in a local WordPress: a link to an existing picture (two spellings) is not flagged, a missing PDF and a missing picture show under "Missing pictures or files", a dead page link still shows as dead. Not yet run on the live sites.
+
+### Older content
+- The next check counts all existing posts and pages again, so last week's number will drop on the first run.
+
+## 1.3.0 – 18 December 2026
+
+### New
+- **Every address in the report is clickable.** In Traffic health (findings, details and fixes) and in "Posts to fix first", each address opens in a new tab, so you can click it and see for yourself whether it is broken, missing or forwarding.
+- **Each post lists all its problem links**, not just the first three: dead links, outside sites that don't answer, missing images, link text with no address, empty links and detours, each with the link text and the address it points to. Short lists open by themselves; longer ones open with one click ("N links to check").
+- Addresses the checker stored without the site name (e.g. /europa/italien/cinque-terre/) are opened on this site.
+
+### What you do differently
+- Click an address to check it. "Edit" next to the post still opens the post to fix it.
+
+### Good to know
+- Includes 1.2.1 (busy server counted as untested, page/category name twins), which was never merged on its own.
+- Tested in a local WordPress with a seeded report: all 11 addresses open in a new tab, the post title opens the post, Edit opens the editor. Not yet tested on the live sites.
+
+### Older content
+- Shows on the next visit to Tools → Link sweep; the last report is reused, nothing needs to run again.
+
+## 1.2.1 – 15 December 2026
+
+### New
+- **"Server busy" is no longer a fault.** When the site answers "busy" (508, 503 or 429) during the check, the check waits a few seconds and tries once more. If it is still busy, the address goes on a separate "Could not be tested" note instead of being called a forwarding or a broken sitemap. Until now, a busy moment showed up as false alarms, for example 6 "language links point to forwarding addresses" on traveltalk.travel and "the sitemap does not open" on worldsporttalk.com.
+- **Same name on a page and a category** (was "Same destination has two hub pages"). The check now flags a pair only when the page and the category also have the same name, e.g. a page "Italien" and a category "Italien". A category that already has its own name, such as "Rejser til Italien", counts as solved. The list shows every pair, not just the first 25, with the number of articles in each category, biggest first.
+- The advice now follows what was agreed on 14 December: keep both. The page stays the guide named after the place. Rename the category to "Rejser til …" (Danish sites) or "Travel to …" (English sites) under Posts → Categories → Name. The address does not change.
+
+### What you do differently
+- Nothing new. If a "Could not be tested" note shows up week after week, tell us: it can mean the hosting plan is hitting its limits.
+
+### Good to know
+- A run can take a little longer on a busy day, by up to a few seconds per busy address.
+- Tested in a local WordPress: a busy sitemap is reported as untested, a page and category both called "Italien" are flagged, and a page "Spanien – Rejseguide" next to a category "Rejser til Spanien" is not. Not yet tested on the live sites.
+
+### Older content
+- Applies from the next run: press "Run health check now" under Tools → Link sweep to see the new lists straight away.
+
 ## 1.2.0 – 12 December 2026
 
 ### New

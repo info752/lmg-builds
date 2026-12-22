@@ -2,6 +2,35 @@
 
 For G and the editors. Newest first.
 
+## 1.4.0 – 21 Dec 2026
+
+### Fixed
+- **"Fix selected" did nothing when you only looked at the suggestions.** The page to lead to was pre-selected, but "What to do" started on "Leave" on every row, so pressing Fix selected changed nothing ("0 addresses forwarded, 0 links changed"). Now rows with a sure match start on "Forward the old address", and if no row has an action the notice says so plainly.
+
+### New
+- **Apply all sure suggestions.** One button fixes every dead address in the list (all of them, not just the 60 shown) that has a sure match: a category or page with the same name, or a page whose title holds every word of the old address. With Rank Math they are forwarded (301), otherwise the links are changed in the posts. It runs in small batches with a progress line, so 200+ addresses never time out.
+- **Loose matches are never applied blind.** A suggestion found only by a text search is marked "loose match, check it" in orange and left in the list. Sure matches are marked green.
+- **Set every row to.** One dropdown above the table sets "What to do" on every row at once, for when you have looked at the loose ones and want them all done.
+- **Undo dead-link fixes.** Removes the Rank Math forwardings Link repair added and puts back the links it changed or removed for dead links. Detour fixes and every other edit stay.
+- **Better suggestions.** Title matches come first, posts that carry the dead link are never suggested, and old addresses that lost æ/ø/å ("rejsemaal") still find "Rejsemål" pages.
+
+### What you do differently
+- Update, press **Scan again** once, then **Apply all sure suggestions**. Look through what is left (loose matches) and use the row dropdowns or "Set every row to".
+
+### Good to know
+- Tested in a local WordPress with 83 dead addresses: one click fixed 81, the loose and the unmatched one stayed, pressing it again did nothing new, "Set every row to" + Fix selected handled the rest, and Undo removed all 82 forwardings; a rescan listed all 83 again. Change-the-links + Undo put the links back and kept a later hand edit.
+
+## 1.3.3 – 20 Dec 2026
+
+### Fixed
+- **Apply no longer looks like it did nothing.** After Apply, the same detours stayed in the list, so pressing Apply again said "0 links fixed, 338 already fixed" and it was impossible to tell whether anything had happened. Now every detour Apply has dealt with is removed from the list as soon as it finishes. The notice says how many were fixed now, how many were already fixed by an earlier run, and how many were no longer in the post text. When nothing is left it says "No detours left" and the Apply button disappears.
+
+### What you do differently
+- After updating, press **Scan again** once. The list then shows only what is really left.
+
+### Good to know
+- The "338 already fixed" result on traveltalk.dk on 20 Dec means the links were fixed by an earlier Apply press. Those posts already point straight at the right page.
+
 ## 1.3.2 – 13 Dec 2026
 
 ### Fixed

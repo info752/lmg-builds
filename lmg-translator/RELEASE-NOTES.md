@@ -2,6 +2,115 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.5
+
+- Structure: after Put the text in blocks the step no longer stays To do (pictures, groups and boxes that stay classic on purpose no longer count). The button is now called "Put the text in blocks".
+- Status words back: ✓ Optimized (done), ✓ OK (not needed), Can improve (to do).
+- "Where you are": one line of coloured chips in the top card, one per step; a click jumps to the step.
+
+## 2.34.4
+
+- Posts and Pages lists: a "Translations (N: M published)" link next to All / Published / Drafts opens the translations list.
+- Translations column: a post brought over from .dk now also shows the translations filed under its .dk original (traveltalk.travel: 308 of 390 translations are filed that way).
+
+## 2.34.3
+
+- Links in: the linked words must name the target's own place or subject, or be neutral words ("the Mediterranean coast"). A phrase naming another place ("Lefkada" → Costa Brava) is refused, and one-word phrases too. Found on vacation-talk.com, Costa Brava, 21 Dec 2026.
+
+## 2.34.2 – 21 Dec 2026
+- Do all now also does **links in** (Gunnar: "G promises it now, but does not deliver"): it proposes which older posts should link to this one and puts the links into those posts, with Regret. Before, Do all only did links out, so new posts stayed without links in. Test: links to the post went from 1 to 9 in one Do all.
+- Includes 2.34.1.
+
+## 2.34.1 – 21 Dec 2026
+- Goal → Supporting post: the pillar list also offers the site's country and region pages (pages in the page tree), with a search box. The page you pick is marked as pillar when you save. Before, a site with no page marked as pillar offered nothing to pick.
+- "News: kept as written" only when the text is mainly news: its Rank Math primary category is a news category, or all its categories are, or (no primary set) it is under 1,000 words. A long guide that also sits in a news category is treated as an article. The row now says why a step is skipped (news category, or "Translate as written" ticked).
+
+## 2.34.0 – 21 Dec 2026
+Pro-style steps box (Gunnar: "same type of click option in same kind of boxes … same placement, something you learn to expect"). Includes 2.33.0 (Newsletters) and 2.32.5 (Needs Claude).
+- Every step row looks the same: number, name, a status pill (Done, Your decision, To do, Not needed, Edit by hand, Needs Claude), a one-line result (click it for the details), and the action column on the right.
+- The action column always holds one main button, the same width in every row: filled blue = waits for you (Review), blue outline = you can start it, grey = done (check again). Everything else, Regret included, sits under **More**. When the step last ran is shown under the buttons.
+- Every proposal ends in the same decision panel: Reject on the left, Accept on the right, "Nothing changes until you accept" in between.
+- One card on top: Next step with its own button, Do all next to it, More (Prepare all, Accept all waiting, routes), and a progress bar.
+- Figure boxes say what they measure: Average position (last 90 days, all search words). Rank Math's post view shows about 30 days and the best single search word, so its numbers differ; Generator's match the Search Console data.
+- Everything works in place: no page changes, no pop-up for "nothing to prepare". Links that leave the editor open in a new tab, marked ↗.
+- The panels under the steps (English version, Language versions …) are cards in the same style.
+
+## 2.33.0 – 21 Dec 2026
+
+From "newsletters super + we use generator + for btb".
+
+- **New: Generator → Newsletters.** One screen for two newsletters: **Readers** (the site's own newsletter, to the Brevo list the sign-up popup fills) and **Trade (B2B)**, the *Traveltalk Partner Brief* for tourist offices, agencies, airlines and hotels.
+- **Generator writes the issue.** Tick the articles (the most read of the last 14 days, with a picture, are ticked for you; 31 days for the Partner Brief), press *Write the issue with Generator*: three subject lines, a preview line, an opening, one short line per article and one real find from the articles (Readers) or a "Work with us" note (Trade). Same voice and "no stating the obvious" rules as the articles; facts only from the articles; no numbers in the Partner Brief except the ones you type in "Numbers we stand behind".
+- **Everything can be changed**: subject, every line, order, drop or add articles, *Rewrite with Generator*. A live preview of the email sits beside it.
+- **Brevo in four steps, never by itself:** *Put in Brevo as draft* → *Send me a test* → tick **Approved** → *Send now* or *Schedule*. Without the Approved tick nothing is sent. Changing a scheduled issue takes it off the schedule in Brevo too, so it is approved again. After sending, *Fetch numbers from Brevo* shows delivered, opened, clicked and unsubscribed.
+- **Lists are picked by name** from Brevo (Newsletters → Settings), never by number alone; a list cannot be both a reader list and a trade list. Sender info@leisuretalk.net, replies to hello@leisuretalk.net (both can be changed).
+- **Brevo key:** uses the key the Brevo Bridge already holds on the site; a different key can be pasted in Settings.
+- **Partner Brief sign-ups:** "Someone said yes" adds a contact who answered your personal email; ready PS lines (English and Danish) for those emails; optional public form with the shortcode `[lmg_trade_newsletter]` (bot guard as the popup).
+- A Danish site can send the Partner Brief in English: article titles are given in English with a small "In Danish" tag.
+- Pictures in WebP are flagged (Outlook on Windows does not show them).
+- Part "Newsletters" under Generator → Parts can switch it all off. Admin code runs only on its own screen.
+- Walked through in a test WordPress with Claude and Brevo answered locally: write, edit, save, Brevo draft (twice), test, send without and with approval, schedule, edit after scheduling, remove, numbers (twice), add a trade contact (Brevo account without a COMPANY field), public form (bot and human). Not tested against the real Brevo account: do one test send per site first.
+
+## 2.32.4 – 20 Dec 2026
+
+From "plugins should not add substantial load times in admin" and "it feels nice and right to work in admin".
+
+- **The edit screen opens fast again.** On traveltalk.dk, opening a post took 18 seconds. The Pictures step checked up to 100 recent pictures one by one, and for each one it read the full text of every post on the site to see if the picture was already used (about 25 slow searches of 0.5–0.8 s each, on every page open). Without that, the same page opens in about 1.5 s.
+- Now a list of the pictures used in texts is built once in the background (about a minute after the first page open) and kept for 12 hours. Saving a post adds its pictures to the list straight away. Each check is now a quick lookup.
+- While the list is being built, the Pictures step says "New pictures are being checked in the background" and **Place pictures** still works (it builds the list itself when pressed).
+- A picture taken out of a text counts as used until the next rebuild (at most 12 hours), so it is never placed twice.
+- **The English match on .travel** (the "Same subject and scope on .travel?" box on .dk originals) is kept for 1 hour instead of being asked on every page open (0.7 s each time). When .travel refuses the call, the message is kept for 15 minutes.
+- Includes 2.32.3 (content check in Structure).
+- Measured on the server with the admin-load profiler (tools/admin-load on the Mac). Before: post.php on .dk 18.1 s median over 8 opens; the same screen with this step removed: 1.5 s.
+
+## 2.32.3 – 19 Dec 2026
+
+From "what is the preventive plan?" after the faults on traveltalk.dk.
+
+- **Structure runs the same content check as the weekly Link sweep list, with fix buttons.** Before publishing, the Structure step lists paragraphs in the wrong language, leftover AI/SEO notes, staff names (Mio) in the title, SEO title, headings and link texts, and broken or empty boxes. Each line has its own button (Remove it, Take "Mio" out, Translate into Danish …), It's fine and Edit, and every fix can be taken back with Regret under Tools → Link sweep. These are To do, so a translation with them is not published.
+- Needs LMG Weekly Link Sweep 1.4.0 on the site. Without it, Structure shows the 2.32.2 lines as before.
+- Includes 2.32.2 (no blank page, steps table width).
+
+## 2.32.2 – 19 Dec 2026
+
+From "the site simply gets blank while doing the first part" and "the margins slim down after a section is worked".
+
+- **No more blank page.** Steps that change the text (add sections, Use these, Approve all and the rest) used to leave the page while the server worked, so the browser showed white for up to a minute. Now the page stays as it is, the step works on the server, and the result opens by itself when it is ready. You can read on, or work in another tab; the step finishes on the server either way.
+- **The steps table keeps its full width.** A long section heading in "Already there under another name?" widened the table, so the buttons on the right and the side column were cut off. The picker now has a fixed width, and the table can never push the page sideways.
+- **Structure says when a Danish text has English in it, or an old draft's working notes.** From "Den store migration" on traveltalk.dk, which had 15 English paragraphs and headings from its 2025 draft and notes like "URL: /migration/", "Parent cluster", "These links strengthen the SEO cluster" and "Schema Markup", all visible to readers. The Structure step now names them ("15 paragraphs or headings are in English, e.g. …", "Working notes are visible to readers: …"). Nothing is changed by the check; boxes are left out of it. No false alarms on the Polynesia test posts.
+- **The green result note sits top right**, over the side column, instead of over the steps table. It still fades after 8 seconds and stays in the step's row as "Just now".
+- Walked through in a test WordPress: Use these 9 (page stayed open 8.7 s, then the result), Approve all, Do all (40 s), a long heading at 1000/1200/1440 px wide (no sideways scroll), all twice.
+
+## 2.32.1 – 19 Dec 2026
+
+From the five other posts with broken boxes on traveltalk.dk (Golfrejser, Sikreste flyselskaber i verden, Europas mest ikoniske teatre, Golf i Indien NO, Semester i Thailand SV).
+
+- **"Who takes you there" is never put into a text whose boxes are already broken.** It used to add a second box start inside the broken one, which made it worse.
+- **A translation pass that loses a box start or end is not saved** over a translation whose boxes are whole. It says so; translate again.
+- **Market fixes on translations cannot split a box either.**
+- **The Structure box says when a box is broken** ("A box … has lost its start or end"), so it is seen before readers see it.
+
+## 2.32.0 – 19 Dec 2026
+
+From "it has to work like a sportscar" (a post takes about 15 minutes) and the new Bora Bora post on traveltalk.dk.
+
+- **Do all and Prepare all are much faster.** The proposals that only read the text (Tone, keyword, links out, links to this page, Know before you go, fact box, map, AI answers) now run four at a time instead of one after another. The steps that rewrite the text (editable blocks, Fix, Deepen, Structure) still go first, one by one, and every Accept still goes in one by one. On a long post this takes the proposal part from several minutes to about one round. The panel lists every step with its own state (waiting, working with seconds, done).
+- **You see at once that a click works.** The step you click gets a dark "Working · 12 s" line in its row, and the row is outlined, besides the bar at the top. When the result comes back, it stays in that step's row as "Just now: …" (green done, amber nothing changed, red not done), so you no longer have to catch an 8-second message.
+- **Links to this page finds the older twin.** Bora Bora: an older published post with the same title ("Rejsen til Bora Bora midt i Polynesien", the July 2026 one) held every "Bora Bora" link on the Polynesia pages, so there were no free words for a new link and the search came back empty. Now the Links step says "Two texts compete" and names the older text, and Propose links to this page first offers every page that links to it: Use these points those links here instead (all links to the old text on that page; the words stay). This needs no Claude call, so it shows in a few seconds. The same check runs on any post with a twin (same title, or same focus keyword).
+- **Links to this page asks Claude less.** Each related page is sent as the paragraphs that touch the subject (place, interest, keyword), at most 3,000 characters, instead of its first 5,000 characters. Faster answers, and the fitting sentence is usually in those paragraphs anyway.
+- Stamps (the "Last run" lines) are saved under a short lock, so steps finishing side by side do not overwrite each other.
+
+### Walked through
+Local WordPress with a copy of the real Polynesia pages from traveltalk.dk (the new and the old Bora Bora post, Oceanien, Polynesien, Moorea, Samoa, Cook Islands, Tahiti and others) and a mocked Claude that takes 6 seconds per answer: Propose links to this page (9 pages found in 3 s), untick one, Use these (8 pages now link to the new post, the unticked one is not proposed again); Prepare all (5 proposals in 6 s instead of about 18 s); Do all twice in a row (the batch ran side by side and its lines are in "What Do all did"); single step clicks (row shows Working, then Just now). Not tested: real Claude answers and the live server's speed with four requests at once.
+
+## 2.31.5 – 17 Dec 2026
+
+From Safari i Afrika 2027 on traveltalk.dk.
+
+- **Structure no longer cuts a box in two.** Moving a section to the end cut from its heading to the next heading, and that heading sat inside the questions box. The start of the box went to the end as an empty box, and the questions were left in the middle without it. Now a move stops where a box begins, so the box stays whole where it is. A heading inside a box is never moved, and Claude is no longer shown box headings as sections.
+- **No step can save a split box.** If the boxes (questions, facts, who takes you there, map) were whole before a save and would not be after it, nothing is saved, whichever step it is. A post that is already broken can still be edited and repaired.
+- **AI answers no longer says the same thing twice.** The "new sentence under it" was added even when the paragraph below the question already said it (Tanzania and Botswana in the safari post). When most of its words are already in that paragraph, no sentence is added.
+
 ## 2.31.4 – 16 Dec 2026
 
 From a stress test of every step (links first), on a test site with a safari-shaped draft, a long classic post and twelve related pages.
