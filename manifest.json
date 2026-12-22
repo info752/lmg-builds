@@ -21,11 +21,11 @@
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
    "name": "LMG Leisure Family",
-   "version": "1.5.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.5.1.zip",
-   "sha256": "783a150bd028e0e652b8f237d29d664f2ebf132efc616bb0eb7a743619780017",
+   "version": "1.6",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.6.zip",
+   "sha256": "f30ec12b005f07159e762409730f081fce261ba642181f22cc7854a5a82514c2",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
-   "summary": "Each site’s X icon goes to its own profile; LinkedIn icon for profile links.",
+   "summary": "Pages follow the centred article width (includes 1.5.1 LinkedIn/X icons, 1.5 social icons, 1.4 picture spacing).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

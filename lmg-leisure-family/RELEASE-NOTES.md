@@ -2,6 +2,23 @@
 
 For editors and G. Newest first.
 
+## 1.6 – 17 Dec 2026
+
+### New
+- **Pages follow the centred article width.** Text pages that ran across the whole screen now sit in the same centred column as the articles (794 px of text, heading lined up above it). Measured on the live sites, before → after, desktop:
+  - traveltalk.dk Om os, /no/, /se/, /fi/ and their sub-pages, Find din rejse: 1376 px → 794 px.
+  - traveltalk.dk continent pages such as /europa/: 1178 px → 794 px.
+  - worldsporttalk.com text pages (Privacy, Terms, Contact, results pages): 1178 px → 794 px.
+- Articles, the front page, pages with a sidebar and pages built in Elementor (WST Browse sports, think-smarter, leisuretalk) are not touched.
+- Phones and small tablets are unchanged (they are already narrow).
+
+### What you do differently
+- Nothing. Press Update, then purge LiteSpeed.
+
+### Good to know
+- To give one page full width again, switch it to Elementor or give it a sidebar; tell me and I'll add an exception.
+- Undo: install 1.5.1 again.
+
 ## 1.5.1 – 17 Dec 2026
 
 ### New
