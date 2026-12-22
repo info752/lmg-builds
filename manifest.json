@@ -21,11 +21,11 @@
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
    "name": "LMG Leisure Family",
-   "version": "1.7",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.7.zip",
-   "sha256": "a1c37f42acaeb3f50ef91d4042c42c414e1d589f86058bd9e7c972fd5d01ea44",
+   "version": "1.7.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.7.1.zip",
+   "sha256": "6a9742ef6d1860bbc934d6cc982155a6bad23ca1e59a352267d74cd30e35bfb9",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
-   "summary": "The Leisure Family block also under translated articles (Generator); Settings → General picks where; per-post hide switch (plus 1.6 centred pages, 1.5.1 X/LinkedIn).",
+   "summary": "The Leisure Family block also under translated articles (Generator); Settings → General picks where; per-post hide switch (plus 1.6 centred pages, LinkedIn icon; wrong X profile links removed).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

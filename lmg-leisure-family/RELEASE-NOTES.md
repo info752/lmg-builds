@@ -2,6 +2,14 @@
 
 For editors and G. Newest first.
 
+## 1.7.1 – 22 Dec 2026
+
+### Fixed
+- **The X icon uses each site's own footer link again.** The built-in list of X profiles from 1.5.1 is removed: several of those profiles don't exist. Sites without an X link in the footer or in Settings → General → Profile links show no X icon.
+
+### What you do differently
+- Nothing. Contains everything in 1.7 below. If you installed 1.7 by hand, update to this one.
+
 ## 1.7 – 21 Dec 2026
 
 ### New
