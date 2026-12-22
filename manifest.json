@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -456,14 +456,18 @@
   },
   "name:LMG Rejsefilm": {
    "name": "LMG Rejsefilm",
-   "version": "1.0",
+   "version": "1.1.0",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
-    "winetalk.dk",
-    "worldsporttalk.com",
-    "think-smarter.net"
-   ]
+    "vacation-talk.com"
+   ],
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-rejsefilm/lmg-rejsefilm-1.1.0.zip",
+   "sha256": "75a4c631e5363987c4cea185382830d2fb9b8bb9080faf5407cd09d403539a1a",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-rejsefilm/RELEASE-NOTES.md",
+   "summary": "Every film gets its own watch page so Google can index our videos (Search Console: 'not on a watch page'); opened 10 a day, video sitemap /lmg-video-sitemap.xml, Lens/preview/article links go to the watch pages (22 Dec 2026).",
+   "built_from": "github.com-new 656037b",
+   "site_only": "Video library (Traveltalk Lens) runs only on traveltalk.dk, traveltalk.travel and vacation-talk.com; winetalk.dk, worldsporttalk.com and think-smarter.net have no Rejsefilm installed."
   },
   "name:LMG Rejseinteresser Redirects": {
    "name": "LMG Rejseinteresser Redirects",
