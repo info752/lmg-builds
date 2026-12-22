@@ -2,6 +2,51 @@
 
 For editors and G. Newest first.
 
+## 1.7.1 – 22 Dec 2026
+
+### Fixed
+- **The X icon uses each site's own footer link again.** The built-in list of X profiles from 1.5.1 is removed: several of those profiles don't exist. Sites without an X link in the footer or in Settings → General → Profile links show no X icon.
+
+### What you do differently
+- Nothing. Contains everything in 1.7 below. If you installed 1.7 by hand, update to this one.
+
+## 1.7 – 21 Dec 2026
+
+### New
+- **The Leisure Family block now also shows under translated articles.** Until now it showed only under ordinary posts, so the Generator translations never got it. Counted on the live sites today:
+  - traveltalk.travel: 255 translations without the block (only the 49 ordinary posts had it).
+  - traveltalk.dk: 92 translations (/no/, /sv/, /fi/ …) without the block.
+  - Same rule on every site that runs Generator.
+- **Settings → General → "Leisure Family block"**: tick where it shows – Articles, Translations of articles (both on), Pages and translated pages (off, as before).
+- **Per-post switch**: a small "Leisure Family" box in the edit screen of every article, page and translation: "Hide the family block on this one".
+
+### What you do differently
+- Nothing. Press Update, then purge LiteSpeed.
+
+### Good to know
+- Translated pages (e.g. a translated pillar page) stay without the block, same as pages on .dk, unless you tick Pages.
+- The block is added when the page is shown, not written into the text, so nothing in 347 translations is changed and nothing needs re-running in Generator. Untick and it is gone everywhere at once.
+- The links stay normal brand-name links (no nofollow), as on the articles.
+- Tested in a test WordPress: settings on/off (saved twice), all off, per-post hide on/off, article/translation/translated page/page.
+- Undo: install 1.6 again.
+
+## 1.6 – 17 Dec 2026
+
+### New
+- **Pages follow the centred article width.** Text pages that ran across the whole screen now sit in the same centred column as the articles (794 px of text, heading lined up above it). Measured on the live sites, before → after, desktop:
+  - traveltalk.dk Om os, /no/, /se/, /fi/ and their sub-pages, Find din rejse: 1376 px → 794 px.
+  - traveltalk.dk continent pages such as /europa/: 1178 px → 794 px.
+  - worldsporttalk.com text pages (Privacy, Terms, Contact, results pages): 1178 px → 794 px.
+- Articles, the front page, pages with a sidebar and pages built in Elementor (WST Browse sports, think-smarter, leisuretalk) are not touched.
+- Phones and small tablets are unchanged (they are already narrow).
+
+### What you do differently
+- Nothing. Press Update, then purge LiteSpeed.
+
+### Good to know
+- To give one page full width again, switch it to Elementor or give it a sidebar; tell me and I'll add an exception.
+- Undo: install 1.5.1 again.
+
 ## 1.5.1 – 17 Dec 2026
 
 ### New
