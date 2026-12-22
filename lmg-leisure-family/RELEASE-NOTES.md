@@ -2,6 +2,17 @@
 
 For editors and G. Newest first.
 
+## 1.5.2 – 22 Dec 2026
+
+### Fixed
+- **No X icon leads to a missing or wrong profile.** 1.5.1 sent the X icons to profiles that were not checked first: @TravelTalk_DK, @TravelTalk_Int and @ThinkSmarterNet don't exist, @WorldSportTalk is a 2012 account named "Sports Talk", and @WineTalkDK is empty. The built-in list is removed.
+  - traveltalk.dk: the X icon goes to x.com/traveltalkdk again, as set in the footer. That link was right.
+  - traveltalk.travel, worldsporttalk.com, think-smarter.net: no X icon until there is a profile to show.
+  - winetalk.dk: whatever its footer shows.
+
+### What you do differently
+- Nothing. When a new profile is ready, add it to the footer icons, or on think-smarter.net in Settings → General → Profile links.
+
 ## 1.5.1 – 17 Dec 2026
 
 ### New

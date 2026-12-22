@@ -21,11 +21,11 @@
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
    "name": "LMG Leisure Family",
-   "version": "1.5.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.5.1.zip",
-   "sha256": "783a150bd028e0e652b8f237d29d664f2ebf132efc616bb0eb7a743619780017",
+   "version": "1.5.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.5.2.zip",
+   "sha256": "8e409a1c5b3c8a9aed1de35c0ab46b58c625479f0422290473b809ca925fbe86",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
-   "summary": "Each site’s X icon goes to its own profile; LinkedIn icon for profile links.",
+   "summary": "X icons no longer lead to missing profiles.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
