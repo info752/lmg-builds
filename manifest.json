@@ -21,11 +21,11 @@
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
    "name": "LMG Leisure Family",
-   "version": "1.7.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.7.1.zip",
-   "sha256": "6a9742ef6d1860bbc934d6cc982155a6bad23ca1e59a352267d74cd30e35bfb9",
+   "version": "1.7.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.7.2.zip",
+   "sha256": "749f5b68f4fe81bcce7ffe14f846d5db7ebb14f1d99f9042621a0f9717038ca8",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
-   "summary": "The Leisure Family block also under translated articles (Generator); Settings → General picks where; per-post hide switch (plus 1.6 centred pages, LinkedIn icon; wrong X profile links removed).",
+   "summary": "X icon on worldsporttalk.com goes to @WorldSportTalk_. Also: The Leisure Family block also under translated articles (Generator); Settings → General picks where; per-post hide switch (plus 1.6 centred pages, LinkedIn icon; wrong X profile links removed).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
