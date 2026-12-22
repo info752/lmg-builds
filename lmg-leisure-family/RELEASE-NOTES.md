@@ -2,6 +2,14 @@
 
 For editors and G. Newest first.
 
+## 1.7.2 – 22 Dec 2026
+
+### New
+- **worldsporttalk.com shows an X icon that goes to @WorldSportTalk_** (with the underscore), beside the page heading. No other site changes.
+
+### What you do differently
+- Nothing. It contains everything in 1.7.1.
+
 ## 1.7.1 – 22 Dec 2026
 
 ### Fixed
