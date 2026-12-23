@@ -1,5 +1,21 @@
 # LMG Weekly Link Sweep – release notes
 
+## 1.5.0 – 23 December 2026
+
+### Fixed
+- **Translations that disappeared.** When several "Translate into Danish" buttons ran at the same time, they saved the post over each other. Some translations were lost while "Fixed lately" still said "Fixed". Saves now wait for each other and always start from the text as it is at that moment.
+- The DeepL fallback works again when Claude cannot answer.
+
+### New
+- **Translate all in this post**, one button per post in the Content check. It counts while it works and saves everything as one change, with one Regret. Short headings such as "Where to stay in Aspen" are included, although they are too short to be listed.
+- If it stops half-way, the finished pieces are kept: press again to continue, or save the ready ones. The post is not changed before the save.
+- A translation that loses a link or a picture is not used. That piece stays as it was.
+- After a single fix you land on the same post in the list, and the message shows the new text.
+- The same button shows in the Generator's Structure step.
+
+### What you do differently
+- Keep the page open while a whole post is translated. A long post can take several minutes.
+
 ## 1.4.0 – 19 December 2026
 
 ### New
