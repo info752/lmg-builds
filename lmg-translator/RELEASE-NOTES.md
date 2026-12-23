@@ -2,6 +2,31 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.7 – 23 Dec 2026
+
+From "how do we handle it in translate to English?" about content with a strong Danish angle, such as Skiferie.
+
+### New
+- **Content that only works in Denmark is adapted, not translated word for word.** Danish school weeks (uge 7, uge 8, uge 42) become general advice, such as "the February school holidays in much of Europe". Travel agencies that only sell from Denmark are left out by name. "Danish-speaking ski instructors" becomes "instructors who speak your language". "Closer to home" is dropped. A section that is mostly about Denmark is rewritten under a matching heading.
+- **You see what was changed.** The translation's Check step has a list, "Changed for readers outside Denmark": what was left out or rewritten, the Danish text, what it says now and why. On a published page you see the list before you press Accept.
+- A warning appears if the translation has fewer headings than the original.
+
+### What you do differently
+- Read the list before you publish a translation. In the steps table, open More on the Check row and press Show me. Miss something? Write it into the translation.
+- Re-translate on a published Swedish, Norwegian or Finnish page now always waits for your Accept, as the screen already said.
+
+### Good to know
+- The original is never changed.
+- When Generator isn't sure that a company only sells in Denmark, it keeps the name. Check company names in the list and in the text.
+- The list is made by Claude comparing the two texts, so it can miss a place. It needs the translation check to be switched on in Settings.
+- Works on sites whose own language is Danish (traveltalk.dk and winetalk.dk). For the list to show on English pages, traveltalk.travel needs this version too.
+- Tested in a test WordPress with the real Skiferie page translated into English. Not yet run on the live sites, and only English was tried.
+- Includes 2.34.6.
+
+### Older translations
+- Not affected. Published pages and existing drafts stay as they are. The new rules apply to translations made from now on, and to older ones only when you translate them again; on a published page the new version then waits for your Accept.
+- A published translation that updates by itself when the Danish text changes keeps the rules it was made with.
+
 ## 2.34.6 – 23 Dec 2026
 
 - Boxes (Know before you go, At a glance, On the map, Who takes you there): heading, date line, group names and "Read more" are now written in the page's own language in all ten languages. Before, every language but Danish got the English words. English and Danish pages are unchanged.
