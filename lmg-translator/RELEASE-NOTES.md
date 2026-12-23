@@ -2,6 +2,29 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.11 – 23 Dec 2026
+
+From "When will AI take your job?" on think-smarter.net: the Links step told you to press Propose links to this page, but the button wasn't there.
+
+### New
+- **The button is there when two texts compete.** It was hidden as soon as two pages linked to the text, even though the red box asked you to press it.
+- **More related pages on think-smarter.net, winetalk.dk and worldsporttalk.com.** Generator looked for a shared place or region, which those texts often don't have. It now also looks at texts with the same abbreviation in the title, such as AI or F1, and at texts in the same category.
+- **Never a link to a competing text.** Propose links no longer offers the text that has the same title or focus keyword as the one you are working on.
+
+### What you do differently
+- When the red box "Two texts compete" shows, decide which text to keep as the main one. Press Propose links to this page to move the links from the other text.
+
+### Good to know
+- The box appears when two texts have the same focus keyword or the same title. To keep both, give one of them its own focus keyword.
+- Claude still only proposes a link where a sentence fits, so a longer list of pages doesn't always give more links.
+- Nothing changes on any page until you tick and press Use these.
+- Travel sites search for related pages as before.
+- Tested in a test WordPress with made-up AI texts, without Claude's own answers. Not yet run on the live sites.
+- Includes 2.34.6 to 2.34.10.
+
+### Older translations
+- Not affected.
+
 ## 2.34.10 – 23 Dec 2026
 
 From the Skiferie page: a map of Singapore stood in the section about driving to the ski areas, and the same Utah photo was there twice.
