@@ -541,11 +541,11 @@
   },
   "name:LMG Weekly Link Sweep": {
    "name": "LMG Weekly Link Sweep",
-   "version": "1.6.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.6.0.zip",
-   "sha256": "8be41ffa643697ca50a2bb05d5df1f229d56380df8345e5bd6024c019a1c15e2",
+   "version": "1.6.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.6.1.zip",
+   "sha256": "94ec8c6b8c4805d039eb342c8b766cd611a58c39544b03dc3ade2848bdfb03f5",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-weekly-link-sweep/RELEASE-NOTES.md",
-   "summary": "The Content check is a report and can no longer change a post; findings in groups marked Fact or Look; dead links confirmed on the site itself (1.6.0).",
+   "summary": "The dead link test no longer gets stuck; error messages printed by a plugin and Lorem ipsum filler text are found; links with a missing slash are listed (1.6.1).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

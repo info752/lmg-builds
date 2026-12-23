@@ -1,5 +1,27 @@
 # LMG Weekly Link Sweep – release notes
 
+## 1.6.1 – 23 December 2026
+
+### New
+- **Error messages printed by a plugin are found.** The check read only the saved text, and some error messages appear first when the page is shown. On traveltalk.dk it said 0, while two Mallorca posts show "TravelTalkBook: Could not connect to database" to readers.
+- **Filler text left in the page**: "Lorem ipsum", the example text of a page builder.
+- **Links with a missing slash after the site's name** (www.traveltalk.dktravel-agency/…) are listed as dead at once, with the reason.
+
+### Fixed
+- **The dead link test got stuck.** One link with a missing slash made it believe the site was not answering, so it paused for 6 hours, again and again. An address without a clear answer now goes to the back of the queue, and the line says which address caused a pause and until when.
+
+### What you do differently
+- After updating, press **Check content now** once in Tools → Link sweep.
+
+### Good to know
+- The check still changes nothing in your posts.
+- To find plugin messages it runs each kind of plugin code in the texts once, as a visit to the page would. That can make the check a little slower, at most about a minute.
+- The dead link test is slow on purpose: 8 addresses every 15 minutes. 200 addresses take most of a day.
+- Tested in a local WordPress with made-up posts and answers. Not yet run on the live sites.
+
+### Older content
+- Applies automatically to all published texts, old ones included, at the next check.
+
 ## 1.6.0 – 23 December 2026
 
 ### Why
