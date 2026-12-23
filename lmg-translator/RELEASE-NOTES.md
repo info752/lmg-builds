@@ -2,6 +2,58 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.8 – 23 Dec 2026
+
+From "Multiple choice repeated": the byline choice in the AI answers step showed "Redaktionen" three times.
+
+### New
+- **Each name is offered once.** The site has several user accounts with the name Redaktionen, and all of them were listed. Now you see one Redaktionen and one Gunnar Gad.
+- **Accounts with the same name share the bio page.** Accept links the name on posts by all of them, unless one already has its own bio page.
+
+### What you do differently
+- Nothing.
+
+### Good to know
+- If the post already belongs to one of the accounts with that name, it stays with that account. Otherwise the account that already has a bio page is used, or else the one with the most posts.
+- The extra user accounts are not changed or removed, apart from the bio page link (also put in the profile's Website field when that is empty).
+- Tested in a test WordPress with three accounts named Redaktionen. Not yet run on the live sites.
+- Includes 2.34.7 and 2.34.6.
+
+### Older translations
+- Not affected. Bylines on existing posts stay as they are.
+
+## 2.34.7 – 23 Dec 2026
+
+From "how do we handle it in translate to English?" about content with a strong Danish angle, such as Skiferie.
+
+### New
+- **Content that only works in Denmark is adapted, not translated word for word.** Danish school weeks (uge 7, uge 8, uge 42) become general advice, such as "the February school holidays in much of Europe". Travel agencies that only sell from Denmark are left out by name. "Danish-speaking ski instructors" becomes "instructors who speak your language". "Closer to home" is dropped. A section that is mostly about Denmark is rewritten under a matching heading.
+- **You see what was changed.** The translation's Check step has a list, "Changed for readers outside Denmark": what was left out or rewritten, the Danish text, what it says now and why. On a published page you see the list before you press Accept.
+- A warning appears if the translation has fewer headings than the original.
+
+### What you do differently
+- Read the list before you publish a translation. In the steps table, open More on the Check row and press Show me. Miss something? Write it into the translation.
+- Re-translate on a published Swedish, Norwegian or Finnish page now always waits for your Accept, as the screen already said.
+
+### Good to know
+- The original is never changed.
+- When Generator isn't sure that a company only sells in Denmark, it keeps the name. Check company names in the list and in the text.
+- The list is made by Claude comparing the two texts, so it can miss a place. It needs the translation check to be switched on in Settings.
+- Works on sites whose own language is Danish (traveltalk.dk and winetalk.dk). For the list to show on English pages, traveltalk.travel needs this version too.
+- Tested in a test WordPress with the real Skiferie page translated into English. Not yet run on the live sites, and only English was tried.
+- Includes 2.34.6.
+
+### Older translations
+- Not affected. Published pages and existing drafts stay as they are. The new rules apply to translations made from now on, and to older ones only when you translate them again; on a published page the new version then waits for your Accept.
+- A published translation that updates by itself when the Danish text changes keeps the rules it was made with.
+
+## 2.34.6 – 23 Dec 2026
+
+- Boxes (Know before you go, At a glance, On the map, Who takes you there): heading, date line, group names and "Read more" are now written in the page's own language in all ten languages. Before, every language but Danish got the English words. English and Danish pages are unchanged.
+- Boxes already in a translation with an English heading are shown with the heading in the page's language. Only the box's own fixed words are swapped, matched exactly; the saved text is not changed. Tested on all 347 published translations of traveltalk.dk and .travel: 5 pages change, each only in the box headings and date line.
+- Edition check: Swedish, Norwegian and Finnish pages on traveltalk.travel that forward to traveltalk.dk on purpose are no longer listed as errors. They are listed only if the traveltalk.dk page does not answer.
+- Edition check: texts that only sit in a script and are never shown no longer count as untranslated.
+
 ## 2.34.5
 
 - Structure: after Put the text in blocks the step no longer stays To do (pictures, groups and boxes that stay classic on purpose no longer count). The button is now called "Put the text in blocks".
