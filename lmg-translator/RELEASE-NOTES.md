@@ -2,6 +2,26 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.8 – 23 Dec 2026
+
+From "Multiple choice repeated": the byline choice in the AI answers step showed "Redaktionen" three times.
+
+### New
+- **Each name is offered once.** The site has several user accounts with the name Redaktionen, and all of them were listed. Now you see one Redaktionen and one Gunnar Gad.
+- **Accounts with the same name share the bio page.** Accept links the name on posts by all of them, unless one already has its own bio page.
+
+### What you do differently
+- Nothing.
+
+### Good to know
+- If the post already belongs to one of the accounts with that name, it stays with that account. Otherwise the account that already has a bio page is used, or else the one with the most posts.
+- The extra user accounts are not changed or removed, apart from the bio page link (also put in the profile's Website field when that is empty).
+- Tested in a test WordPress with three accounts named Redaktionen. Not yet run on the live sites.
+- Includes 2.34.7 and 2.34.6.
+
+### Older translations
+- Not affected. Bylines on existing posts stay as they are.
+
 ## 2.34.7 – 23 Dec 2026
 
 From "how do we handle it in translate to English?" about content with a strong Danish angle, such as Skiferie.
