@@ -2,6 +2,26 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.10 – 23 Dec 2026
+
+From the Skiferie page: a map of Singapore stood in the section about driving to the ski areas, and the same Utah photo was there twice.
+
+### New
+- **Place pictures no longer uses maps.** The maps Generator draws for the Map box were offered as ordinary new pictures. Now they stay with the page they were made for.
+- **The same photo isn't placed twice.** When a photo is in the Media Library both in full and as a wide crop, only one of them is used on a page. This also counts the page's main picture.
+
+### What you do differently
+- Name a crop like the original with "bred", "wide", "crop" or "kopi" at the end, for example "utah-snowboard" and "utah-snowboard-bred". That is how Generator sees that they are the same photo.
+
+### Good to know
+- Two crops with completely different names can still both be offered. Claude is told not to use both, but may miss it.
+- The Map box itself works as before.
+- Tested in a test WordPress. Not yet run on the live sites.
+- Includes 2.34.6 to 2.34.9.
+
+### Older translations
+- Not affected. Pictures already placed stay until you remove them.
+
 ## 2.34.9 – 23 Dec 2026
 
 From "width in generator may be my settings": the buttons on the right of the steps were cut off.
