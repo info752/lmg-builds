@@ -1,5 +1,29 @@
 # LMG Weekly Link Sweep – release notes
 
+## 1.6.0 – 23 December 2026
+
+### Why
+- The "leftover AI/SEO note" fix of 1.4.0 took plain numbers in tables for notes. On 21 December it removed 147 real numbers from ten posts on traveltalk.dk, and 8 real pieces from posts on worldsporttalk.com. A tool that changes a site must be right every time, and judging language or notes never is. So the Content check no longer changes anything.
+
+### Changed
+- **The Content check is a report. It cannot change a post.** Gone: the fix buttons, "Fix all", "Translate into Danish" and "Translate all in this post" (1.5.0 was never released). You make changes yourself with **Edit**.
+- **Regret stays** for fixes made by 1.4.0, under "Changes made by the old fix buttons". It now puts a piece back only where today's text shows exactly where it was; otherwise it does nothing and says so.
+- **One line per post, in groups**, instead of one line per paragraph: mostly in another language, some paragraphs, picture texts, short lines.
+- Each group says how sure it is. **Fact** is true by construction. **Look** is a judgement: you decide.
+- "It's fine" is now called **Meant to be so**. It hides the line; the post is not touched.
+- Numbers are never notes, and nothing inside a table is. Ordinary sentences starting with "Here is the…" or "Sure," are no longer notes either.
+- Pages in a language folder (/fi/, /se/, /no/) are checked against that language.
+
+### New
+- **Error message shown to readers**: a plugin's technical message in the text.
+- **Words with look-alike letters**: Russian letters inside ordinary words.
+- **Maybe pasted from Google Translate**: the text carries the invisible mark such text often has.
+- **Main picture used more than once**, with the picture and its own name, so you can see if it fits.
+- **Dead links are tested on the site itself**, slowly and in the background: 8 addresses every 15 minutes, one at a time. A link is called dead only after two "not found" answers. If the site is busy, the test stops for 6 hours.
+
+### What you do differently
+- Press **Check content now** once. The old list is not shown any more.
+
 ## 1.4.0 – 19 December 2026
 
 ### New

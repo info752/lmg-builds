@@ -2,6 +2,27 @@
 
 For G and the editors. Newest first.
 
+## 1.5.0 – 23 Dec 2026
+
+### Why
+- "Sure match" was not sure. A dead hotel page under Italy got the category "Italien" as a sure match, because any category or page name in the address counted. Which page replaces a dead one is a judgement, so a person now makes it every time.
+
+### Changed
+- **"Apply all sure suggestions" and "Set every row to" are gone.** Every row starts on "Leave" and no page is chosen for you.
+- **Each idea shows its reason**: same name in the address, had this name before, category with the same name, how many words are in the title, or "the section above it, not the same page".
+- **You see the full list of changes** before anything is saved.
+- **A dead link is tested again, twice, before it is changed.** If the site is busy or answers anything but "not found", nothing is touched.
+- **The page you choose is tested too.** If it does not open, nothing is changed.
+- Orphan posts: "Link all" and "tick all" are gone. Only posts you tick yourself are linked.
+- Translations in other languages are no longer suggested, and rare words count more than common ones.
+
+- **It cannot remove, empty or shorten a text.** Every save compares what readers read before and after. If one word differs, nothing is saved.
+- **Undo does nothing where it is not certain** which of several identical links it once changed.
+- **Detours are only fixed when they end on the same page** (the last part of the address is the same). An old København address that now ends on Danmark works for readers, but writing Danmark into the post would lose what the link was about. Those are listed and left alone.
+
+### The same as before
+- Undo works for every link Link repair has changed, one kind at a time.
+
 ## 1.4.0 – 21 Dec 2026
 
 ### Fixed

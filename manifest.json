@@ -541,11 +541,11 @@
   },
   "name:LMG Weekly Link Sweep": {
    "name": "LMG Weekly Link Sweep",
-   "version": "1.4.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.4.0.zip",
-   "sha256": "22d755d2a315086b7db56e8a4f3aabcc1bad6ac15228c41ee9395e7bbc007666",
+   "version": "1.6.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.6.0.zip",
+   "sha256": "8be41ffa643697ca50a2bb05d5df1f229d56380df8345e5bd6024c019a1c15e2",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-weekly-link-sweep/RELEASE-NOTES.md",
-   "summary": "Weekly Content check: wrong-language paragraphs, leftover AI/SEO notes, staff names in titles and link texts, broken boxes and dead links, each with a fix button, a kept copy and Regret. Includes 1.3.1.",
+   "summary": "The Content check is a report and can no longer change a post; findings in groups marked Fact or Look; dead links confirmed on the site itself (1.6.0).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
@@ -769,11 +769,11 @@
   },
   "lmg-link-repair/lmg-link-repair.php": {
    "name": "LMG Link Repair",
-   "version": "1.4.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-link-repair/lmg-link-repair-1.4.0.zip",
-   "sha256": "262ae043f7789c72345512676b94d9ef4a2d037f1afc1155799b7a11456a9c6e",
+   "version": "1.5.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-link-repair/lmg-link-repair-1.5.0.zip",
+   "sha256": "29350ffd6fe01a96d11405d294afd65027aeccc496b4b30f18c66084d6ad8dbd",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-link-repair/RELEASE-NOTES.md",
-   "summary": "Apply all sure suggestions fixes every dead link in one click, loose matches held back, Undo removes forwards too (1.4.0); clears fixed detours (1.3.3).",
+   "summary": "No more automatic sure suggestions: a person picks every replacement, and no save can remove or shorten text (1.5.0).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
