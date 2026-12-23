@@ -5,8 +5,9 @@ For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worl
 ## 2.34.6 – 23 Dec 2026
 
 - Boxes (Know before you go, At a glance, On the map, Who takes you there): heading, date line, group names and "Read more" are now written in the page's own language in all ten languages. Before, every language but Danish got the English words. English and Danish pages are unchanged.
+- Boxes already in a translation with an English heading are shown with the heading in the page's language. Only the box's own fixed words are swapped, matched exactly; the saved text is not changed. Tested on all 347 published translations of traveltalk.dk and .travel: 5 pages change, each only in the box headings and date line.
 - Edition check: Swedish, Norwegian and Finnish pages on traveltalk.travel that forward to traveltalk.dk on purpose are no longer listed as errors. They are listed only if the traveltalk.dk page does not answer.
-- Edition check: finds box headings in the wrong language on every published translation, not only in the sample.
+- Edition check: texts that only sit in a script and are never shown no longer count as untranslated.
 
 ## 2.34.5
 
