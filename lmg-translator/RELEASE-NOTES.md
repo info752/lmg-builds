@@ -2,6 +2,22 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.12 – 23 Dec 2026
+
+### New
+- **A white spinner on the black panels.** While Do all or a single step was working, the spinner was grey on black and hard to see. It is now a white ring that turns.
+
+### What you do differently
+- Nothing.
+
+### Good to know
+- Only the look changed; the steps work as before.
+- Tested in a test WordPress in a browser, not yet on the live sites.
+- Includes 2.34.6 to 2.34.11.
+
+### Older translations
+- Not affected.
+
 ## 2.34.11 – 23 Dec 2026
 
 From "When will AI take your job?" on think-smarter.net: the Links step told you to press Propose links to this page, but the button wasn't there.
