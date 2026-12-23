@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -468,17 +468,17 @@
   },
   "name:LMG Rejsefilm": {
    "name": "LMG Rejsefilm",
-   "version": "1.1.1",
+   "version": "1.1.2",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
     "vacation-talk.com"
    ],
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-rejsefilm/lmg-rejsefilm-1.1.1.zip",
-   "sha256": "0357f3952ce26e8599ee8c1cd2b903e3fcb198103322eab3a8bfbe4a9ba1815f",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-rejsefilm/lmg-rejsefilm-1.1.2.zip",
+   "sha256": "e462e94d227d74239ff34d57605518f9c8408e0d52da054064c2b12b6ee7cd0d",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-rejsefilm/RELEASE-NOTES.md",
-   "summary": "Every film gets its own watch page so Google can index our videos (Search Console: 'not on a watch page'); opened 10 a day, video sitemap /lmg-video-sitemap.xml, Lens/preview/article links go to the watch pages (22 Dec 2026).",
-   "built_from": "github.com-new fdd0174",
+   "summary": "1.1.2: the video sitemap opens (it answered page not found, Rank Math took the address). Every film gets its own watch page so Google can index our videos (Search Console: 'not on a watch page'); opened 10 a day, video sitemap /lmg-video-sitemap.xml, Lens/preview/article links go to the watch pages (22 Dec 2026).",
+   "built_from": "github.com-new fa11b9c",
    "site_only": "Video library (Traveltalk Lens) runs only on traveltalk.dk, traveltalk.travel and vacation-talk.com; winetalk.dk, worldsporttalk.com and think-smarter.net have no Rejsefilm installed."
   },
   "name:LMG Rejseinteresser Redirects": {

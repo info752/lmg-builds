@@ -1,5 +1,22 @@
 # LMG Rejsefilm – release notes
 
+## 1.1.2 – 23 Dec 2026
+
+**New**
+- The video sitemap, lmg-video-sitemap.xml, now opens. In 1.1.1 it answered "page not found" on all three sites, because Rank Math handles every address that ends in -sitemap.xml and took ours too.
+- The video sitemap is never served from a saved copy, so the films that open each day are in it at once.
+- Saved copies of Lens and the front page are cleared when the update is installed.
+- Film pages: more space between paragraphs, and the link back to the library simply says "All videos".
+
+**What you do differently**
+- Add lmg-video-sitemap.xml under Sitemaps in Search Console on each site, once this version is installed.
+
+**Good to know**
+- Tested on a local WordPress with Rank Math's own sitemap code: 1.1.1 gives "page not found" there too, 1.1.2 opens.
+
+**Older content**
+- Applies automatically. Film pages that are already open keep their address.
+
 ## 1.1.1 – 22 Dec 2026
 
 Replaces 1.1.0 from the same day, which was handed out as a zip but not installed on any site.
