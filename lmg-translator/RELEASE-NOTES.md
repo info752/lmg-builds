@@ -2,6 +2,12 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.6 – 23 Dec 2026
+
+- Boxes (Know before you go, At a glance, On the map, Who takes you there): heading, date line, group names and "Read more" are now written in the page's own language in all ten languages. Before, every language but Danish got the English words. English and Danish pages are unchanged.
+- Edition check: Swedish, Norwegian and Finnish pages on traveltalk.travel that forward to traveltalk.dk on purpose are no longer listed as errors. They are listed only if the traveltalk.dk page does not answer.
+- Edition check: finds box headings in the wrong language on every published translation, not only in the sample.
+
 ## 2.34.5
 
 - Structure: after Put the text in blocks the step no longer stays To do (pictures, groups and boxes that stay classic on purpose no longer count). The button is now called "Put the text in blocks".
