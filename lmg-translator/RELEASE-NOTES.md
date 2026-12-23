@@ -2,6 +2,25 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.9 – 23 Dec 2026
+
+From "width in generator may be my settings": the buttons on the right of the steps were cut off.
+
+### New
+- **The steps always fit their box.** The buttons on the right are fully visible with the side column open, in a smaller window and at full width.
+
+### What you do differently
+- Nothing. It was not a setting. If the old layout still shows right after the update, reload the page once.
+
+### Good to know
+- When the box is narrow, the text column gets narrower and long web addresses break over more lines. When it is very narrow, each step is stacked, as before.
+- Only the layout changed.
+- Tested in a test WordPress with the Skiferie page and its English translation, at window widths from 700 to 1,920, in both editors. Not yet seen on the live sites.
+- Includes 2.34.6 to 2.34.8.
+
+### Older translations
+- Not affected.
+
 ## 2.34.8 – 23 Dec 2026
 
 From "Multiple choice repeated": the byline choice in the AI answers step showed "Redaktionen" three times.
