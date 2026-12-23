@@ -622,6 +622,19 @@
     "think-smarter.net"
    ]
   },
+  "lmg-homepage-hero/lmg-homepage-hero.php": {
+   "name": "LMG Homepage Hero",
+   "version": "1.1.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-homepage-hero/lmg-homepage-hero-1.1.0.zip",
+   "sha256": "6f4765e254f22ae7f4b5969201d475ce6aa65b0ea9e4ca0f31c74a5966dd1dcc",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-homepage-hero/RELEASE-NOTES.md",
+   "summary": "A new post is the big top story for 7 days, then the spot changes daily between the five newest posts (23 Dec 2026).",
+   "built_from": "github.com-new f8327ec",
+   "sites": [
+    "think-smarter.net"
+   ],
+   "site_only": "Big top story on the think-smarter.net front page: no other site runs this plugin (checked 23 Dec 2026)."
+  },
   "name:TT Front Hero": {
    "name": "TT Front Hero",
    "version": "1.6.4",
