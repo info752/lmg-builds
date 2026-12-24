@@ -6,6 +6,7 @@
 - **Wikimedia pictures** get the licence "Wikimedia Commons (CC licence, name required)", with the author where one is written.
 - "Foto af en strand" (what the picture shows) is no longer read as a photographer.
 - Pictures credited in the caption get their licence filled in when the credit tells it (Unsplash, Pexels, Wikimedia …).
+- The one-click and bulk stock credit now sets the licence "Licensed stock photo" (it said Getty before).
 - **Undo** never removes a credit typed after the copy was made.
 - The work now runs in the background, not while admin pages load. Pictures already handled by 1.2.1 or 1.2.2 are checked once more.
 
