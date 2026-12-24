@@ -1,11 +1,20 @@
 # LMG Image Credits – release notes
 
+## 1.2.3 – 24 Dec 2026
+
+- **The photographer's name is kept.** When a picture is credited in several places, the fullest credit wins: "Henry Ren/Unsplash" from an article instead of only "Unsplash" from the alt text. "Image: …" and "Bild: …" are understood too, and "(CC BY-SA 4.0)" keeps its bracket.
+- **Wikimedia pictures** get the licence "Wikimedia Commons (CC licence, name required)", with the author where one is written.
+- "Foto af en strand" (what the picture shows) is no longer read as a photographer.
+- Pictures credited in the caption get their licence filled in when the credit tells it (Unsplash, Pexels, Wikimedia …).
+- The one-click and bulk stock credit now sets the licence "Licensed stock photo" (it said Getty before).
+- **Undo** never removes a credit typed after the copy was made.
+- The work now runs in the background, not while admin pages load. Pictures already handled by 1.2.1 or 1.2.2 are checked once more.
+
 ## 1.2.2 – 17 Dec 2026
 
 - **Credits written in the wrong field are found first.** Before a picture gets the preset, the plugin looks for a credit in its title, alt text, description, camera data, file name and in captions inside published articles ("Foto: …", "Photo by …", "©…", Unsplash, Getty …). If it finds one, that credit is copied into **Photo credit** instead of the preset. The original text stays where it is.
 - **Pictures that already got the preset from 1.2.1 are checked again.** Where the preset is still unchanged and a credit is found in another field, the found credit replaces the preset.
 - Image check → Settings shows how many credits were found this way. **Undo** also takes those copies off again.
-- Count on 17 Dec (outside read): about 200 .dk pictures and 54 .travel pictures have a credit in another field, plus 59 / 30 pictures credited only in an article caption.
 
 ## 1.2.1 – 16 Dec 2026
 

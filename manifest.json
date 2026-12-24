@@ -854,12 +854,12 @@
   },
   "lmg-image-credits/lmg-image-credits.php": {
    "name": "LMG Image Credits",
-   "version": "1.2.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.2.2.zip",
-   "sha256": "16e05b145b0ab843abb80c4b056e73e80000f76dc08069e9f920aad3c085ebd7",
+   "version": "1.2.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-image-credits/lmg-image-credits-1.2.3.zip",
+   "sha256": "7048163ace71e72df0024d584607ba7fa6217652059d55f4f5998d398a50c4a7",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-image-credits/RELEASE-NOTES.md",
-   "summary": "1.2.2: pictures preset by 1.2.1 are re-checked, and before any preset, credits written in the title, alt, description, camera data, file name or an article caption are copied into Photo credit (originals untouched, Undo). 1.2.1: preset \"Foto: Licenseret stockfoto\"/\"Photo: Licensed stock photo\" + licence \"Licensed stock photo\" on every picture without a credit. Admin only, nothing on the site.",
-   "built_from": "1.2.1 zip + found_elsewhere (core), preset copy step + re-check of 1.2.1 presets, on_upload check",
+   "summary": "1.2.3: the fullest credit wins (photographer names kept), Wikimedia pictures get the CC licence, Undo never removes a typed credit, work runs in the background instead of on admin pages, pictures handled by 1.2.1/1.2.2 are checked once more. 1.2.2: pictures preset by 1.2.1 are re-checked, and before any preset, credits written in the title, alt, description, camera data, file name or an article caption are copied into Photo credit (originals untouched, Undo). 1.2.1: preset \"Foto: Licenseret stockfoto\"/\"Photo: Licensed stock photo\" + licence \"Licensed stock photo\" on every picture without a credit. Admin only, nothing on the site.",
+   "built_from": "1.2.2 zip + core (from_caption, strength, found_elsewhere), preset class moved to WP-Cron",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
