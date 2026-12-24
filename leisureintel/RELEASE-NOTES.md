@@ -1,5 +1,9 @@
 # LeisureIntel – release notes
 
+## 3.14.3 – 24 Dec 2026
+
+- LMG Weekly Link Sweep is now called LMG Sweep. Its screen stays in the same place in the Health hub and under Insight → SEO. Nothing else changed.
+
 ## 3.14.2 – 22 Dec 2026
 
 From "we need Intel on vacation too".

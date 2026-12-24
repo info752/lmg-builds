@@ -1,4 +1,39 @@
-# LMG Weekly Link Sweep – release notes
+# LMG Sweep – release notes
+
+## 1.7.0 – 24 December 2026
+
+### New
+- **Every finding says who can fix it.** "Claude, you approve" means the fix is made and waits for your yes. "Only you" means Claude cannot do it, and says why.
+- **Suggested fixes, old and new side by side.** Press **See the suggested fix** on a post, or **Show the suggestions for all posts** on a group. For each one: **Approve**, **Change the words first**, or **Leave it as it is**.
+- **What Claude can suggest:** a translation of text, short lines and picture texts in the wrong language; a dead link pointed at the page's new address, or taken off with the words kept; empty links; broken boxes; staff names; leftover notes and filler text; Russian look-alike letters; menu links that take a detour.
+- **Picture texts that do not fit the picture.** Press **Let Claude look at the pictures** and it reads the pictures and their texts, 10 posts at a time, and suggests a text that fits.
+- **Undo** on every change, right away or later under "Changes made with Sweep".
+
+### Changed
+- Codes such as [video …] and web addresses no longer count as English text (the Tour de France post).
+
+### What you do differently
+- After updating, press **Check content now** once in Tools → Sweep.
+
+### Good to know
+- Nothing changes by itself. The weekly check still only reads. A post changes only when you press Approve, one post at a time.
+- "Approve all" takes only the ones shown on the screen. A fix that removes words, or where a number differs, is always approved by itself.
+- A translation that loses a link, picture or code is thrown away and shown as "Only you".
+- If the post has changed since the suggestion, or is open in the editor with someone else, nothing is saved.
+- Pages made in Elementor are "Only you": change them there.
+- Translations and the picture check use the Generator's Claude key. The other suggestions cost nothing.
+
+## 1.6.2 – 24 December 2026
+
+### New
+- **New name: Sweep.** LMG Weekly Link Sweep is now LMG Sweep in the plugin list, and Tools → Link sweep is now Tools → Sweep. It finds more than links: English text, leftover notes, broken boxes and traffic problems too.
+
+### What you do differently
+- Look for **Sweep** under Tools. Old bookmarks still work.
+
+### Good to know
+- Only the name changed. The checks, reports, settings and weekly schedule are the same.
+- Older notes below still say "Link sweep".
 
 ## 1.6.1 – 23 December 2026
 
