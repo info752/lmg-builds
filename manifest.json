@@ -541,11 +541,11 @@
   },
   "lmg-weekly-link-sweep/lmg-weekly-link-sweep.php": {
    "name": "LMG Sweep",
-   "version": "1.6.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.6.2.zip",
-   "sha256": "314727ea5d7379bafa8708da0a9ff800d93fbf2bdf1a288cb2c4d2ccea487074",
+   "version": "1.7.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.7.0.zip",
+   "sha256": "3cee86fa6d053f76b72e697cbd1ba7019961359f7aa5ce6c25b3cd3a2806efdf",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-weekly-link-sweep/RELEASE-NOTES.md",
-   "summary": "LMG Weekly Link Sweep is now called LMG Sweep (Tools → Sweep); only the name changed (1.6.2). The dead link test no longer gets stuck; error messages printed by a plugin and Lorem ipsum filler text are found; links with a missing slash are listed (1.6.1).",
+   "summary": "New name: Sweep (Tools → Sweep). Every finding says who can fix it: what Claude can fix is shown as a finished change, old and new side by side, and nothing changes until you approve; what only you can fix says why. Undo on every change. New check: picture texts that do not fit the picture (1.7.0).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
