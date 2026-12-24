@@ -9,7 +9,8 @@ From the night of 24 Dec: LMG Generator was put back on traveltalk.travel and wo
 ### New
 - **The reason is kept.** When a check fails, the log, the red notice and the e-mail say why: the error text or the HTTP code, and how many seconds it took.
 - **One more try.** When a page gives no answer at all, the site is asked a third time, 30 seconds later, before the old version is put back.
-- **The plugin isn't blamed when the site stays silent.** If there is still no answer with the old version back, the night run stops, and that version is tried once more the next night. If the same happens again, it is held, as before.
+- **The plugin isn't blamed when the site stays silent.** If there is still no answer with the old version back, the log says so, and that version is tried again the next nights, after the other plugins. It is held only after three such nights in a row.
+- **The other plugins get their turn.** When a night run stops because the site doesn't answer, or the server cuts it off, it goes on 50 minutes later with the plugins it had not reached. If the site still doesn't answer then, they wait for the next night.
 
 ### What you do differently
 - Nothing.
@@ -19,7 +20,7 @@ From the night of 24 Dec: LMG Generator was put back on traveltalk.travel and wo
 - A page that hangs because of a plugin can now stay up to about a minute longer before the old version is back.
 - Versions already held stay held. This does not try Generator again on the two sites.
 - It does not explain last night. It shows the reason if it happens again.
-- Tested in a test WordPress with staged answers: good update, no answer that recovers, no answer two nights in a row, a plugin that hangs the front page, a PHP error, and a silent site before the run. Not yet run on the live sites.
+- Tested in a test WordPress with staged answers: good update, no answer that recovers, no answer three nights in a row, a run that is cut off halfway and picked up again, a plugin that hangs the front page, a PHP error, and a silent site before the later part. Not yet run on the live sites.
 
 ## 1.5.0 – 21 Dec 2026
 
