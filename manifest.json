@@ -195,11 +195,11 @@
   },
   "name:LeisureIntel": {
    "name": "LeisureIntel",
-   "version": "3.14.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.14.2.zip",
-   "sha256": "1d29a492ae6c8dbc860efb51f0527781b13f08b75ab3123ed0e158294afc2667",
+   "version": "3.14.3",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.14.3.zip",
+   "sha256": "93a2c38c49ce50614aef684dc154fb0c1a704ad1da1a938f208218069a28e628",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
-   "summary": "3.14.2: vacation-talk.com gets its own profile (English, value-for-money role, its own Analytics) instead of running as traveltalk.dk; nothing changes on the other sites. 3.14.1: Suggest on traveltalk.dk / .travel. One click in Posts sends an Intel idea to the sister site, whose Intel rewrites it for its own language and readers (not a translation) and files it under Intel suggestions. Needs the shared key (Pitch facts). 3.14.0: fresh facts. Every Intel prompt gets today's date and judges places by their latest situation; facts 3+ years old are marked \"(as of YYYY)\" with an orange \"N years old — check\" badge; Opportunity and partner verdicts may confirm a place with up to 2 web searches (monthly cap, Settings → Fresh facts). Posts list gets \"Intel suggestions (N)\" next to Drafts; Drafts no longer counts unwritten Intel briefs. 3.13.0: new LMG Insight → Results: social & mail (what works on Facebook, Instagram, YouTube, X and the newsletter, schedule per platform, GA4 visits and conversions; weekly cron). 3.12.1: admin pages no longer freeze once a day. The publishing-rhythm check (about 20 calls to the sister sites, measured 16 s on .travel) runs in the background twice a day instead of on the first admin page; the Publishing rhythm screen shows the stored numbers. 3.12.0: all LMG plugins grouped under four menus (LMG Health, LMG Content, LMG Business, LMG Insight) with an overview per group and an SEO page in Insight; only the menu changes, old places hidden, Menu grouping screen to move plugins or switch off. 3.11.0: Movers tab.",
+   "summary": "3.14.3: LMG Sweep (was LMG Weekly Link Sweep) keeps its place in the hubs. 3.14.2: vacation-talk.com gets its own profile (English, value-for-money role, its own Analytics) instead of running as traveltalk.dk; nothing changes on the other sites. 3.14.1: Suggest on traveltalk.dk / .travel. One click in Posts sends an Intel idea to the sister site, whose Intel rewrites it for its own language and readers (not a translation) and files it under Intel suggestions. Needs the shared key (Pitch facts). 3.14.0: fresh facts. Every Intel prompt gets today's date and judges places by their latest situation; facts 3+ years old are marked \"(as of YYYY)\" with an orange \"N years old — check\" badge; Opportunity and partner verdicts may confirm a place with up to 2 web searches (monthly cap, Settings → Fresh facts). Posts list gets \"Intel suggestions (N)\" next to Drafts; Drafts no longer counts unwritten Intel briefs. 3.13.0: new LMG Insight → Results: social & mail (what works on Facebook, Instagram, YouTube, X and the newsletter, schedule per platform, GA4 visits and conversions; weekly cron). 3.12.1: admin pages no longer freeze once a day. The publishing-rhythm check (about 20 calls to the sister sites, measured 16 s on .travel) runs in the background twice a day instead of on the first admin page; the Publishing rhythm screen shows the stored numbers. 3.12.0: all LMG plugins grouped under four menus (LMG Health, LMG Content, LMG Business, LMG Insight) with an overview per group and an SEO page in Insight; only the menu changes, old places hidden, Menu grouping screen to move plugins or switch off. 3.11.0: Movers tab.",
    "built_from": "leisureintel-3.14.1.zip (PR #136) + li-i18n.php (profile, one-time upgrade), li-editorial-standards.php (vacation_talk voice), class-li-claude.php (brand name), leisureintel.php (version)",
    "sites": [
     "traveltalk.dk",
@@ -539,13 +539,13 @@
     "vacation-talk.com"
    ]
   },
-  "name:LMG Weekly Link Sweep": {
-   "name": "LMG Weekly Link Sweep",
-   "version": "1.6.1",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.6.1.zip",
-   "sha256": "94ec8c6b8c4805d039eb342c8b766cd611a58c39544b03dc3ade2848bdfb03f5",
+  "lmg-weekly-link-sweep/lmg-weekly-link-sweep.php": {
+   "name": "LMG Sweep",
+   "version": "1.6.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-weekly-link-sweep/lmg-weekly-link-sweep-1.6.2.zip",
+   "sha256": "314727ea5d7379bafa8708da0a9ff800d93fbf2bdf1a288cb2c4d2ccea487074",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-weekly-link-sweep/RELEASE-NOTES.md",
-   "summary": "The dead link test no longer gets stuck; error messages printed by a plugin and Lorem ipsum filler text are found; links with a missing slash are listed (1.6.1).",
+   "summary": "LMG Weekly Link Sweep is now called LMG Sweep (Tools → Sweep); only the name changed (1.6.2). The dead link test no longer gets stuck; error messages printed by a plugin and Lorem ipsum filler text are found; links with a missing slash are listed (1.6.1).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

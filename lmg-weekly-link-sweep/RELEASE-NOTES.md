@@ -1,4 +1,16 @@
-# LMG Weekly Link Sweep – release notes
+# LMG Sweep – release notes
+
+## 1.6.2 – 24 December 2026
+
+### New
+- **New name: Sweep.** LMG Weekly Link Sweep is now LMG Sweep in the plugin list, and Tools → Link sweep is now Tools → Sweep. It finds more than links: English text, leftover notes, broken boxes and traffic problems too.
+
+### What you do differently
+- Look for **Sweep** under Tools. Old bookmarks still work.
+
+### Good to know
+- Only the name changed. The checks, reports, settings and weekly schedule are the same.
+- Older notes below still say "Link sweep".
 
 ## 1.6.1 – 23 December 2026
 
