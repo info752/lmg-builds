@@ -2,6 +2,25 @@
 
 For G and the editors. Newest first.
 
+## 1.5.1 – 24 Dec 2026
+
+From the night of 24 Dec: LMG Generator was put back on traveltalk.travel and worldsporttalk.com because the front page gave no answer. It still gave none with the old version back, and the Updater had not kept the reason.
+
+### New
+- **The reason is kept.** When a check fails, the log, the red notice and the e-mail say why: the error text or the HTTP code, and how many seconds it took.
+- **One more try.** When a page gives no answer at all, the site is asked a third time, 30 seconds later, before the old version is put back.
+- **The plugin isn't blamed when the site stays silent.** If there is still no answer with the old version back, the night run stops, and that version is tried once more the next night. If the same happens again, it is held, as before.
+
+### What you do differently
+- Nothing.
+
+### Good to know
+- A real error page (PHP fatal, HTTP 500) is handled as before: the old version is put back within seconds and held.
+- A page that hangs because of a plugin can now stay up to about a minute longer before the old version is back.
+- Versions already held stay held. This does not try Generator again on the two sites.
+- It does not explain last night. It shows the reason if it happens again.
+- Tested in a test WordPress with staged answers: good update, no answer that recovers, no answer two nights in a row, a plugin that hangs the front page, a PHP error, and a silent site before the run. Not yet run on the live sites.
+
 ## 1.5.0 – 21 Dec 2026
 
 ### New
