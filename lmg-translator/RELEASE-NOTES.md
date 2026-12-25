@@ -2,6 +2,27 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.34.13 – 25 Dec 2026
+
+### New
+- **Propose links to this page works on drafts too.** Until now the button only came after publishing, so a new post went live with no pages linking to it.
+- **The links wait until you publish.** The ones you accept are listed in the Links step under "Waiting for publish", with the page and the sentence. When the post is published, also when it is scheduled, they go into those pages by themselves. No live page links to a draft.
+
+### What you do differently
+- On a draft, press Propose links to this page in the Links step, tick, then Use these. If links out are still missing, the button is under More.
+- Changed your mind? Press Drop next to a waiting link.
+
+### Good to know
+- For a supporting post, the pillar is asked first.
+- If a sentence was changed before you publish, that page is left alone and the Links step says so in red.
+- Regret in the Links step takes the links out of the other pages again.
+- Do all on a draft also prepares these links. Regret the whole run drops them.
+- Tested in a test WordPress with made-up Claude answers. Not yet run on the live sites, and not tested on a translation draft.
+- Includes 2.34.6 to 2.34.12.
+
+### Older translations
+- Not affected.
+
 ## 2.34.12 – 23 Dec 2026
 
 ### New
