@@ -2,6 +2,25 @@
 
 For editors on traveltalk.dk, traveltalk.travel, winetalk.dk and worldsporttalk.com. Newest first.
 
+## 0.9.3 – 25 Dec 2026
+
+### Fixed
+- **Asking about Norway no longer brings up Austria.** Aianna searched for the exact word the reader typed. The pages on traveltalk.dk say "Norge" and "skiferie", so "Norway skiing" missed our Norway ski guide and she offered Austrian ski articles instead. She now knows about 175 countries and places in both Danish and English, plus the common topic words (ski, golf, wine, beach, road trip and so on).
+- **The country's own page comes first**, then our articles about that country, then general ones. Articles about another country are left out, unless the reader compares two ("is Norway cheaper than Austria?").
+- **"5 hurtige spørgsmål" is no longer offered for the wrong country.** She offered the questions for Danmark or Østrig if those names merely appeared in her answer about Norway.
+- A reader on the Austria page who asks about Norway gets Norway.
+
+### What you do differently
+- Nothing. It installs with the night update or "Update all now" (Tools → LMG Updates). Then purge the cache.
+
+### Good to know
+- On traveltalk.travel, Danish names now work too ("Norge" finds Norway).
+- On winetalk.dk and worldsporttalk.com she also understands both languages, but no articles are left out there.
+- Tested on a test WordPress with the published articles from both travel sites: Norway, Sweden, Austria, Italy and Spain, six ways of asking each. The answers themselves were written by a stand-in for Claude, and the .dk search by a stand-in for Relevanssi. Not yet seen on the live sites.
+
+### Older content
+- Not affected. No article is changed.
+
 ## 0.9.2 – 14 Nov 2026
 
 ### New
