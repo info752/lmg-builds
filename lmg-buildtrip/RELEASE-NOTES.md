@@ -1,5 +1,21 @@
 # LMG BuildTrip – release notes
 
+## 1.8.0 – 25 December 2026
+
+### New
+- **BuildTrip works on vacation-talk.com.** It used to need one "Destinations" category above all countries. Where a site has none, it now reads the continents (Africa, Asia, Europe, Middle East and so on) as they are. No category or web address is changed. Top categories that are not world regions (Airlines, Hotels, Travel ideas) are left out.
+- **The site's own name in reader texts.** Emails, notes and the newsletter tick said "Traveltalk" on every site. On vacation-talk.com they now use that site's name. Unchanged on the Traveltalk sites.
+
+### What you do differently
+- traveltalk.dk and traveltalk.travel: nothing.
+- vacation-talk.com: after the update, open BuildTrip → Settings. It lists the continents it found. Readers see nothing new until a builder page is published and a provider is approved under Overview.
+
+### Good to know
+- vacation-talk.com goes from 1.3.0 straight to 1.8.0. Money boxes were switched off there, so the booking boxes and agency-name links from 1.4 to 1.6 stay off too. Switch them on under BuildTrip → Money boxes when you want them.
+
+### Older content
+Not affected.
+
 ## 1.7.0 – 21 December 2026
 
 ### New
