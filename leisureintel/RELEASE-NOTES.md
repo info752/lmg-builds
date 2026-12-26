@@ -1,5 +1,68 @@
 # LeisureIntel – release notes
 
+## 3.17.0 – 26 Dec 2026
+
+From "he should maintain reading right for Intel to use the tool for sales". Includes everything in 3.15.0 and 3.16.0.
+
+**New: reading access for sales**
+- A person who is not an administrator can now read LMG Insight: Pitch facts with the Teaser and Full downloads, Movers, Results (social and mail), Visitor flow, Backlinks and Publishing rhythm.
+- They see finished numbers only. Settings, keys, forms and buttons that run, save or cost money are not on their pages, and they cannot start them another way.
+- An administrator gives or removes the access under LMG Insight → LeisureIntel → Settings → Access control, with the person's e-mail address.
+
+**Fixed: Editors get their plugin menus back**
+- Since the LMG menus were grouped under Health, Content, Business and Insight, Editors could no longer see Generator, BuildTrip, Fly There, LMG SEO, the social post queue and Publishing in the left menu. They now see them in their normal places again. Administrators see the four groups as before.
+
+**What you do differently**
+- Administrators: nothing.
+- Editors: look for Generator and the other tools directly in the left menu.
+- Sales: open LMG Insight → Pitch facts, choose the destination, read the numbers and download the Teaser or the Full version.
+
+**Good to know**
+- A salesperson cannot make a new pitch or update the numbers; an administrator does that. Outreach, Partner-fit, the Idea bank and the AI analyses stay with administrators.
+- A salesperson's download is noted on the pitch with the person's login, as for everyone else.
+- Tested in a local WordPress with the other LMG plugins: every reading page, all downloads, every button's action tried as a reader and refused, and the administrator's menu is the same as before. Not tested on the live sites.
+
+**Older content**
+- Not affected. Pitches, reports and settings stay as they are, and nobody gets reading access until an administrator gives it.
+
+## 3.16.0 – 26 Dec 2026
+
+From "important to get on top of things /intel" and "Add both". Includes everything in 3.15.0.
+
+**New: Brand watch (LMG Insight → Movers)**
+- Shows our position in Google for our own name, week by week: position, days as number 1, impressions, clicks, and what happened that week (Google updates, saves of the front page).
+- traveltalk.dk raises an alert when it is not first two weeks in a row. The alert goes away by itself when we are first again.
+- The other sites have the same table with the alert off. Turn it on, or change the name and its spellings, in the Movers settings.
+- The All sites table has a new column, Our own name, so .dk and .travel stand next to each other.
+
+**New: where the Facebook followers live (LMG Insight → Results: social & mail)**
+- Top ten countries per Facebook Page, with followers, share, and the share four weeks ago.
+- Facebook gives the countries only to a connection with the read_insights permission. Until the Page is connected that way, the screen says what is missing.
+
+**Good to know**
+- Both run in the existing weekly checks (Monday and Wednesday), never while a page loads. No cost, nothing changes for readers.
+- Search Console is a few days behind and leaves out rare searches. A week without data is shown as such and never judged.
+- Tested in a local WordPress with made-up rows and made-up Facebook answers. Not run on a live site yet.
+
+## 3.15.0 – 26 Dec 2026
+
+From "yes to daily update page".
+
+**New: Intel reads Google's own update page every day**
+- Google lists every ranking update on its status page. Each site now reads that page once a day, in the background.
+- You get an alert when an update is announced, when it starts and when it is finished. One alert per update: the newest news replaces the older one. Faults at Google (indexing, crawling, ranking) are reported the same way.
+- While an update runs, and for seven days after it ends, the Dashboard, LeisureIntel and Generator screens show one calm line about it. "Hide this" removes it for you.
+- LMG Insight → Movers starts with a new box, Google's calendar: what ran, when it started and when it finished.
+- Movers uses the same dates by itself when it explains why the numbers moved.
+
+**What you do differently**
+- Nothing. You no longer have to type Google's update dates in the Movers settings. Dates you typed there still count, and win over Google's.
+
+**Good to know**
+- It only tells. It changes no posts, stops no publishing and costs nothing.
+- If Google's page cannot be read, the last good list stays and Movers says so.
+- Tested in a local WordPress with Google's real list and with made-up cases: announced, running, finished, a fault, no answer and a changed format. Not run on a live site yet.
+
 ## 3.14.3 – 24 Dec 2026
 
 - LMG Weekly Link Sweep is now called LMG Sweep. Its screen stays in the same place in the Health hub and under Insight → SEO. Nothing else changed.
