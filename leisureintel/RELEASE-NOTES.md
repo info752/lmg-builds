@@ -1,5 +1,30 @@
 # LeisureIntel – release notes
 
+## 3.17.0 – 26 Dec 2026
+
+From "he should maintain reading right for Intel to use the tool for sales". Includes everything in 3.15.0 and 3.16.0.
+
+**New: reading access for sales**
+- A person who is not an administrator can now read LMG Insight: Pitch facts with the Teaser and Full downloads, Movers, Results (social and mail), Visitor flow, Backlinks and Publishing rhythm.
+- They see finished numbers only. Settings, keys, forms and buttons that run, save or cost money are not on their pages, and they cannot start them another way.
+- An administrator gives or removes the access under LMG Insight → LeisureIntel → Settings → Access control, with the person's e-mail address.
+
+**Fixed: Editors get their plugin menus back**
+- Since the LMG menus were grouped under Health, Content, Business and Insight, Editors could no longer see Generator, BuildTrip, Fly There, LMG SEO, the social post queue and Publishing in the left menu. They now see them in their normal places again. Administrators see the four groups as before.
+
+**What you do differently**
+- Administrators: nothing.
+- Editors: look for Generator and the other tools directly in the left menu.
+- Sales: open LMG Insight → Pitch facts, choose the destination, read the numbers and download the Teaser or the Full version.
+
+**Good to know**
+- A salesperson cannot make a new pitch or update the numbers; an administrator does that. Outreach, Partner-fit, the Idea bank and the AI analyses stay with administrators.
+- A salesperson's download is noted on the pitch with the person's login, as for everyone else.
+- Tested in a local WordPress with the other LMG plugins: every reading page, all downloads, every button's action tried as a reader and refused, and the administrator's menu is the same as before. Not tested on the live sites.
+
+**Older content**
+- Not affected. Pitches, reports and settings stay as they are, and nobody gets reading access until an administrator gives it.
+
 ## 3.16.0 – 26 Dec 2026
 
 From "important to get on top of things /intel" and "Add both". Includes everything in 3.15.0.
