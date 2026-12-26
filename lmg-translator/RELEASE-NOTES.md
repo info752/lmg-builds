@@ -2,6 +2,25 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.35.0 – 26 Dec 2026
+
+### New
+- **The menu on language pages leads only to pages in that language.** On the German, French, Spanish and Italian pages of traveltalk.travel, and the Swedish, Norwegian and Finnish pages of traveltalk.dk, every entry used to open the English or Danish page. An entry now opens the page in the reader's language, and entries without one are left out.
+- **One clearly marked line to the rest.** The destinations dropdown ends with, for example, "Alle Reiseziele (auf Englisch)".
+- **The Edition check looks at the menu too.** It lists entries that lead to an unpublished page, to another language or to another site.
+
+### What you do differently
+- Nothing. A new translation joins the menu by itself when it is published, if its destination is in the main menu.
+
+### Good to know
+- The language button top right is unchanged. The English menu on .travel and the Danish menu on .dk are unchanged.
+- The saved menu is never changed. To get the full menu back on language pages, untick "Menu on language pages" in the Generator settings.
+- Tested in a test WordPress with copies of the menus and the translations from both sites. Not yet run on the live sites.
+- Includes 2.34.6 to 2.34.13.
+
+### Older translations
+- Included, as long as they are published.
+
 ## 2.34.13 – 25 Dec 2026
 
 ### New
