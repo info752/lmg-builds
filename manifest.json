@@ -21,11 +21,11 @@
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
    "name": "LMG Leisure Family",
-   "version": "1.7.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.7.2.zip",
-   "sha256": "749f5b68f4fe81bcce7ffe14f846d5db7ebb14f1d99f9042621a0f9717038ca8",
+   "version": "1.8.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.8.0.zip",
+   "sha256": "2c8ed3830a39c602a7324beec063dcdc1fca395e4b874cbdaebe77895b9f1651",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
-   "summary": "X icon on worldsporttalk.com goes to @WorldSportTalk_. Also: The Leisure Family block also under translated articles (Generator); Settings → General picks where; per-post hide switch (plus 1.6 centred pages, LinkedIn icon; wrong X profile links removed).",
+   "summary": "The family cards can be switched off per site (Settings \u2192 General) while the film line, picture spacing and social icons stay. Fixes the oversized first letter on vacation-talk.com. Nothing is switched off by the update itself.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
