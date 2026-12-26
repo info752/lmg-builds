@@ -811,17 +811,18 @@
   },
   "lmg-buildtrip/lmg-buildtrip.php": {
    "name": "LMG BuildTrip",
-   "version": "1.7.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.7.0.zip",
-   "sha256": "5c6efad8edafc049f74e5632d2dda337fd2bf58c06dcecc33ce5d90a4a95cc8a",
+   "version": "1.8.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-buildtrip/lmg-buildtrip-1.8.0.zip",
+   "sha256": "d2ab9607fdc6359d1302837a36f22dac9e953e40f1e83d1ec75aaad706395c70",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-buildtrip/RELEASE-NOTES.md",
-   "summary": "Byg din rejse: \"kommer januar 2027\" on unmapped transport, \"Vis mig vejledende prisforslag\" with dated guide prices per provider and destination, plan link to share, \"Få planen på mail\" with destination watch (email-confirmed, weekly news + reminder before travel, off until switched on), BuildTrip → Requests.",
-   "built_from": "lmg-buildtrip-1.6.0 + guide prices, send/share plan, destination watch (source in this zip)",
+   "summary": "BuildTrip works on vacation-talk.com: where a site has no \"Destinations\" category it reads the continents as they are. Reader texts use the site's own name. No change for readers on .dk and .travel.",
+   "built_from": "lmg-buildtrip-1.7.0 + top-level continents, site name in reader texts (source in this zip)",
    "sites": [
     "traveltalk.dk",
-    "traveltalk.travel"
+    "traveltalk.travel",
+    "vacation-talk.com"
    ],
-   "site_only": "Travel provider finder: runs on the two travel sites only (Gunnar 10 Dec 2026, .dk first)."
+   "site_only": "Travel provider finder: runs on the three travel sites only (Gunnar 10 Dec 2026; vacation-talk.com added 25 Dec 2026)."
   },
   "lmg-trends/lmg-trends.php": {
    "name": "LMG Trends",
