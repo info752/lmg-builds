@@ -1,5 +1,24 @@
 # LeisureIntel – release notes
 
+## 3.16.0 – 26 Dec 2026
+
+From "important to get on top of things /intel" and "Add both". Includes everything in 3.15.0.
+
+**New: Brand watch (LMG Insight → Movers)**
+- Shows our position in Google for our own name, week by week: position, days as number 1, impressions, clicks, and what happened that week (Google updates, saves of the front page).
+- traveltalk.dk raises an alert when it is not first two weeks in a row. The alert goes away by itself when we are first again.
+- The other sites have the same table with the alert off. Turn it on, or change the name and its spellings, in the Movers settings.
+- The All sites table has a new column, Our own name, so .dk and .travel stand next to each other.
+
+**New: where the Facebook followers live (LMG Insight → Results: social & mail)**
+- Top ten countries per Facebook Page, with followers, share, and the share four weeks ago.
+- Facebook gives the countries only to a connection with the read_insights permission. Until the Page is connected that way, the screen says what is missing.
+
+**Good to know**
+- Both run in the existing weekly checks (Monday and Wednesday), never while a page loads. No cost, nothing changes for readers.
+- Search Console is a few days behind and leaves out rare searches. A week without data is shown as such and never judged.
+- Tested in a local WordPress with made-up rows and made-up Facebook answers. Not run on a live site yet.
+
 ## 3.15.0 – 26 Dec 2026
 
 From "yes to daily update page".
