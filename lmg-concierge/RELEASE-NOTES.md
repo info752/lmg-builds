@@ -2,6 +2,26 @@
 
 For editors on traveltalk.dk, traveltalk.travel, winetalk.dk and worldsporttalk.com. Newest first.
 
+## 0.9.4 – 26 Dec 2026
+
+### Fixed
+- **Cleaner Danish on traveltalk.dk.** Aianna mixed Norwegian and Swedish words into her Danish ("vakreste", "strekker seg"). The main cause is the Claude model she ran on, Haiku 4.5. On traveltalk.dk this version switches her to Claude Sonnet 5.6 and gives her a stricter rule about correct Danish.
+- **She no longer reads our Norwegian, Swedish and Finnish pages for a Danish or English question.** Those pages are still used when the reader writes Norwegian, Swedish or Finnish.
+- **A short pause on the site is less likely to cost the reader an answer.** If the site does not answer, she now tries twice more, after about 2 and 6 seconds, instead of once.
+
+### What you do differently
+- Nothing. It installs with the night update or "Update all now" (Tools → LMG Updates). Then purge the cache.
+- To go back to the old model, write claude-haiku-4-5 in Værktøjer → Aianna → Model. The update does not change it again.
+
+### Good to know
+- **She costs more per question**: about 1 to 2 US cents, against about half a cent before. With 24 questions in the last 60 days that is under 1 dollar for two months. The monthly limit is not changed.
+- Only traveltalk.dk changes model, and only if Haiku 4.5 is chosen there. The other sites keep theirs.
+- In a trial with six questions on traveltalk.dk, Sonnet 5.6 with a language rule made no Danish mistakes that we could find, and answered in 4 to 6 seconds. The final wording of the rule, and the finished update, have not yet been tried with the real Claude.
+- On 26 December around 07:00 Danish time both travel sites did not answer for a short while. The cause was not found, so it can happen again.
+
+### Older content
+- Not affected. No article is changed.
+
 ## 0.9.3 – 25 Dec 2026
 
 ### Fixed

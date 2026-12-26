@@ -37,11 +37,11 @@
   },
   "lmg-concierge/lmg-concierge.php": {
    "name": "LMG Concierge (Aianna)",
-   "version": "0.9.3",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-concierge/lmg-concierge-0.9.3.zip",
-   "sha256": "4fd82fee84d7cd1444da3a0d062e0150a5ba213aeb9c27de821055ee6c14a178",
+   "version": "0.9.4",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-concierge/lmg-concierge-0.9.4.zip",
+   "sha256": "f6f3aa36dd7d7671e5f4853e05f6925e930fc2c25e81afd542f693c7900bd48b",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-concierge/RELEASE-NOTES.md",
-   "summary": "Aianna finds the right country: \"Norway\" gives Norway, not Austria, in Danish and English.",
+   "summary": "Cleaner Danish from Aianna: traveltalk.dk moves from Claude Haiku 4.5 to Sonnet 5.6 (about 1 to 2 US cents per question), and she tries again if the site pauses.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
