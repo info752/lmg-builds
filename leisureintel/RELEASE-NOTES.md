@@ -1,5 +1,24 @@
 # LeisureIntel – release notes
 
+## 3.15.0 – 26 Dec 2026
+
+From "yes to daily update page".
+
+**New: Intel reads Google's own update page every day**
+- Google lists every ranking update on its status page. Each site now reads that page once a day, in the background.
+- You get an alert when an update is announced, when it starts and when it is finished. One alert per update: the newest news replaces the older one. Faults at Google (indexing, crawling, ranking) are reported the same way.
+- While an update runs, and for seven days after it ends, the Dashboard, LeisureIntel and Generator screens show one calm line about it. "Hide this" removes it for you.
+- LMG Insight → Movers starts with a new box, Google's calendar: what ran, when it started and when it finished.
+- Movers uses the same dates by itself when it explains why the numbers moved.
+
+**What you do differently**
+- Nothing. You no longer have to type Google's update dates in the Movers settings. Dates you typed there still count, and win over Google's.
+
+**Good to know**
+- It only tells. It changes no posts, stops no publishing and costs nothing.
+- If Google's page cannot be read, the last good list stays and Movers says so.
+- Tested in a local WordPress with Google's real list and with made-up cases: announced, running, finished, a fault, no answer and a changed format. Not run on a live site yet.
+
 ## 3.14.3 – 24 Dec 2026
 
 - LMG Weekly Link Sweep is now called LMG Sweep. Its screen stays in the same place in the Health hub and under Insight → SEO. Nothing else changed.
