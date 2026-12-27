@@ -2,6 +2,23 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.38.0 – 27 Dec 2026
+
+### New
+- **/se/, /no/ and /fi/ on traveltalk.dk show the Danish front page in Swedish, Norwegian and Finnish.** Same slider, text with "Læs mere" fold, film, six boxes, Aianna, "Hvem kan levere din rejse?", news and order, with the language's own articles. They follow the Danish front page when it is changed.
+- **The text those pages had stays.** "Resa från Sverige", "Reise fra Norge" and "Matkusta Suomesta" stand unchanged at the bottom of the page, and are still edited on the same page in WordPress.
+- **One front page per language.** A translation made of the front page as an article leads to the language's front page and is left out of the lists and the sitemap. It is not deleted.
+- **The front page can no longer be sent to translation by hand** where it follows by itself.
+- The language button on the front pages goes straight to /se/, /no/ and /fi/.
+
+### Fixed
+- Code from a page (script or style) no longer ends up as readable text in a translation saved in the background.
+
+### Good to know
+- Pages that only exist in Danish open in Danish from the Swedish, Norwegian and Finnish front pages. The six questions, Aianna and the provider list answer in Danish; the text says so.
+- The switch and the state per language are in Generator settings, "Language front pages".
+- Includes 2.37.0 (traveltalk.travel) and 2.36.1, which were not released on their own.
+
 ## 2.37.0 – 27 Dec 2026
 
 ### New
@@ -16,7 +33,6 @@ For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worl
 ### Good to know
 - "Language front pages" in the Generator settings shows the state per language and has the switch that turns this off.
 - A link opens the page in the language when it exists. "Find your destination" goes to the list of guides on the same page. Travel Interests, Travel Services and Beach Holidays open in English until they are translated.
-- The Swedish, Norwegian and Finnish pages on traveltalk.dk are unchanged.
 - Tested in a test WordPress with a copy of the front page. Not yet run on the live site.
 - Includes 2.36.1.
 
