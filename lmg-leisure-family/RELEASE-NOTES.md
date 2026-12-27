@@ -2,6 +2,49 @@
 
 For editors and G. Newest first.
 
+## 1.9.2 – 27 Dec 2026
+
+Contains everything in 1.9.1. "Few pages only" is still off until you tick it.
+
+### Fixed
+- **Links and text no longer touch the next picture.** At least one line of text between a picture and the text above or below it, on front pages, lists and cards too. Until now only single articles and pages were covered.
+- **The classic editor shows the same space**, so a front page box no longer looks glued to the next picture while you edit.
+
+### What you do differently
+- Nothing. Undo: install the previous version again.
+
+## 1.9.1 – 27 Dec 2026
+
+- Texts only: traveltalk.travel is presented as our international site, with its languages named: English, and part of the articles in German, Spanish, French and Italian. It no longer says "Nordic". Traveltalk.dk is described by its languages: Danish, with selected articles in Norwegian, Swedish and Finnish.
+
+## 1.9.0 – 27 Dec 2026
+
+Contains everything in 1.8.0.
+
+### New
+- **Settings → General → "Few pages only"**, one tick for each site, off until you tick it. When it is on:
+  - The family cards stand low on the front page and on the About page (Om os), and nowhere else. A text says why we link. On traveltalk.dk it says that the site is for readers in Denmark, Sweden, Norway and Finland. A site shows no card for itself.
+  - The footer list "Explore our other sites" becomes one line: part of Leisure Media Group (link to leisuretalk.net), and a link to the site's own About page. This works for footers made of WordPress widgets. A footer made in Elementor is changed in Elementor.
+  - Lists of our sites pasted into articles are left out ("Andre medier fra Leisure Media Group", "Vores andre sites", "Other media from Leisure Media Group"): 28 pages on traveltalk.dk and 13 on traveltalk.travel. The saved text is not changed.
+
+### Not changed
+- Links in a sentence, links to a specific article on a sister site, the language menu, the social icons, the byline and the film line.
+
+### What you do differently
+- Nothing happens until you tick the box. Do one site at a time, clear the LiteSpeed cache, and look at the front page, Om os and one article.
+- Undo: untick the box and clear the cache.
+
+## 1.8.0 – 26 Dec 2026
+
+### New
+- **The family cards can be switched off without losing the film line.** Settings → General → "Leisure Family block": untick all three, and the eight cards are gone from the whole site. "Watch the films", picture spacing, centred pages and the social icons stay.
+
+### Fixed
+- **No more oversized first letter.** On vacation-talk.com the theme's big green first letter also caught the family text and the film icon.
+
+### What you do differently
+- Nothing. The update itself switches nothing off; each site keeps its present setting.
+
 ## 1.7.2 – 22 Dec 2026
 
 ### New
