@@ -21,9 +21,9 @@
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
    "name": "LMG Leisure Family",
-   "version": "1.9.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.9.0.zip",
-   "sha256": "f9df00092ed5b636b2f4b3c007b8a3b0366569cd55242fb71a64065b1fdc7ac9",
+   "version": "1.9.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.9.1.zip",
+   "sha256": "5e26660e7b0a323cf4556a27c021f857cb65d930872208dd0f09ae336b365b14",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
    "summary": "New switch per site, Settings → General → Few pages only (off until ticked): the family cards stand only on the front page and Om os / About, with the reason why we link; the footer list becomes one line; pasted lists of our sites are left out of articles. Includes 1.8.0: the film line stays without the cards, no oversized first letter.",
    "sites": [

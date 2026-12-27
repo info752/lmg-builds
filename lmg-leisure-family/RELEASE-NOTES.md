@@ -2,6 +2,10 @@
 
 For editors and G. Newest first.
 
+## 1.9.1 – 27 Dec 2026
+
+- Texts only: traveltalk.travel is presented as our international site, with its languages named: English, and part of the articles in German, Spanish, French and Italian. It no longer says "Nordic". Traveltalk.dk is described by its languages: Danish, with selected articles in Norwegian, Swedish and Finnish.
+
 ## 1.9.0 – 27 Dec 2026
 
 Contains everything in 1.8.0.
