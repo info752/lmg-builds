@@ -2,6 +2,13 @@
 
 For editors and G. Newest first.
 
+## 1.9.3 – 27 Dec 2026
+
+Contains everything in 1.9.2.
+
+### Fixed
+- **Picture captions are small and italic**, 14 px against 17 px for the text. Captions made in the classic editor had the same size and style as the article text. Also in the classic editor. vacation-talk.com already has small italic captions and keeps its own.
+
 ## 1.9.2 – 27 Dec 2026
 
 Contains everything in 1.9.1. "Few pages only" is still off until you tick it.
