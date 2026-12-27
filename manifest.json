@@ -21,11 +21,11 @@
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
    "name": "LMG Leisure Family",
-   "version": "1.7.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.7.2.zip",
-   "sha256": "749f5b68f4fe81bcce7ffe14f846d5db7ebb14f1d99f9042621a0f9717038ca8",
+   "version": "1.9.2",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.9.2.zip",
+   "sha256": "c850348cfc583c3d919850018cffe88968b98f12bb1918b1740c273d86b6a62a",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
-   "summary": "X icon on worldsporttalk.com goes to @WorldSportTalk_. Also: The Leisure Family block also under translated articles (Generator); Settings → General picks where; per-post hide switch (plus 1.6 centred pages, LinkedIn icon; wrong X profile links removed).",
+   "summary": "At least one line of text between a picture and the text or link next to it, on front pages, lists and cards too, and in the classic editor. Also 1.8 and 1.9: family cards can be switched off, and the \"Few pages only\" switch (off until ticked).",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
