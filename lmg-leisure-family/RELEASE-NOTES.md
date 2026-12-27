@@ -2,6 +2,17 @@
 
 For editors and G. Newest first.
 
+## 1.8.0 – 26 Dec 2026
+
+### New
+- **The family cards can be switched off without losing the film line.** Settings → General → "Leisure Family block": untick all three, and the eight cards are gone from the whole site. "Watch the films", picture spacing, centred pages and the social icons stay.
+
+### Fixed
+- **No more oversized first letter.** On vacation-talk.com the theme's big green first letter also caught the family text and the film icon.
+
+### What you do differently
+- Nothing. The update itself switches nothing off; each site keeps its present setting.
+
 ## 1.7.2 – 22 Dec 2026
 
 ### New
