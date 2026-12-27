@@ -1,5 +1,24 @@
 # TT Front Hero – release notes
 
+## 1.7.1 – 27 December 2026
+
+**New**
+- The slider follows when people plan and book, not when they travel. Both calendars and the suggested months are moved forward.
+- Skiing leads now. Until 29 December the calendar has three ski lines, and ski posts also fill the extra places. On traveltalk.dk that gives five ski slides from five countries.
+- From 30 December: skiing and spring trips. From 16 January: skiing, spring and summer. From 16 February: spring and summer.
+- New Year and Christmas posts leave before the holidays (20 and 18 December) and come back in August.
+
+**What you do differently**
+- Nothing. In Appearance → Forsidens hero → Calendar, choose what people plan and book in the period.
+
+**Good to know**
+- traveltalk.travel has one published ski post, so it shows one ski slide. New ski posts there are picked up by themselves. It has no spring post yet either.
+- A calendar you saved yourself is kept. To get the new one: Calendar tab → Back to the original calendar.
+- Tested on a local WordPress 6.9 with the titles, dates and categories from both sites.
+
+**Older content**
+- Applies automatically to all published posts. Months changed by hand are kept.
+
 ## 1.7.0 – 27 December 2026
 
 **New**

@@ -637,12 +637,12 @@
   },
   "name:TT Front Hero": {
    "name": "TT Front Hero",
-   "version": "1.7.0",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.7.0.zip",
-   "sha256": "2ea71e92f1ca20071e83cbbf71a6a5e333f76317d304c7e602acd251c182b90b",
+   "version": "1.7.1",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.7.1.zip",
+   "sha256": "b7e58f3d45ec68f601fef8d32a201e81f288ffbf26d51e635b46662c5829b827",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
-   "summary": "The front slider follows the season on traveltalk.dk and .travel: themes per period, months per post, the newest posts and own picks with an end date (27 Dec 2026).",
-   "built_from": "github.com-new cab1f07",
+   "summary": "The front slider follows when people plan and book: skiing first now, spring from 30 December, then summer (27 Dec 2026).",
+   "built_from": "github.com-new a7b4a07",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
