@@ -2,6 +2,23 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.39.0 – 27 Dec 2026
+
+### New
+- **The login to traveltalk.travel is tested before a translation is paid for.** When the other site refuses it, the job stops at once with "Not started, nothing paid" and says what to do. Between 16 and 27 December 50 translations were made and then refused at the last step, because the user lmgt-bridge had been deleted there.
+- **You are told the same hour.** Both sites try the login every hour. When it is refused, a red notice shows in wp-admin and one e-mail is sent (Settings, notification address; else the site's administrator address). The notice goes away by itself when the login works again.
+- **The user lmgt-bridge is marked "Needed by Generator: please keep"** in the Users list, and the delete screen explains what stops working. It can still be deleted. If it is, the Bridge page and an e-mail say who did it and when.
+
+### Fixed
+- The error text names the real cause ("The user lmgt-bridge no longer exists on traveltalk.travel") instead of pointing to application passwords.
+- Updates waiting between the sites no longer all fail again every hour while the login is refused. They wait, and are sent when it works.
+- Translate everything queues nothing new for the other site while the login is refused, and does not report itself finished.
+
+### Good to know
+- A finished translation that could not be saved is kept. Press Retry when the login works: it is saved without being translated again.
+- When the other site is only slow or busy, translations go on as before.
+- Swedish, Norwegian and Finnish are saved on traveltalk.dk and are not affected.
+
 ## 2.38.0 – 27 Dec 2026
 
 ### New
