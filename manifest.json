@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -21,11 +21,11 @@
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
    "name": "LMG Leisure Family",
-   "version": "1.7.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.7.2.zip",
-   "sha256": "749f5b68f4fe81bcce7ffe14f846d5db7ebb14f1d99f9042621a0f9717038ca8",
+   "version": "1.9.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.9.0.zip",
+   "sha256": "f9df00092ed5b636b2f4b3c007b8a3b0366569cd55242fb71a64065b1fdc7ac9",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
-   "summary": "X icon on worldsporttalk.com goes to @WorldSportTalk_. Also: The Leisure Family block also under translated articles (Generator); Settings → General picks where; per-post hide switch (plus 1.6 centred pages, LinkedIn icon; wrong X profile links removed).",
+   "summary": "New switch per site, Settings → General → Few pages only (off until ticked): the family cards stand only on the front page and Om os / About, with the reason why we link; the footer list becomes one line; pasted lists of our sites are left out of articles. Includes 1.8.0: the film line stays without the cards, no oversized first letter.",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
