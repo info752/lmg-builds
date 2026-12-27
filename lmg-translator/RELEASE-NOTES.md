@@ -2,6 +2,84 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.39.0 – 27 Dec 2026
+
+### New
+- **The login to traveltalk.travel is tested before a translation is paid for.** When the other site refuses it, the job stops at once with "Not started, nothing paid" and says what to do. Between 16 and 27 December 50 translations were made and then refused at the last step, because the user lmgt-bridge had been deleted there.
+- **You are told the same hour.** Both sites try the login every hour. When it is refused, a red notice shows in wp-admin and one e-mail is sent (Settings, notification address; else the site's administrator address). The notice goes away by itself when the login works again.
+- **The user lmgt-bridge is marked "Needed by Generator: please keep"** in the Users list, and the delete screen explains what stops working. It can still be deleted. If it is, the Bridge page and an e-mail say who did it and when.
+
+### Fixed
+- The error text names the real cause ("The user lmgt-bridge no longer exists on traveltalk.travel") instead of pointing to application passwords.
+- Updates waiting between the sites no longer all fail again every hour while the login is refused. They wait, and are sent when it works.
+- Translate everything queues nothing new for the other site while the login is refused, and does not report itself finished.
+
+### Good to know
+- A finished translation that could not be saved is kept. Press Retry when the login works: it is saved without being translated again.
+- When the other site is only slow or busy, translations go on as before.
+- Swedish, Norwegian and Finnish are saved on traveltalk.dk and are not affected.
+
+## 2.38.0 – 27 Dec 2026
+
+### New
+- **/se/, /no/ and /fi/ on traveltalk.dk show the Danish front page in Swedish, Norwegian and Finnish.** Same slider, text with "Læs mere" fold, film, six boxes, Aianna, "Hvem kan levere din rejse?", news and order, with the language's own articles. They follow the Danish front page when it is changed.
+- **The text those pages had stays.** "Resa från Sverige", "Reise fra Norge" and "Matkusta Suomesta" stand unchanged at the bottom of the page, and are still edited on the same page in WordPress.
+- **One front page per language.** A translation made of the front page as an article leads to the language's front page and is left out of the lists and the sitemap. It is not deleted.
+- **The front page can no longer be sent to translation by hand** where it follows by itself.
+- The language button on the front pages goes straight to /se/, /no/ and /fi/.
+
+### Fixed
+- Code from a page (script or style) no longer ends up as readable text in a translation saved in the background.
+
+### Good to know
+- Pages that only exist in Danish open in Danish from the Swedish, Norwegian and Finnish front pages. The six questions, Aianna and the provider list answer in Danish; the text says so.
+- The switch and the state per language are in Generator settings, "Language front pages".
+- Includes 2.37.0 (traveltalk.travel) and 2.36.1, which were not released on their own.
+
+## 2.37.0 – 27 Dec 2026
+
+### New
+- **The language front pages of traveltalk.travel have the same text and layout as the English one.** /de/, /fr/, /es/, /it/ and /pt/ show the slider, the introduction, the film, the six question boxes, the news, "How to Explore" and the newsletter form, in their own language. Until now they were a short line and a list of guides.
+- **They follow the English front page.** When it is changed, the new text is translated and every language is updated within minutes. Until the translation is ready, the last complete version stays.
+- **Slider and news show the language's own articles.** All guides in the language are listed by name under the news.
+- **Title and description for Google** are the English front page's, translated.
+
+### What you do differently
+- Nothing. To change a translated text: Generator settings, "Corrections per language", one line "English text = your text".
+
+### Good to know
+- "Language front pages" in the Generator settings shows the state per language and has the switch that turns this off.
+- A link opens the page in the language when it exists. "Find your destination" goes to the list of guides on the same page. Travel Interests, Travel Services and Beach Holidays open in English until they are translated.
+- Tested in a test WordPress with a copy of the front page. Not yet run on the live site.
+- Includes 2.36.1.
+
+### Older translations
+- Included, as long as they are published.
+
+## 2.36.1 – 26 Dec 2026
+
+### New
+- **The language button lists only languages the page exists in.** Until now a language without the article opened that language's front page. It is now left out. On the front pages all languages are listed as before, front page to front page.
+- **The menu on the German, French, Spanish and Italian pages of traveltalk.travel leads only to pages in that language.** Every entry used to open the English page. Entries without a translation are left out.
+- **The language links are in the page once.** They were there three times: in the header, in the phone menu and in a hidden list in the corner. The phone menu now copies them from the header.
+- **The Edition check looks at the menu too.** It lists entries that lead to an unpublished page, to another language or to another site.
+
+### What you do differently
+- Nothing. A new translation joins the button and the menu by itself when it is published. For the menu, its destination must be in the main menu.
+
+### Good to know
+- The button's look and place are unchanged. A page with no translation shows only its own language.
+- The line "traveltalk.travel – our international site" at the bottom of traveltalk.dk is gone. It was a second language bar with the same links as the button.
+- "Back to traveltalk.dk" on traveltalk.travel shows only when the article has a Danish version.
+- The Swedish, Norwegian and Finnish menus on traveltalk.dk are unchanged. Turn the same clean-up on there with "Menu on language pages" in the Generator settings.
+- "Language button: only languages this page exists in" in the settings turns the old behaviour back on.
+- The sites that keep the button in the corner follow the same rule on articles.
+- Tested in a test WordPress with copies of the menus and translations. Not yet run on the live sites.
+- Versions 2.35.0 and 2.36.0 were never released. Includes 2.34.6 to 2.34.13.
+
+### Older translations
+- Included, as long as they are published.
+
 ## 2.34.13 – 25 Dec 2026
 
 ### New
