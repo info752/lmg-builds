@@ -926,6 +926,19 @@
     "worldsporttalk.com",
     "think-smarter.net"
    ]
+  },
+  "lmg-byline/lmg-byline.php": {
+   "name": "LMG Byline",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-byline/lmg-byline-1.0.0.zip",
+   "sha256": "6323800eb0736a8ef3b0f600c9a8a460af63b97750ef96774eaf25af12436bcb",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-byline/RELEASE-NOTES.md",
+   "summary": "The byline links to Om os / About also where it was missing: articles without an author, articles on traveltalk.travel and translated articles.",
+   "sites": [
+    "traveltalk.dk",
+    "traveltalk.travel"
+   ],
+   "site_only": "The missing bylines were found on the two travel sites; the other sites have not been checked."
   }
  }
 }
