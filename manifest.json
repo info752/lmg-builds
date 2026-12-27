@@ -637,12 +637,12 @@
   },
   "name:TT Front Hero": {
    "name": "TT Front Hero",
-   "version": "1.6.4",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.6.4.zip",
-   "sha256": "ddccbbb1328a0faa45c92c9eaaf85150c55fd32911b0182f6160ccb2ef2d00ca",
+   "version": "1.7.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.7.0.zip",
+   "sha256": "2ea71e92f1ca20071e83cbbf71a6a5e333f76317d304c7e602acd251c182b90b",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
-   "summary": "worldsporttalk.com turns slides at 4 s (travel sites keep 5 s); first slide timed from page open, slider script no longer held back by LiteSpeed (21 Dec 2026).",
-   "built_from": "github.com-new 7701cca",
+   "summary": "The front slider follows the season on traveltalk.dk and .travel: themes per period, months per post, the newest posts and own picks with an end date (27 Dec 2026).",
+   "built_from": "github.com-new cab1f07",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",

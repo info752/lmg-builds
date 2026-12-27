@@ -1,5 +1,30 @@
 # TT Front Hero – release notes
 
+## 1.7.0 – 27 December 2026
+
+**New**
+- The front slider follows the season on traveltalk.dk and traveltalk.travel. Every slide has a job: about half show the themes of the current period, about a third are the newest posts (a new country each), and your own picks come last.
+- A calendar decides the themes. Until 1 January: New Year, city breaks, winter sun, wellness and skiing. From 2 January: winter sun, skiing, winter holiday, wellness and city breaks. traveltalk.travel has its own calendar for readers from the whole world.
+- Every post has months in which it may show, suggested from its title and categories. A post about the Norwegian fjords shows from March to August, a ski post from mid-September to March. A post whose title names only a past year stays out.
+- The slides change every night, so the front looks new also when nothing was published.
+- Your own picks: put any post in the slider with an end date, and it leaves by itself.
+- You can make your own themes with your own words, so a site about something else than travel can use the slider too.
+
+**What you do differently**
+- Everything is under Appearance → Forsidens hero, in tabs. Slides shows what is on the front and why, and what will show on any later date. Calendar holds the periods. Themes is for your own themes. Months per post is where you correct the suggestions.
+- To go back to the newest posts: Settings tab → Rækkefølge / Order → Seneste / Latest.
+
+**Good to know**
+- The months are suggestions made from words in the title, so some will be wrong. Nothing in the posts themselves is changed.
+- Thin posts, posts hidden from Google, and posts whose main picture is upright or narrower than 1000 pixels are not chosen for the season or newest slides. Your own picks are not checked for this.
+- On traveltalk.travel few posts fit wellness and skiing, so the same ones come back often.
+- The season works for the hero type of slider. worldsporttalk.com uses the carousel and is not changed.
+- Fixed: saving the settings for the first time emptied the list of left-out categories, so travel agency cards could enter the slider.
+- Tested on a local WordPress 6.9 with the titles, dates and categories of all posts on both sites, every button. Not tested behind LiteSpeed on the live sites.
+
+**Older content**
+- Applies automatically to all published posts. No catch-up is needed.
+
 ## 1.6.4 – 21 December 2026
 
 **New**
