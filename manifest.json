@@ -637,12 +637,12 @@
   },
   "name:TT Front Hero": {
    "name": "TT Front Hero",
-   "version": "1.7.2",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.7.2.zip",
-   "sha256": "6a2be3efcbec7d22b64bb7ffad3fa201473a1bcf91c09ece063c0997d3004f8f",
+   "version": "1.7.4",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.7.4.zip",
+   "sha256": "291a77581ed96deca2e7b16a5126967944dc9a5e9fdfdf443b38a70488a40f49",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
-   "summary": "The front slider follows the market: ski slides 70% Austria, Italy and France, 20% Nordic, 10% the rest, and themes follow when people book (27 Dec 2026).",
-   "built_from": "github.com-new 4cf952f",
+   "summary": "Ski slides follow the new split: Austria 26%, Italy 17%, France 17%, Nordic 25%, the rest 15% (28 Dec 2026).",
+   "built_from": "github.com-new 31a2fe5",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
