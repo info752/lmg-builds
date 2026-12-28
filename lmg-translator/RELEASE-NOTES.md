@@ -2,6 +2,13 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.40.0 – 28 Dec 2026
+
+### Fixed
+- **/se/, /no/ and /fi/ on traveltalk.dk are as wide as the Danish front page on a computer.** They were held at article width, so the boxes and news were small. The text below ("Resa från Sverige" and so on) keeps its reading width.
+- **Aianna's band is left out of those pages while the Danish front page leaves it out.** It comes back on all of them together.
+- "Read more" on the Portuguese front page of traveltalk.travel is in Portuguese.
+
 ## 2.39.0 – 27 Dec 2026
 
 ### New
