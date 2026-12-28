@@ -1,14 +1,15 @@
 # LeisureIntel – release notes
 
-## 3.18.0 – 28 Dec 2026
+## 3.18.1 – 28 Dec 2026
 
 From "we follow the market, not the other way around" and the choice of 60 / 25 / 15 for skiing.
 
 **New: Content mix (LMG Insight → Content mix), on traveltalk.dk, traveltalk.travel and vacation-talk.com**
 - Counts our articles per country, interest and combination every night, and compares them with demand: half Google searches, half real holiday trips.
 - **The next ten** lists what to write next, with the reason, when to publish and what we already have. Two of the ten are free choices for special interest, news and inspiration.
-- **Skiing** follows 60% Austria, Italy and France, 25% Nordic and 15% the rest on traveltalk.dk, and shows how to share out the next ten ski pieces. The English sites start at 50 / 10 / 40, because British skiers look elsewhere.
-- A subject with enough articles is marked "enough: refresh". It gets no new suggestions, and nothing is deleted.
+- **Skiing** follows 60% Austria, Italy and France, 25% Nordic and 15% the rest on traveltalk.dk, and shows how to share out the next ten new ski pieces so that we reach those shares by adding. Austria has far more than its share, so it gets no new ones for now. The English sites start at 50 / 10 / 40, because British skiers look elsewhere.
+- A subject with enough articles is marked "enough: refresh". It gets no new suggestions, and nothing is deleted or taken out: we balance by adding.
+- **Of the next 50 new** shows how to share out the next 50 articles between the countries, and the same for interests. On traveltalk.dk Germany gets the most.
 - **Last 90 days** shows how much of what we published went to subjects with too few articles.
 - Open any number to see the articles behind it.
 - All shares can be changed under Settings on the page, also for a single country or interest.
