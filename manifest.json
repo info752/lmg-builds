@@ -637,12 +637,12 @@
   },
   "name:TT Front Hero": {
    "name": "TT Front Hero",
-   "version": "1.7.3",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.7.3.zip",
-   "sha256": "526a393debb8bbd40dd34f29ab9158bad20e7c751cfa171d9d86b639cc9e6117",
+   "version": "1.7.4",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/tt-front-hero/tt-front-hero-1.7.4.zip",
+   "sha256": "291a77581ed96deca2e7b16a5126967944dc9a5e9fdfdf443b38a70488a40f49",
    "notes": "https://github.com/info752/lmg-builds/blob/main/tt-front-hero/RELEASE-NOTES.md",
-   "summary": "Ski slides follow the new split: 60% Austria, Italy and France, 25% Nordic, 15% the rest (28 Dec 2026).",
-   "built_from": "github.com-new 50744f6",
+   "summary": "Ski slides follow the new split: Austria 26%, Italy 17%, France 17%, Nordic 25%, the rest 15% (28 Dec 2026).",
+   "built_from": "github.com-new 31a2fe5",
    "sites": [
     "traveltalk.dk",
     "traveltalk.travel",
