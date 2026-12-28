@@ -2,6 +2,28 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.41.0 – 28 Dec 2026
+
+### New
+- **Translations that failed on the login start again by themselves.** When traveltalk.travel refused the login, the translations sent there failed and stayed failed, also after the sites were paired again (32 on traveltalk.dk before 27 December). Now they are queued again as soon as the sites are paired again, or the first time the login works after it was refused. In any case, the Generator checks once an hour.
+- **Failed translations are counted.** The Generator menu shows the number next to Queue. The Queue page says how many failed, how many of them on the login and what happens to them, and has a **Retry all failed** button.
+- **Long texts are cut into smaller pieces by themselves.** When a section of a long article loses its layout markers during translation, or keeps running into the server's time limit, the Generator now cuts that section into smaller pieces and goes on. Before, the whole translation failed with "Layout markers changed" or "server time limit", and you were told to ask Claude to split it. The layout is now checked section by section, right after each one is translated, instead of once at the end.
+- **A polish that breaks the layout is left out for that section.** The section keeps its translation, unpolished, and the job goes on. This is noted in the job's log.
+
+### What you do differently
+- Nothing. You no longer need to press Retry after pairing the sites again, or ask for a text to be split.
+
+### Good to know
+- A translation that failed at the last step (saving on the other site) is saved without being translated again, so nothing is paid twice.
+- A translation is started again by itself at most three times for a login error. After that, the reason is probably something else, and it waits for Retry by hand.
+- A section is cut at most three times. If it still loses its layout markers in pieces that small, the job fails and names the section.
+- Retried translations from "Translate everything" and new articles run in the background. Ones you queued by hand run while the Queue page is open, or in the background with "Run without the page open", as before.
+- Includes 2.40.0 (the pillar is named in step 1), which has not been released on its own.
+- Tested on a test site with a simulated translation engine: a long text whose sections lost markers was cut and translated correctly, a section past the time limit was cut, and login-failed jobs were started again while the other failed job was left alone. Not tested on the live sites or with the real engine.
+
+### Older translations
+- From installation on. Translations that already failed on the login are started again the first time the login works after installation (within the hour). Ones that failed on layout markers or the time limit are not started again by themselves: press Retry all failed, or Retry on each one, to translate them with the new cutting.
+
 ## 2.40.0 – 28 Dec 2026
 
 ### New
