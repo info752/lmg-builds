@@ -2,6 +2,13 @@
 
 For editors and G. Newest first.
 
+## 1.9.4 – 28 Dec 2026
+
+Contains everything in 1.9.3.
+
+### Fixed
+- **The last odd cases of text touching a picture:** pictures placed inside a paragraph, videos in articles, and Elementor picture and text boxes. Seen in a few articles, most of them on think-smarter.net.
+
 ## 1.9.3 – 27 Dec 2026
 
 Contains everything in 1.9.2.
