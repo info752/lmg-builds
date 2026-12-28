@@ -1,5 +1,24 @@
 # LeisureIntel – release notes
 
+## 3.19.0 – 28 Dec 2026
+
+From "the stats are very helpful, should go for all sites" and "combination is by far the worst".
+
+**Content mix on all content sites**
+- **winetalk.dk** is counted by wine country and by wine, food and drink, against Danish searches. 125 single subjects are followed by name, such as Barolo, Riesling or "vin til laks". Shop profiles and auctions are not counted as articles.
+- **worldsporttalk.com** is counted by the 14 sports and by kind of article, against English-language searches worldwide. 80 single subjects, such as the Ryder Cup or the Tour of Flanders.
+- **think-smarter.net** is counted by 12 themes, against English-language searches worldwide. 111 single subjects, such as confirmation bias or phishing.
+- These sites use searches only. There are no holiday trips and no skiing on their page.
+
+**More combinations on the travel sites**
+- City breaks, train, glamping, wellness, holiday homes and Christmas are now paired with countries, and camping with seven more.
+- The page says how many combinations have no article, how much of the searches that is, and which holiday types miss most.
+
+**What you do differently**
+- Press **Count now** and **Get search numbers** once on each site: about $0.09 on winetalk.dk, worldsporttalk.com and think-smarter.net, and about $0.18 on the travel sites, which now ask for more words.
+- If you already got the numbers with 3.18.1, press **Refresh search numbers** once on the travel sites, or the new combinations stay empty until the next quarterly refresh.
+- A site without a DataForSEO login says so on the page.
+
 ## 3.18.1 – 28 Dec 2026
 
 From "we follow the market, not the other way around" and the choice of 60 / 25 / 15 for skiing.
