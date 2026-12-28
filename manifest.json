@@ -21,9 +21,9 @@
   },
   "lmg-leisure-family/lmg-leisure-family.php": {
    "name": "LMG Leisure Family",
-   "version": "1.9.3",
-   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.9.3.zip",
-   "sha256": "3d93207d112e872c4dc9c817a77f37ae752f70c1ae4cf111d6f8c72077a99b62",
+   "version": "1.9.4",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-leisure-family/lmg-leisure-family-1.9.4.zip",
+   "sha256": "b69c7bc3cd9aee14ce376ebe127d29412557f2be6349f3b49987691b70a775b1",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-leisure-family/RELEASE-NOTES.md",
    "summary": "Picture captions small and italic. At least one line of text between a picture and the text or link next to it, on front pages, lists and cards too, and in the classic editor. Also 1.8 and 1.9: family cards can be switched off, and the \"Few pages only\" switch (off until ticked).",
    "sites": [
