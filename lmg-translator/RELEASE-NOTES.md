@@ -2,6 +2,27 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.40.0 – 28 Dec 2026
+
+### New
+- **A supporting post must name its pillar.** In step 1, "Choose a goal", the goal "Supporting post" is only saved when a pillar is picked in the second list. Without one, nothing changes and the notice says what is missing.
+- **A pillar names its subject.** Choosing "Pillar" opens a field "This pillar's subject" (for example "Italien" or "Formel 1"), filled in from the Rank Math focus keyword. It must be filled in before the goal is saved.
+- **The pillar is named where you can check it.** Step 1 shows the goal with its pillar in the heading ("Supporting post → Rejser til Italien", "Pillar: Italien"), and the pillar's address next to its name.
+- **The subject is checked.** A pillar gets a ✗ when its subject is not in its title or its focus keyword.
+- **Links are checked both ways on the pillar too.** Besides "how many supporting posts link up", a pillar now shows how many of its published supporting posts it links down to, and which ones are still missing.
+- **A Goal column in Posts and Pages.** One list shows every article's goal and named pillar; a red ✗ marks a supporting post with no pillar or a pillar with no subject. Hide it under Screen Options, top right, if you don't need it.
+
+### What you do differently
+- When you choose "Supporting post", pick the pillar before you click Save the goal. When you choose "Pillar", check the suggested subject and correct it if needed.
+
+### Good to know
+- Nothing is written into the article text. The goal, the pillar and the subject are stored with the article, as before.
+- A page picked as pillar from "Fits this post" or "Country and region pages" is marked as pillar as before, and now gets its subject from its focus keyword (else its title). Correct it on the pillar's own page.
+- Tested on a test site: saving without a pillar or a subject is refused, saving with one works, the checks and the Goal column show the named pillar. Not tested on the live sites.
+
+### Older translations
+- Not affected. For older articles: supporting posts saved earlier without a pillar now show "No pillar named" in step 1 and a red ✗ in the Goal column. Pillars saved earlier show "Subject not named" until you open "Change the goal" and save once; the field is already filled in.
+
 ## 2.39.0 – 27 Dec 2026
 
 ### New
