@@ -1,5 +1,22 @@
 # TT Front Hero – release notes
 
+## 1.7.3 – 28 December 2026
+
+**New**
+- The ski slides follow the new split: Austria, Italy and France 60%, Nordic 25%, the rest of the world 15%. It was 70/20/10.
+- Within the 60%, Austria has 40% and Italy and France 10% each, because Danes search far more for skiing in Austria.
+
+**What you do differently**
+- Nothing. The shares are still under Appearance → Forsidens hero → Market mix.
+
+**Good to know**
+- If ski shares were saved by hand in the Market mix tab, those are kept. To get the new ones: Back to the original shares.
+- The split inside the 60% is our reading of the search numbers.
+- Tested on a local WordPress 6.9 with the ski posts from traveltalk.dk: over 60 days every share was met. Not tested on the live server.
+
+**Older content**
+- Applies automatically to all published posts.
+
 ## 1.7.2 – 27 December 2026
 
 **New**
