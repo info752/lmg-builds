@@ -2,6 +2,21 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.41.1 – 28 Dec 2026
+
+### New
+- **Retry translates the new version when the original was edited.** A translation that failed at the last step was saved again without being translated again, also when the original had been edited in the meantime. Then it failed again with "The original was edited while it was being translated", every time. Now it starts from the beginning and translates the edited original. This applies to Retry, Retry all failed and the automatic restart after a login error.
+
+### What you do differently
+- Nothing.
+
+### Good to know
+- Only translations whose original was edited are translated again, and paid for again. When the original is unchanged, the finished translation is saved without being translated again, as before.
+- Tested on a test site. Not tested on the live sites.
+
+### Older translations
+- From installation on. Translations that already failed with "The original was edited …" are translated anew the next time Retry or Retry all failed is pressed.
+
 ## 2.41.0 – 28 Dec 2026
 
 ### New
