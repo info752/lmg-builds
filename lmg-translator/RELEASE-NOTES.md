@@ -2,6 +2,25 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.43.1 – 29 Dec 2026
+
+### New
+- **Deepen no longer adds the same sections twice.** On a translation (traveltalk.travel), the list of missing topics stayed after the new sections were added, so every later **Do all** or **Prepare all** wrote and added the same sections again. That is why Safari parks in Tanzania has "Kinds of safari compared" and "Dry and wet seasons by park" twice and the operator advice three times. Now the list is used up once the sections are in, on translations too, and a new section is left out when the page already says the same thing.
+- **One "Know before you go" box per page.** A translated questions box that had lost its marker was not recognised, so a second box came under it (Smallest countries in Asia). Now the new box replaces it.
+- **Generator → Repeated sections.** Press **Check all pages now** to list every page where a section largely repeats an earlier one, with how much is the same. Each page has a button that takes the later copies out; the first copy stays. Sections inside a layout block or a Generator box are only listed, to take out by hand.
+
+### What you do differently
+- On traveltalk.travel: open Generator → Repeated sections, read each listed page and press its button. Start with Safari parks in Tanzania.
+
+### Good to know
+- Nothing changes by itself. The check runs only when you press the button, so it adds nothing to admin load.
+- Found on traveltalk.travel on 29 Dec with the live texts: 7 pages, 9 repeated sections (Tanzania 3, Thailand, Mauritius, New Zealand, Norway, the Spanish Norway page, Smallest countries in Asia).
+- The previous version of each page is under Revisions.
+- Tested with the live texts of traveltalk.travel outside WordPress: a repeated Tanzania section is recognised and left out, a new section is added, the button takes out 3 copies on the Tanzania page and leaves none behind, and a "Good to know" box that is not questions is left alone. Not tested on a WordPress site or on the live sites.
+
+### Older translations
+- Pages that already repeat a section keep it until someone presses the button in Repeated sections.
+
 ## 2.43.0 – 29 Dec 2026
 
 ### New
