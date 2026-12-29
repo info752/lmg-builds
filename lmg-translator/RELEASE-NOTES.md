@@ -18,7 +18,7 @@ For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worl
 - When an article gets its English version later, its links go straight to it instead of the guide.
 - The list reads traveltalk.travel only when you press the button, so it adds nothing to admin load.
 - Addresses that no longer have a published article on traveltalk.dk are shown as "dead link?" and cannot be queued.
-- Tested on two WordPress test sites (one as traveltalk.dk, one as traveltalk.travel) with the live Seven Wonders text: 0 of the 20 lost links before, 18 linked to the right guide after; Missing in English listed 9 articles and queued the 2 that exist. Not tested on the live sites.
+- Tested on two WordPress test sites (one as traveltalk.dk, one as traveltalk.travel) with the live Seven Wonders text: before, only the China link survived; after, 14 links go to a country guide and 4 to English Wikipedia (Greece, Egypt and Jordan had no guide on the test site); Missing in English listed 9 articles and queued the 2 that exist. Not tested on the live sites.
 
 ### Older translations
 - Automatic: all existing English pages get the new links as soon as traveltalk.travel runs 2.42.0. Nothing is re-translated.
