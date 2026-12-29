@@ -2,6 +2,25 @@
 
 For editors and reviewers on traveltalk.dk. Newest first.
 
+## 1.3.0 – 29 Dec 2026
+
+### New
+- **English addresses on traveltalk.dk no longer show Danish articles.** Addresses like traveltalk.dk/en/rejsemal/asien/asiens-10-mindste-lande/ opened the Danish article with its Danish title. Google showed them to people searching in English, who did not click: in the last eight weeks such addresses were shown 5,461 times and clicked 3 times. They now move on for good (a permanent redirect): to the same article in English on traveltalk.travel when it is published there, otherwise to the Danish article itself. The same goes for German, French and the other non-Nordic languages.
+- The Language redirects page under Tools says so in one line, and the redirects show up in its list of redirected addresses.
+
+### What you do differently
+- Nothing day to day. To install: Tools → LMG Updates → Update on traveltalk.dk, then Purge All in LiteSpeed (otherwise the old pages stay in the cache for a while).
+- Check after installing: https://www.traveltalk.dk/en/rejsemal/asien/asiens-10-mindste-lande/ should open the English page on traveltalk.travel, and https://www.traveltalk.dk/rejsemal/asien/asiens-10-mindste-lande/ should still open the Danish page.
+
+### Good to know
+- An article only goes to traveltalk.travel when LMG Generator has it listed as published there, the same list that tells Google which language versions belong together. If the English version is a draft, the reader lands on the Danish article.
+- Swedish, Norwegian and Finnish addresses are not touched. Danish articles shown under /sv/, /se/, /no/ and /fi/ have the same problem on a smaller scale (a few hundred Google showings in eight weeks); that is left for a later version.
+- Tested on a test site: an article with a published English version went to traveltalk.travel; articles without one, or with only a draft, went to the Danish page; German and Danish prefixes went to the Danish page; Swedish and Finnish were left alone; a real translation at its own address, the language front pages and old addresses that do not exist behaved as before; no errors. Not tested: the live site, and category pages under /en/.
+- Google needs some weeks to drop the old addresses and pick up the English ones. We read the result in Search Console on 26 January.
+
+### Older content
+- Applies automatically from installation on, to all existing articles. Nothing to run.
+
 ## 1.2.0 – 16 Dec 2026
 
 ### Fixed
