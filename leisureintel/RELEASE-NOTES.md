@@ -1,5 +1,35 @@
 # LeisureIntel – release notes
 
+## 3.19.0 – 29 Dec 2026
+
+From "What numbers does Intel base its conclusion on … normal procedure where you base decisions on research" (Bornholm, 7/10).
+
+**Why**
+- Until now, Analyse and the Opportunity score got only the question and the site's 15 most-clicked pages. No search numbers, no competition data and none of our own searches for the topic. The 7/10 and claims like "stable Danish search volume" or "29% of holiday guests" were the model's own guesses, and the links from its web searches were thrown away.
+- Fit was judged against a fixed line, "luxury experience travel", instead of the audience in the site's own profile.
+
+**New: "What this rests on" under every Analyse and Opportunity score**
+- **Our own Google searches** that contain the topic words: impressions, clicks and average position, the top five searches and our pages that show for them (Search Console via Rank Math, last 90 days, with the real dates).
+- **Google's monthly searches** in the site's market for the topic words and those top searches, with the peak month (Google Ads via DataForSEO, Denmark on traveltalk.dk). Kept for 30 days, so the same topic costs nothing the second time.
+- **Web pages read**, with links, when the model checked a fact on the web.
+- **How the score is made**: four parts, each 1–10: demand, our position in Google, competition, fit with our audience. The score is their average.
+- Every statement and every score part is marked **Measured** (from our data, with its number E1, E2 …), **Sign** (thin data), **Judgement** (the model's opinion) or **Web source**.
+- Intel checks the model: a "Measured" without real proof becomes "Judgement", and any number in the text that is in neither the proof nor a linked web page is listed under **Numbers without a source** in orange.
+- Competition is always marked Judgement unless a web page backs it, because Intel fetches no ranking list yet.
+- Fit is judged on the site description and the audience profile (Audience Intelligence) of the site. Both are shown under "Audience used to judge fit", so they can be corrected there.
+
+**What you do differently**
+- Nothing. Press Analyse or Score it as before. A new optional field, **Search words**, sets the words Intel looks up (for example "bornholm, gudhjem"). Left empty, Intel takes the names in your question.
+
+**Good to know**
+- Search numbers need the DataForSEO login (the same one Content mix and Pitch facts use). Without it the box says that demand could not be measured, and demand is marked Judgement.
+- A new topic costs one DataForSEO lookup (about $0.075) on top of the usual AI call. It runs only when you press the button, never while a page loads.
+- An analysis now takes 15–30 seconds instead of 10–20.
+- Tested in a local WordPress with made-up Bornholm Search Console rows and made-up Claude and DataForSEO answers (including a made-up "29%" to check the flag). Not tested on the live sites.
+
+**Older content**
+- Not affected. No setting, idea or post is changed.
+
 ## 3.18.1 – 28 Dec 2026
 
 From "we follow the market, not the other way around" and the choice of 60 / 25 / 15 for skiing.
