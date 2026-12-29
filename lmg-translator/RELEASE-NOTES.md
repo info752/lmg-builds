@@ -2,12 +2,70 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
-## 2.40.0 – 28 Dec 2026
+## 2.42.0 – 29 Dec 2026
 
 ### Fixed
 - **/se/, /no/ and /fi/ on traveltalk.dk are as wide as the Danish front page on a computer.** They were held at article width, so the boxes and news were small. The text below ("Resa från Sverige" and so on) keeps its reading width.
 - **Aianna's band is left out of those pages while the Danish front page leaves it out.** It comes back on all of them together.
 - "Read more" on the Portuguese front page of traveltalk.travel is in Portuguese.
+
+## 2.41.1 – 28 Dec 2026
+
+### New
+- **Retry translates the new version when the original was edited.** A translation that failed at the last step was saved again without being translated again, also when the original had been edited in the meantime. Then it failed again with "The original was edited while it was being translated", every time. Now it starts from the beginning and translates the edited original. This applies to Retry, Retry all failed and the automatic restart after a login error.
+
+### What you do differently
+- Nothing.
+
+### Good to know
+- Only translations whose original was edited are translated again, and paid for again. When the original is unchanged, the finished translation is saved without being translated again, as before.
+- Tested on a test site. Not tested on the live sites.
+
+### Older translations
+- From installation on. Translations that already failed with "The original was edited …" are translated anew the next time Retry or Retry all failed is pressed.
+
+## 2.41.0 – 28 Dec 2026
+
+### New
+- **Translations that failed on the login start again by themselves.** When traveltalk.travel refused the login, the translations sent there failed and stayed failed, also after the sites were paired again (32 on traveltalk.dk before 27 December). Now they are queued again as soon as the sites are paired again, or the first time the login works after it was refused. In any case, the Generator checks once an hour.
+- **Failed translations are counted.** The Generator menu shows the number next to Queue. The Queue page says how many failed, how many of them on the login and what happens to them, and has a **Retry all failed** button.
+- **Long texts are cut into smaller pieces by themselves.** When a section of a long article loses its layout markers during translation, or keeps running into the server's time limit, the Generator now cuts that section into smaller pieces and goes on. Before, the whole translation failed with "Layout markers changed" or "server time limit", and you were told to ask Claude to split it. The layout is now checked section by section, right after each one is translated, instead of once at the end.
+- **A polish that breaks the layout is left out for that section.** The section keeps its translation, unpolished, and the job goes on. This is noted in the job's log.
+
+### What you do differently
+- Nothing. You no longer need to press Retry after pairing the sites again, or ask for a text to be split.
+
+### Good to know
+- A translation that failed at the last step (saving on the other site) is saved without being translated again, so nothing is paid twice.
+- A translation is started again by itself at most three times for a login error. After that, the reason is probably something else, and it waits for Retry by hand.
+- A section is cut at most three times. If it still loses its layout markers in pieces that small, the job fails and names the section.
+- Retried translations from "Translate everything" and new articles run in the background. Ones you queued by hand run while the Queue page is open, or in the background with "Run without the page open", as before.
+- Includes 2.40.0 (the pillar is named in step 1), which has not been released on its own.
+- Tested on a test site with a simulated translation engine: a long text whose sections lost markers was cut and translated correctly, a section past the time limit was cut, and login-failed jobs were started again while the other failed job was left alone. Not tested on the live sites or with the real engine.
+
+### Older translations
+- From installation on. Translations that already failed on the login are started again the first time the login works after installation (within the hour). Ones that failed on layout markers or the time limit are not started again by themselves: press Retry all failed, or Retry on each one, to translate them with the new cutting.
+
+## 2.40.0 – 28 Dec 2026
+
+### New
+- **A supporting post must name its pillar.** In step 1, "Choose a goal", the goal "Supporting post" is only saved when a pillar is picked in the second list. Without one, nothing changes and the notice says what is missing.
+- **A pillar names its subject.** Choosing "Pillar" opens a field "This pillar's subject" (for example "Italien" or "Formel 1"), filled in from the Rank Math focus keyword. It must be filled in before the goal is saved.
+- **The pillar is named where you can check it.** Step 1 shows the goal with its pillar in the heading ("Supporting post → Rejser til Italien", "Pillar: Italien"), and the pillar's address next to its name.
+- **The subject is checked.** A pillar gets a ✗ when its subject is not in its title or its focus keyword.
+- **Links are checked both ways on the pillar too.** Besides "how many supporting posts link up", a pillar now shows how many of its published supporting posts it links down to, and which ones are still missing.
+- **A Goal column in Posts and Pages.** One list shows every article's goal and named pillar; a red ✗ marks a supporting post with no pillar or a pillar with no subject. Hide it under Screen Options, top right, if you don't need it.
+
+### What you do differently
+- When you choose "Supporting post", pick the pillar before you click Save the goal. When you choose "Pillar", check the suggested subject and correct it if needed.
+
+### Good to know
+- Nothing is written into the article text. The goal, the pillar and the subject are stored with the article, as before.
+- A page picked as pillar from "Fits this post" or "Country and region pages" is marked as pillar as before, and now gets its subject from its focus keyword (else its title). Correct it on the pillar's own page.
+- Tested on a test site: saving without a pillar or a subject is refused, saving with one works, the checks and the Goal column show the named pillar. Not tested on the live sites.
+
+### Older translations
+- Not affected. For older articles: supporting posts saved earlier without a pillar now show "No pillar named" in step 1 and a red ✗ in the Goal column. Pillars saved earlier show "Subject not named" until you open "Change the goal" and save once; the field is already filled in.
 
 ## 2.39.0 – 27 Dec 2026
 

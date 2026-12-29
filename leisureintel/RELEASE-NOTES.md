@@ -1,5 +1,33 @@
 # LeisureIntel – release notes
 
+## 3.18.1 – 28 Dec 2026
+
+From "we follow the market, not the other way around" and the choice of 60 / 25 / 15 for skiing.
+
+**New: Content mix (LMG Insight → Content mix), on traveltalk.dk, traveltalk.travel and vacation-talk.com**
+- Counts our articles per country, interest and combination every night, and compares them with demand: half Google searches, half real holiday trips.
+- **The next ten** lists what to write next, with the reason, when to publish and what we already have. Two of the ten are free choices for special interest, news and inspiration.
+- **Skiing** follows 60% Austria, Italy and France, 25% Nordic and 15% the rest on traveltalk.dk, and shows how to share out the next ten new ski pieces so that we reach those shares by adding. Austria has far more than its share, so it gets no new ones for now. The English sites start at 50 / 10 / 40, because British skiers look elsewhere.
+- A subject with enough articles is marked "enough: refresh". It gets no new suggestions, and nothing is deleted or taken out: we balance by adding.
+- **Of the next 50 new** shows how to share out the next 50 articles between the countries, and the same for interests. On traveltalk.dk Germany gets the most.
+- **Last 90 days** shows how much of what we published went to subjects with too few articles.
+- Open any number to see the articles behind it.
+- All shares can be changed under Settings on the page, also for a single country or interest.
+
+**What you do differently**
+- Open LMG Insight → Content mix and press **Count now**, then **Get search numbers** once on each site. It costs about $0.09. After that the numbers are refreshed four times a year, which can be turned off.
+- Use **To Idea bank** or **Not relevant** on a suggestion, and the next one moves up.
+
+**Good to know**
+- It only counts and suggests. It never changes, hides or deletes content.
+- Articles are counted by title and category, so expect an error of a few per country. Searches show interest, not bookings.
+- A search for a ski resort's name is often for a piste map or webcam, so it weighs less in the list.
+- The other sites do not get the page: they are not about destinations.
+- Tested in a local WordPress with the real article lists of traveltalk.dk and .travel. Not tested on the live sites.
+
+**Older content**
+- Everything already published is counted from the first press on Count now. No content or setting is touched.
+
 ## 3.17.0 – 26 Dec 2026
 
 From "he should maintain reading right for Intel to use the tool for sales". Includes everything in 3.15.0 and 3.16.0.
