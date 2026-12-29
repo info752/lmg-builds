@@ -16,7 +16,7 @@ For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worl
 - Nothing changes by itself. The check runs only when you press the button, so it adds nothing to admin load.
 - Found on traveltalk.travel on 29 Dec with the live texts: 7 pages, 9 repeated sections (Tanzania 3, Thailand, Mauritius, New Zealand, Norway, the Spanish Norway page, Smallest countries in Asia).
 - The previous version of each page is under Revisions.
-- Tested with the live texts of traveltalk.travel outside WordPress: a repeated Tanzania section is recognised and left out, a new section is added, the button takes out 3 copies on the Tanzania page and leaves none behind, and a "Good to know" box that is not questions is left alone. Not tested on a WordPress site or on the live sites.
+- Tested on a WordPress 6.9 test site with the live texts of traveltalk.travel: Deepen on an English translation added the new Ruaha section and left out a copy of "Dry and wet seasons by park", and the gap list was gone afterwards. Repeated sections listed the live Tanzania page, its button took out 3 copies (4,018 → 3,436 words, no repeats left), the text before was saved as a revision, and restoring that revision gave the old text back. On the live Smallest countries page (a copy without marker above the box), a new "Know before you go" box left one box. No PHP errors. Not tested on the live sites.
 
 ### Older translations
 - Pages that already repeat a section keep it until someone presses the button in Repeated sections.
