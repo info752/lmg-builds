@@ -9,6 +9,7 @@ From "travel destinations price indicator … hvad koster 7 dage, 2 uger, Mallor
 - A source line older than 30 days, or with no date, is marked "Check again" in the tab.
 - Shortcode `[prisindikator sted="mallorca" niveau="mellem" dage="7"]` prints Traveltalk's own table with "opdateret" = the oldest source date, so the date never claims more than the data.
 - Under the table: "Vil du se de N, der kan levere Mallorca, 7 dage, Mellem?" counting providers tagged with that destination and level, linking to Find din rejse. With N = 0 the 3-proposals box from LMG Faktabokse (`[lmg_rejseforslag]`) is shown instead; without Faktabokse, nothing.
+- The link offers at most 3 providers per level (Gunnar: "3 x 3"). Change the number in the tab; no new build needed.
 - Providers (Find din rejse) get a small "Price indicator (Intel)" box on their edit screen: which levels and which price-indicator destinations they deliver. Nothing else about providers changes, and the public Find din rejse page is not touched.
 - traveltalk.dk starts with Mallorca (May and July 2027), Crete and Gran Canaria (May 2027), measured 29 Dec 2026. Other sites start empty.
 

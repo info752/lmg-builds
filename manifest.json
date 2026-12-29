@@ -197,7 +197,7 @@
    "name": "LeisureIntel",
    "version": "3.21.0",
    "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/leisureintel/leisureintel-3.21.0.zip",
-   "sha256": "e8f418d70b39a5c13f96b9361e9990128b95aa04b3f6f8e666b9850d3605fbca",
+   "sha256": "852c516eec9deb576f15d93a4590b1ad78e3c88670afad2fd90fb6a11e47cd88",
    "notes": "https://github.com/info752/lmg-builds/blob/main/leisureintel/RELEASE-NOTES.md",
    "summary": "3.21.0: new Price indicator tab (what 7/14 days cost per destination at Billig/Mellem/Premium, sources and check dates kept in admin), [prisindikator] shortcode with \"Vil du se de N\" provider link or the 3-proposals box, provider level tags; traveltalk.dk seeded with Mallorca, Crete, Gran Canaria. Includes 3.20.0 (own profiles for worldsporttalk.com and think-smarter.net).",
    "built_from": "leisureintel-3.20.0.zip + includes/class-li-prices.php (new), class-li-admin.php, leisureintel.php, RELEASE-NOTES.md",
