@@ -1,34 +1,29 @@
 # LeisureIntel – release notes
 
-## 3.19.0 – 29 Dec 2026
+## 3.20.0 – 29 Dec 2026
 
-From "What numbers does Intel base its conclusion on … normal procedure where you base decisions on research" (Bornholm, 7/10).
+From "so please add it" (run Intel before every article, also on worldsporttalk.com and think-smarter.net).
 
 **Why**
-- Until now, Analyse and the Opportunity score got only the question and the site's 15 most-clicked pages. No search numbers, no competition data and none of our own searches for the topic. The 7/10 and claims like "stable Danish search volume" or "29% of holiday guests" were the model's own guesses, and the links from its web searches were thrown away.
-- Fit was judged against a fixed line, "luxury experience travel", instead of the audience in the site's own profile.
+- Intel 3.18.1 already runs on worldsporttalk.com and think-smarter.net, but with traveltalk.dk's settings. On worldsporttalk.com (checked 29 Dec in its Intel settings) the site description was "Danmarks ældste uafhængige digitale rejsemedie — luksus og oplevelsesrejser" and the output language Danish.
+- Partner ideas, the competitor analysis, the content audit and the partner search still used travel lenses there: TravelTalk's travel-agency list, "velhavende rejsende", Nordic departure airports, "luksus-intent".
 
-**New: "What this rests on" under every Analyse and Opportunity score**
-- **Our own Google searches** that contain the topic words: impressions, clicks and average position, the top five searches and our pages that show for them (Search Console via Rank Math, last 90 days, with the real dates).
-- **Google's monthly searches** in the site's market for the topic words and those top searches, with the peak month (Google Ads via DataForSEO, Denmark on traveltalk.dk). Kept for 30 days, so the same topic costs nothing the second time.
-- **Web pages read**, with links, when the model checked a fact on the web.
-- **How the score is made**: four parts, each 1–10: demand, our position in Google, competition, fit with our audience. The score is their average.
-- Every statement and every score part is marked **Measured** (from our data, with its number E1, E2 …), **Sign** (thin data), **Judgement** (the model's opinion) or **Web source**.
-- Intel checks the model: a "Measured" without real proof becomes "Judgement", and any number in the text that is in neither the proof nor a linked web page is listed under **Numbers without a source** in orange.
-- Competition is always marked Judgement unless a web page backs it, because Intel fetches no ranking list yet.
-- Fit is judged on the site description and the audience profile (Audience Intelligence) of the site. Both are shown under "Audience used to judge fit", so they can be corrected there.
+**New on worldsporttalk.com and think-smarter.net only**
+- Each site gets its own profile, set once when the new version first opens in admin: English output, its own site description and audience (Audience Intelligence), its own reader types to compare against, and partner types that fit the site (sport: leagues, event organisers, broadcasters, sports travel; think-smarter: grant funders for adult education, foundations, libraries, media-literacy groups).
+- A site's own text is kept. Only empty fields and traveltalk.dk's Danish description are replaced. The old values are kept in the option li_own_profile_before.
+- Partner ideas, competitor analysis, audit, topic partners and partner search use that profile instead of the travel lenses. No airline routes on these sites.
+- "What this rests on" looks up Google's monthly searches in the United States (English). Settings → Search market can switch it to the United Kingdom.
+- Content mix on wine, sport and think-smarter (from PR #177, never released) is included.
+- Editorial standards: worldsporttalk.com is "insight, not results" (was "luxury travel angle on elite sport"); think-smarter.net is "tools to think and reflect better" (was "AI productivity and tools media"). The rule against naming competing AI products is unchanged.
 
-**What you do differently**
-- Nothing. Press Analyse or Score it as before. A new optional field, **Search words**, sets the words Intel looks up (for example "bornholm, gudhjem"). Left empty, Intel takes the names in your question.
+**What you do**
+- Enter the Claude API key under LeisureIntel → Settings on each of the two sites (empty on worldsporttalk.com today). Without it Intel cannot analyse.
+- Read the two descriptions in Settings once and correct them if they are not how you see the site.
 
 **Good to know**
-- Search numbers need the DataForSEO login (the same one Content mix and Pitch facts use). Without it the box says that demand could not be measured, and demand is marked Judgement.
-- A new topic costs one DataForSEO lookup (about $0.075) on top of the usual AI call. It runs only when you press the button, never while a page loads.
-- An analysis now takes 15–30 seconds instead of 10–20.
-- Tested in a local WordPress with made-up Bornholm Search Console rows and made-up Claude and DataForSEO answers (including a made-up "29%" to check the flag). Not tested on the live sites.
-
-**Older content**
-- Not affected. No setting, idea or post is changed.
+- No scheduled job in Intel writes drafts. The weekly analysis fills the Idébank and mails; drafts are only made when someone presses a button.
+- traveltalk.dk, traveltalk.travel, winetalk.dk and vacation-talk.com: nothing changes. Tested: their prompts are byte-identical to 3.19.0.
+- Tested in local WordPress copies named worldsporttalk.com, think-smarter.net and traveltalk.dk, with made-up data and the AI calls answered by a stub. Not run on the live sites.
 
 ## 3.18.1 – 28 Dec 2026
 
