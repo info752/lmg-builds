@@ -1,5 +1,26 @@
 # LeisureIntel – release notes
 
+## 3.21.0 – 29 Dec 2026
+
+From "travel destinations price indicator … hvad koster 7 dage, 2 uger, Mallorca Cheap, Affordable, Premium" and "our own tool, proprietary; when you click the link you see who".
+
+**New: LeisureIntel → Price indicator**
+- One entry per destination: what 7 and 14 days cost for two adults at Billig, Mellem and Premium, per season, as a range in kr. Each level says what it contains (shown to readers), and each source line says what was searched and when it was checked (never shown to readers).
+- A source line older than 30 days, or with no date, is marked "Check again" in the tab.
+- Shortcode `[prisindikator sted="mallorca" niveau="mellem" dage="7"]` prints Traveltalk's own table with "opdateret" = the oldest source date, so the date never claims more than the data.
+- Under the table: "Vil du se de N, der kan levere Mallorca, 7 dage, Mellem?" counting providers tagged with that destination and level, linking to Find din rejse. With N = 0 the 3-proposals box from LMG Faktabokse (`[lmg_rejseforslag]`) is shown instead; without Faktabokse, nothing.
+- Providers (Find din rejse) get a small "Price indicator (Intel)" box on their edit screen: which levels and which price-indicator destinations they deliver. Nothing else about providers changes, and the public Find din rejse page is not touched.
+- traveltalk.dk starts with Mallorca (May and July 2027), Crete and Gran Canaria (May 2027), measured 29 Dec 2026. Other sites start empty.
+
+**What you do**
+- Look at the figures in the tab. Meals are our own estimate and say so in the sources; replace that line when a real source is found.
+- Put the shortcode on the Mallorca price page when it exists. Tag providers only once you have chosen how the count should work.
+
+**Good to know**
+- Find din rejse returns no agencies for "Mallorca" today (checked 29 Dec), although it promises to fall back to the country. Until that is fixed, use `link="…?dest=Spanien"` in the shortcode or leave providers untagged so the 3-proposals box shows.
+- No remote calls, no cron, nothing on other admin screens: one autoloaded option read per request.
+- Tested in a local WordPress 6.9 (SQLite) named like traveltalk.dk: seeding once, empty on other hosts, the tab, saving with a bad range (kept out, warned), stale marking, the shortcode with 0 and 1 tagged providers, an unknown destination (prints nothing). Not run on the live sites.
+
 ## 3.20.0 – 29 Dec 2026
 
 From "so please add it" (run Intel before every article, also on worldsporttalk.com and think-smarter.net).
