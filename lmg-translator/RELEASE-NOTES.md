@@ -2,6 +2,25 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.48.0 – 30 Dec 2026
+
+### New
+- **"Would you like to read about Italy in another language?"** A small indented box in the quote design, after the first paragraph, on traveltalk.dk and on traveltalk.travel. It replaces the one-line "Read in:". On traveltalk.dk English comes first, on traveltalk.travel Danish comes first, and each link is in its own language.
+- **Only where the other version is published.** The box uses the same list as the language button and the hreflang tags. No published version means no box.
+- **Country pages name the place** ("about Italy"); articles say "read this in another language".
+- **Missing translations shows both directions.** New on top: how many Danish articles have no English version, with a list to queue from, and which English articles on traveltalk.travel have no Danish one, with a Link button for when the Danish article already exists.
+
+### What you do differently
+- Generator → Missing translations: press **Check traveltalk.travel now** once after both sites are updated.
+
+### Good to know
+- The box is added as the page is shown. Nothing is saved in the texts, it has no heading, and Google is told not to use it as the text in search results.
+- The line about the language button shows on computers only. On phones the button sits at the end of the menu.
+- Translations under the word limit for noindex are left out, as in the language button.
+- Switch: Settings → Two editions. Off brings back the short "Read in" line.
+- The Generator does not write Danish versions of English articles; those have to be written.
+- Tested on two connected WordPress 6.9 test sites (published pair, draft only, no version, thin translation, linking two articles) and the look on the live Italy pages, computer and phone. Not installed on the live sites.
+
 ## 2.47.0 – 30 Dec 2026
 
 ### New
