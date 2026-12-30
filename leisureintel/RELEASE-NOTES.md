@@ -1,5 +1,30 @@
 # LeisureIntel – release notes
 
+## 3.20.0 – 29 Dec 2026
+
+From "so please add it" (run Intel before every article, also on worldsporttalk.com and think-smarter.net).
+
+**Why**
+- Intel 3.18.1 already runs on worldsporttalk.com and think-smarter.net, but with traveltalk.dk's settings. On worldsporttalk.com (checked 29 Dec in its Intel settings) the site description was "Danmarks ældste uafhængige digitale rejsemedie — luksus og oplevelsesrejser" and the output language Danish.
+- Partner ideas, the competitor analysis, the content audit and the partner search still used travel lenses there: TravelTalk's travel-agency list, "velhavende rejsende", Nordic departure airports, "luksus-intent".
+
+**New on worldsporttalk.com and think-smarter.net only**
+- Each site gets its own profile, set once when the new version first opens in admin: English output, its own site description and audience (Audience Intelligence), its own reader types to compare against, and partner types that fit the site (sport: leagues, event organisers, broadcasters, sports travel; think-smarter: grant funders for adult education, foundations, libraries, media-literacy groups).
+- A site's own text is kept. Only empty fields and traveltalk.dk's Danish description are replaced. The old values are kept in the option li_own_profile_before.
+- Partner ideas, competitor analysis, audit, topic partners and partner search use that profile instead of the travel lenses. No airline routes on these sites.
+- "What this rests on" looks up Google's monthly searches in the United States (English). Settings → Search market can switch it to the United Kingdom.
+- Content mix on wine, sport and think-smarter (from PR #177, never released) is included.
+- Editorial standards: worldsporttalk.com is "insight, not results" (was "luxury travel angle on elite sport"); think-smarter.net is "tools to think and reflect better" (was "AI productivity and tools media"). The rule against naming competing AI products is unchanged.
+
+**What you do**
+- Enter the Claude API key under LeisureIntel → Settings on each of the two sites (empty on worldsporttalk.com today). Without it Intel cannot analyse.
+- Read the two descriptions in Settings once and correct them if they are not how you see the site.
+
+**Good to know**
+- No scheduled job in Intel writes drafts. The weekly analysis fills the Idébank and mails; drafts are only made when someone presses a button.
+- traveltalk.dk, traveltalk.travel, winetalk.dk and vacation-talk.com: nothing changes. Tested: their prompts are byte-identical to 3.19.0.
+- Tested in local WordPress copies named worldsporttalk.com, think-smarter.net and traveltalk.dk, with made-up data and the AI calls answered by a stub. Not run on the live sites.
+
 ## 3.18.1 – 28 Dec 2026
 
 From "we follow the market, not the other way around" and the choice of 60 / 25 / 15 for skiing.

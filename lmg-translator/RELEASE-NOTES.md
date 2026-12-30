@@ -2,12 +2,33 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
-## 2.42.0 – 29 Dec 2026
+## 2.44.0 – 30 Dec 2026
 
 ### Fixed
 - **/se/, /no/ and /fi/ on traveltalk.dk are as wide as the Danish front page on a computer.** They were held at article width, so the boxes and news were small. The text below ("Resa från Sverige" and so on) keeps its reading width.
 - **Aianna's band is left out of those pages while the Danish front page leaves it out.** It comes back on all of them together.
 - "Read more" on the Portuguese front page of traveltalk.travel is in Portuguese.
+
+## 2.42.0 – 29 Dec 2026
+
+### New
+- **Links in English pages no longer disappear.** When an English page on traveltalk.travel links to a Danish article that has no English version, the link used to be removed and only its words stayed (Seven Wonders lost 20 of its 23 links). Now the link goes to the English guide for the country or region the article belongs to, for example Machu Picchu → the Peru guide, the Colosseum → the Italy guide. Only when there is no such guide do the words stay without a link.
+- **Generator → Missing in English** (on traveltalk.dk). Lists the Danish articles that English pages link to but that have no English version, most-wanted first, with the English pages that link to them and where the link goes now. Tick the ones you want and press **Queue the ticked ones for English**. Translating them closes the clusters and the internal links.
+- **Danish Wikipedia links become English Wikipedia links** on English pages, found by the link's translated words (Sapa Inca, Pachacuti, UNESCO World Heritage List).
+- **A page never links to itself.** On Seven Wonders, "The Colosseum in Rome" linked back to the same page; now its words stay without a link.
+
+### What you do differently
+- Now and then: open Generator → Missing in English on traveltalk.dk, press **Check traveltalk.travel now**, and queue the top of the list.
+
+### Good to know
+- Nothing is written into any text. The links are chosen as the page is shown, so a page saved in the cache shows them when the cache renews.
+- When an article gets its English version later, its links go straight to it instead of the guide.
+- The list reads traveltalk.travel only when you press the button, so it adds nothing to admin load.
+- Addresses that no longer have a published article on traveltalk.dk are shown as "dead link?" and cannot be queued.
+- Tested on two WordPress test sites (one as traveltalk.dk, one as traveltalk.travel) with the live Seven Wonders text: before, only the China link survived; after, 14 links go to a country guide and 4 to English Wikipedia (Greece, Egypt and Jordan had no guide on the test site); Missing in English listed 9 articles and queued the 2 that exist. Not tested on the live sites.
+
+### Older translations
+- Automatic: all existing English pages get the new links as soon as traveltalk.travel runs 2.42.0. Nothing is re-translated.
 
 ## 2.41.1 – 28 Dec 2026
 
