@@ -2,6 +2,17 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.47.0 – 30 Dec 2026
+
+### New
+- **The editor says what readers see under "Flere artikler om …" and "More articles about …".** The classic editor cannot draw the article list, so the heading looked empty there although the page shows articles (Qatar, Laos). Now a blue note under the heading names the articles readers see, or says that there are none yet and that readers do not see the heading.
+
+### Good to know
+- The note is not part of the text: it cannot be saved, copied or translated.
+- It is looked up after the edit screen has opened, once, and only in texts with such a heading.
+- Includes 2.46.0, which leaves out the heading on the page when it has no articles.
+- Tested in the classic editor on a WordPress 6.9 test site: a page with articles, one without, and a draft; the text saved without the note and with its article list intact. Not tested on the live sites.
+
 ## 2.46.0 – 30 Dec 2026
 
 ### Fixed
