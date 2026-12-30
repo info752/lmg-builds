@@ -2,6 +2,23 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.43.0 – 29 Dec 2026
+
+### New
+- **Missing in English is now Missing translations and covers every language on traveltalk.travel.** German, French, Spanish, Italian and Portuguese pages lose links the same way English pages did. The list now shows, for each Danish article, which languages miss it, how many pages in each language link to it, and where those links go now (the English article, the guide in that language, the English guide, or no link). Pick a language at the top to see only its gaps, tick the articles and choose the language to queue them in.
+
+### What you do differently
+- In Generator → Missing translations, pick the language next to **Queue** (English is preselected, or the language you are viewing).
+
+### Good to know
+- Nothing changes in how links are shown: since 2.42.0 a German page links to the German article, else the English one, else the German guide, else the English guide, and Wikipedia links go to the page's own language.
+- Swedish, Norwegian and Finnish pages on traveltalk.travel are left out: they forward to traveltalk.dk.
+- Press **Check traveltalk.travel now** once after updating; a list checked with 2.42.0 is shown as English only.
+- Tested on two WordPress test sites with an English and a German Seven Wonders page: 12 missing articles found (9 in both languages, 3 only in German), the German page links to the German Peru guide and the English guides, and 2 articles queued in German. No PHP errors. Not tested on the live sites.
+
+### Older translations
+- Automatic.
+
 ## 2.42.0 – 29 Dec 2026
 
 ### New
