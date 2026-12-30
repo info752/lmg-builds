@@ -2,6 +2,23 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.49.0 – 30 Dec 2026
+
+### Changed
+- **H2 is only for the main parts of an article.** These were H2 and are now one or two levels lower: the boxes "… on the map", "… at a glance", "Who takes you to …" and the older info boxes; "Læs også", "Flere artikler om …", "More about …" and the like when only links follow; and the title of every article in an article list. The questions box stays H2.
+- **A short new section goes in as H3.** When Deepen adds a section under 100 words below an H2 it belongs to, it becomes a sub-heading of that part. Longer sections and the practical part stay H2.
+
+### What you do differently
+- Nothing. In the editor the headings still look as before, because the saved text is not changed.
+
+### Good to know
+- Done as the page is shown, on old and new pages. Words, order and the look stay as they are.
+- Front pages are left alone. So are sites with a theme whose look is not known here.
+- Sub-headings written as H2 inside the article text are not touched.
+- Switch off in code: the filter lmgt_heading_levels.
+- Contains 2.48.0 (the "another language?" box).
+- Checked on 3,110 texts from five sites: 478 change, all words the same. Ten live pages compared before and after, computer and phone: seven identical, two move 2-3 pixels; on the tenth, the small row labels in "Who takes you to …" get the box's own smaller style. Edit, add sections and view walked through on a WordPress test site. Not installed on the live sites, and winetalk.dk was not checked.
+
 ## 2.48.0 – 30 Dec 2026
 
 ### New
