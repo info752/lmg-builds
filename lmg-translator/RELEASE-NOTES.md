@@ -2,12 +2,51 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
-## 2.44.0 – 30 Dec 2026
+## 2.45.0 – 30 Dec 2026
 
 ### Fixed
 - **/se/, /no/ and /fi/ on traveltalk.dk are as wide as the Danish front page on a computer.** They were held at article width, so the boxes and news were small. The text below ("Resa från Sverige" and so on) keeps its reading width.
 - **Aianna's band is left out of those pages while the Danish front page leaves it out.** It comes back on all of them together.
 - "Read more" on the Portuguese front page of traveltalk.travel is in Portuguese.
+
+### Good to know
+- Includes 2.43.0 (Missing translations covers every language) and 2.43.1 (no repeated sections), which were not released on their own. 2.44.0 was not released.
+
+## 2.43.1 – 29 Dec 2026
+
+### New
+- **Deepen no longer adds the same sections twice.** On a translation (traveltalk.travel), the list of missing topics stayed after the new sections were added, so every later **Do all** or **Prepare all** wrote and added the same sections again. That is why Safari parks in Tanzania has "Kinds of safari compared" and "Dry and wet seasons by park" twice and the operator advice three times. Now the list is used up once the sections are in, on translations too, and a new section is left out when the page already says the same thing.
+- **One "Know before you go" box per page.** A translated questions box that had lost its marker was not recognised, so a second box came under it (Smallest countries in Asia). Now the new box replaces it.
+- **Generator → Repeated sections.** Press **Check all pages now** to list every page where a section largely repeats an earlier one, with how much is the same. Each page has a button that takes the later copies out; the first copy stays. Sections inside a layout block or a Generator box are only listed, to take out by hand.
+- **The button keeps its own copy of the page.** Before it takes anything out, the page's text is saved in the page itself, and nothing is taken out if that copy cannot be saved. **Put the old text back** on the same screen undoes it exactly, also on sites where WordPress keeps no revisions (traveltalk.dk). If the page was edited after the button, it asks first. Regret in the page's Structure row works too.
+
+### What you do differently
+- On traveltalk.travel: open Generator → Repeated sections, read each listed page and press its button. Start with Safari parks in Tanzania.
+
+### Good to know
+- Nothing changes by itself. The check runs only when you press the button, so it adds nothing to admin load.
+- Found on traveltalk.travel on 29 Dec with the live texts: 7 pages, 9 repeated sections (Tanzania 3, Thailand, Mauritius, New Zealand, Norway, the Spanish Norway page, Smallest countries in Asia).
+- Tested on a WordPress 6.9 test site with the live texts of traveltalk.travel: Deepen on an English translation added the new Ruaha section and left out a copy of "Dry and wet seasons by park", and the gap list was gone afterwards. Repeated sections listed the live Tanzania page, its button took out 3 copies (4,018 → 3,436 words, no repeats left), the text before was saved as a revision, and restoring that revision gave the old text back. With revisions switched off: no revision was made, the page's own copy matched the old text, Put the old text back restored it exactly, a page edited after the button was left alone until confirmed, and when the copy could not be saved nothing was taken out. On the live Smallest countries page (a copy without marker above the box), a new "Know before you go" box left one box. No PHP errors. Not tested on the live sites.
+
+### Older translations
+- Pages that already repeat a section keep it until someone presses the button in Repeated sections.
+
+## 2.43.0 – 29 Dec 2026
+
+### New
+- **Missing in English is now Missing translations and covers every language on traveltalk.travel.** German, French, Spanish, Italian and Portuguese pages lose links the same way English pages did. The list now shows, for each Danish article, which languages miss it, how many pages in each language link to it, and where those links go now (the English article, the guide in that language, the English guide, or no link). Pick a language at the top to see only its gaps, tick the articles and choose the language to queue them in.
+
+### What you do differently
+- In Generator → Missing translations, pick the language next to **Queue** (English is preselected, or the language you are viewing).
+
+### Good to know
+- Nothing changes in how links are shown: since 2.42.0 a German page links to the German article, else the English one, else the German guide, else the English guide, and Wikipedia links go to the page's own language.
+- Swedish, Norwegian and Finnish pages on traveltalk.travel are left out: they forward to traveltalk.dk.
+- Press **Check traveltalk.travel now** once after updating; a list checked with 2.42.0 is shown as English only.
+- Tested on two WordPress test sites with an English and a German Seven Wonders page: 12 missing articles found (9 in both languages, 3 only in German), the German page links to the German Peru guide and the English guides, and 2 articles queued in German. No PHP errors. Not tested on the live sites.
+
+### Older translations
+- Automatic.
 
 ## 2.42.0 – 29 Dec 2026
 
