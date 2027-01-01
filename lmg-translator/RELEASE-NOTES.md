@@ -2,6 +2,23 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.50.1 – 1 Jan 2027
+
+### Fixed
+- **Each site writes in its own voice.** Every step that writes or corrects text was told "we write to make people want to go, and we work with the tourist offices", also on think-smarter.net, winetalk.dk and worldsporttalk.com. Now think-smarter shows evidence, doubt and who has an interest in a claim; winetalk makes people want to taste; worldsporttalk goes deeper for fans. The traveltalk sites and vacation-talk.com are unchanged.
+- **Tone check, content gaps and Brush up** use the site's own test and examples, not travel advice.
+- **Author bio proposal.** On wine, sport and ideas sites it no longer says the author writes travel guides.
+- **Links on think-smarter.net:** external sources are research, universities and public bodies, not tourist boards.
+- **Maps** on wine, sport and ideas pages no longer link to the travel sites.
+
+### What you do differently
+- think-smarter.net, winetalk.dk, worldsporttalk.com: look at the author bio once (Users → Profile → Biographical info). If an earlier proposal was accepted, it may still mention travel guides.
+
+### Good to know
+- Tone rules you have edited yourself are kept; only the old travel opening is replaced.
+- Texts already written are not changed.
+- Tested on a WordPress 6.9 test site, reading the instructions sent for each site. Not tested with real answers from Claude.
+
 ## 2.50.0 – 1 Jan 2027
 
 From Gunnar: links out get more suggestions than links in, although links in matter most.
