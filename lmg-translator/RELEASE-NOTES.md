@@ -17,7 +17,8 @@ From Gunnar: links out get more suggestions than links in, although links in mat
 
 - **think-smarter.net and the other English sites no longer ask "English version: make one?".** The box belonged to traveltalk.dk. On an English site it promised a draft on traveltalk.travel and said "It is in the queue", but nothing was made or sent. It now shows only where English is a translation. Language versions says that the versions are made on the site itself.
 
-- **No repeated tasks under the steps.** The panels below the steps repeated what the steps already do: length and Find content gaps (Deepen), Propose the structure (Structure), the picture count (Pictures), and keyword, meta and Set SEO again on translations (SEO). They are gone below; the steps are unchanged. What exists only below stays: languages, pillar and the Read more block, and warnings about broken boxes.
+- **No repeated tasks under the steps.** The panels below the steps repeated what the steps already do: length and Find content gaps (Deepen), Propose the structure (Structure), the picture count (Pictures), and keyword, meta and Set SEO again on translations (SEO). They are gone below; the steps are unchanged. The words per section are now a fold in the Pictures step.
+- **One closed panel for the rest: "Settings for this post".** Pillar and Read more block, When this text changes, and More about sit together at the bottom. Nothing is lost, and Update saves them as before.
 
 ### What you do differently
 - On posts where links in found few pages: press Propose links to this page again (or Need more? (in)).
