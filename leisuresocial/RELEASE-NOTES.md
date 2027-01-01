@@ -2,6 +2,35 @@
 
 For editors. Newest first.
 
+## 3.0.0 – 1 Jan 2027
+
+From Gunnar: every new piece has a social section ready to click and post, with an angle that has an edge and can be defended. A short recap and a picture does not cut it.
+
+### New
+- **Three angles per article.** You should know this, This does not add up, What it means for you, or The number. Each shows the sentence in the article that backs it. An angle is thrown away when that sentence or a number is not in the article, or when a forecast is stated as fact ("will" instead of "could").
+- **Ready by itself.** About two minutes after an article is published, its section is written and waits in the Post queue. You can also write it before publishing. The list of posts has a **Social** column: Ready or Shared.
+- **Each site in its own voice.** think-smarter.net, traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and vacation-talk.com have a profile each. Only that site's profile is used, and a text that names a sister site is thrown away.
+- **Instagram posts directly:** a picture card with the hook, or a reel when a video is added.
+- **LinkedIn:** the text is copied and LinkedIn opens with the link. You paste and post.
+- **Script for a short** of about 15 seconds.
+- **What works:** visits per type of angle from Facebook, X and LinkedIn.
+
+### What you do differently
+- Open a post → Share to Social: pick the angle, then **Approve** or **Post now**.
+- Settings: add the Instagram account ID and token on the sites that have a professional Instagram account. Check that Facebook and X are connected on each site.
+
+### Good to know
+- **Nothing is posted without Approve.** Approve all skips posts without an angle.
+- **Cost:** one or two Claude calls per article, a few cents; at most 10 articles a day by itself. X charged $0.20 for a post with a link in December 2026. Switch off: Settings → New articles.
+- A channel that fails is tried again alone; nothing goes out twice.
+- Instagram captions have no clickable links, so its visits are not counted.
+- The plugin writes the script for a short but does not make the video.
+- Meta's API version is now v26.0 (was v21.0).
+- Tested on a WordPress 6.9 test site under all six addresses with simulated answers from Claude, Facebook, X and Instagram. Not tested with real accounts.
+
+### Older content
+- Post queue → Suggest posts writes angles for older articles, one or two Claude calls each.
+
 ## 2.1.1 – 1 Jan 2027
 
 ### Fixed
