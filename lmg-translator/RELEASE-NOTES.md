@@ -2,6 +2,53 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.50.0 – 1 Jan 2027
+
+From Gunnar: links out get more suggestions than links in, although links in matter most.
+
+### New
+- **Propose links to this page finds more pages.** Links out looked at 40 pages and had a second way when Claude's words did not fit the text. Links in looked at 10 and gave up. Now Claude reads the best 10 as before, and Generator itself searches up to 40 related pages, and the rest of the site, for pages that already name this text's subject. It fills up to 6.
+- **One word is enough when it is the text's own name.** "Bohol" can link to the Bohol guide. Before, every single word was refused.
+- **"What is Singularity?" is found as "singularity".** Other pages rarely write the whole question.
+
+### Fixed
+- A short paragraph that named the subject was thrown away, and Claude got the page's opening instead. Now that paragraph comes first.
+- If Claude does not answer, the pages found without it are still shown.
+
+- **think-smarter.net and the other English sites no longer ask "English version: make one?".** The box belonged to traveltalk.dk. On an English site it promised a draft on traveltalk.travel and said "It is in the queue", but nothing was made or sent. It now shows only where English is a translation. Language versions says that the versions are made on the site itself.
+
+- **No repeated tasks under the steps.** The panels below the steps repeated what the steps already do: length and Find content gaps (Deepen), Propose the structure (Structure), the picture count (Pictures), and keyword, meta and Set SEO again on translations (SEO). They are gone below; the steps are unchanged. The words per section are now a fold in the Pictures step.
+- **One closed panel for the rest: "Settings for this post".** Pillar and Read more block, When this text changes, and More about sit together at the bottom. Nothing is lost, and Update saves them as before.
+
+### What you do differently
+- On posts where links in found few pages: press Propose links to this page again (or Need more? (in)).
+- A page that names the subject but is about something else comes unticked. Read its sentence before you tick it.
+
+### Good to know
+- No extra calls to Claude: still one per click, and the new search is free.
+- A name that is another page's main keyword is not used, so links do not go to the wrong page.
+- Nothing changes on other pages until Use these. Their old versions are under Revisions, and Regret takes the links out.
+- Includes 2.49.1 (extra keywords, title), which was not released by itself.
+- Tested on a WordPress 6.9 test site with made-up pages and made-up answers from Claude. Same site, same article: 0 links in with 2.49.0, 3 with this version. Not tested on the live sites or with real answers from Claude.
+
+## 2.49.1 – 1 Jan 2027
+
+### Fixed
+- **Suggest extra keywords no longer says "No extra keywords found" when there were some.** It asked only for places, people, events, teams and wines, so a text about an idea ("What is Singularity?") had little to offer. And keywords Claude found that were not word for word in the text were thrown away unseen. Now it asks for ideas, terms and questions too, and shows both kinds.
+- **Put the keyword in leaves a title alone when it already has the keyword.** The Rank Math SEO title was shown with the same text under Now and New. Now only the one that lacks the keyword is proposed.
+
+### New
+- Under SEO: **The text covers these, but not in these words.** Use one in the text and press Update, and it moves to the keywords you could add.
+- When nothing is suggested, the message says why: nothing fits, all that fit are already in Rank Math, or the answer could not be used.
+
+### What you do differently
+- Posts that said "No extra keywords found" before: click Suggest extra keywords once more.
+
+### Good to know
+- One call to Claude per click, as before. Where DataForSEO is connected, a click that used to end with nothing now also looks up search numbers (about $0.12, then kept 30 days).
+- Generator still never writes these suggestions into Rank Math. Bring the score up still only adds words that stand in the text.
+- Tested with made-up answers from Claude. Not tested on the live sites.
+
 ## 2.49.0 – 30 Dec 2026
 
 ### Changed

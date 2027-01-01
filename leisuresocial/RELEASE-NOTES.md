@@ -2,6 +2,19 @@
 
 For editors. Newest first.
 
+## 2.1.1 – 1 Jan 2027
+
+### Fixed
+- **Each site has its own default hashtags.** think-smarter.net suggested "#travel #traveltalk" under Share to Social. Now: #ThinkSmarter there, #vin #winetalk on winetalk.dk, #sport #worldsporttalk, and #travel #vacationtalk. The traveltalk sites are unchanged.
+- Posts that were saved with only the old traveltalk tags on another site show that site's own tags. Hashtags you wrote yourself are kept.
+
+### What you do differently
+- Nothing. Other defaults: LeisureSocial → Settings → Default hashtags.
+
+### Good to know
+- Posts already shared are not changed.
+- Tested on a WordPress 6.9 test site, not on the live sites.
+
 ## 2.1.0 – 17 Dec 2026
 
 ### New
