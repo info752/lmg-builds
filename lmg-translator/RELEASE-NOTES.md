@@ -2,6 +2,20 @@
 
 For editors and reviewers on traveltalk.dk, traveltalk.travel, winetalk.dk, worldsporttalk.com and think-smarter.net. Newest first. Technical details: README.md.
 
+## 2.50.2 – 1 Jan 2027
+
+From Gunnar: marked sentences were visible in the published article "What is Singularity?" on think-smarter.net.
+
+### Fixed
+- **No more coloured markings in published articles.** Rank Math's "Fix with AI" marks the words it changed. The marking stayed in the text when the article was published. Now readers never see it, also in articles published earlier, and it is taken out of the text the next time the article is saved.
+
+- **"Read more" is said once.** The box at the end of an article had the heading "Read more" and right under it "Read more about Artificial Intelligence". Now that link is the heading. The same in Danish: "Læs mere om …". All links are still there.
+
+### Good to know
+- Only the marking goes. No word is changed or removed, and markings you make yourself stay.
+- In a draft you still see what Rank Math changed. Read those sentences before you publish: the tool often repeats the keyword as a whole question.
+- Found in two articles on 1 January 2027: "What is Singularity?" on think-smarter.net and "De sikreste flyselskaber i verden" on traveltalk.dk.
+
 ## 2.50.1 – 1 Jan 2027
 
 ### Fixed

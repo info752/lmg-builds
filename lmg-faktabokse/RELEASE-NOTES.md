@@ -1,5 +1,16 @@
 # LMG Faktabokse – release notes
 
+## 1.5.4 – 1 January 2027
+
+### Fixed
+
+- **think-smarter.net: one list of articles, not two.** "Want to know more?" came right under "Read more" from LMG Generator and repeated the same articles. It is now left out when "Read more" already lists articles. If "Read more" is switched off, or has no articles to show, "Want to know more?" is shown as before.
+
+### Good to know
+
+- Posts linked to a topic page or country page keep their box, because it points to something else.
+- Only the display changes. Nothing is deleted.
+
 ## 1.5.3 – 1 January 2027
 
 ### Fixed
