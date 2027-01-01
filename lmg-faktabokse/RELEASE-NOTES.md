@@ -1,5 +1,33 @@
 # LMG Faktabokse – release notes
 
+## 1.5.3 – 1 January 2027
+
+### Fixed
+
+- **think-smarter.net no longer counts as a travel site.** Any site the plugin did not know was treated as travel. So think-smarter.net had "Country page", "Country category" and "Practical travel" under every post, and the travel services, providers and trip-proposal parts were loaded too. They are off there now, and the panel speaks of topics: "Topic page", "Topic category".
+- **Labels in the site's language.** On English sites the panel says "Want to know more about …?" instead of "Vil du vide mere om …?".
+
+### New
+
+- **think-smarter.net: "Want to know more?" with the site's own articles.** Readers see up to three related articles under each post: the pillar from LMG Generator first, then articles on the same subject, then the newest in the same category. Articles the text already links to are left out. The Faktabokse panel lists which ones are shown.
+- Choose a category under "Topic page" on a page, and posts in that category link to that page instead.
+
+### What you do differently
+
+- To leave the box out on one post, tick **Hide** in the Faktabokse panel. For all posts: Settings → LMG Faktabokse → Settings → Posts.
+
+### Good to know
+
+- The choice is free (no Claude) and is kept for 12 hours or until the post is updated.
+- Clickable images work as before, and their settings (Image links) now show on wine, sport and think-smarter too.
+- Nothing is deleted.
+- traveltalk.dk, traveltalk.travel and vacation-talk.com stay travel sites.
+- Tested on a WordPress 6.9 test site. Not tested on the live sites.
+
+### Older content
+
+- Applies to all posts from installation on.
+
 ## 1.5.2 – 18 December 2026
 
 ### New
