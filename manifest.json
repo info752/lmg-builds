@@ -875,6 +875,7 @@
    "sha256": "337d51cec687872f86689bc7d2ec1532088d9d0ca559b436110b220c9930f916",
    "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-source-notes/RELEASE-NOTES.md",
    "summary": "1.0.0: a private \"Sources & notes\" box below the text of posts and pages. Only editors see it, it is never published; earlier versions are kept in the revisions; the search in Posts also finds words in the notes.",
+   "site_only": "Asked for by Gunnar on think-smarter.net only (2 Jan 2027).",
    "sites": [
     "think-smarter.net"
    ]
