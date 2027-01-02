@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "note": "Entries with zip + sha256 are offered as updates; entries without are watched only (shown in Tools → LMG Updates, never offered). 'name:' entries are found on each site by plugin name.",
  "plugins": {
   "lmg-translator/lmg-translator.php": {
@@ -865,6 +865,17 @@
     "traveltalk.travel",
     "winetalk.dk",
     "worldsporttalk.com",
+    "think-smarter.net"
+   ]
+  },
+  "lmg-source-notes/lmg-source-notes.php": {
+   "name": "LMG Source Notes",
+   "version": "1.0.0",
+   "zip": "https://raw.githubusercontent.com/info752/lmg-builds/main/lmg-source-notes/lmg-source-notes-1.0.0.zip",
+   "sha256": "337d51cec687872f86689bc7d2ec1532088d9d0ca559b436110b220c9930f916",
+   "notes": "https://github.com/info752/lmg-builds/blob/main/lmg-source-notes/RELEASE-NOTES.md",
+   "summary": "1.0.0: a private \"Sources & notes\" box below the text of posts and pages. Only editors see it, it is never published; earlier versions are kept in the revisions; the search in Posts also finds words in the notes.",
+   "sites": [
     "think-smarter.net"
    ]
   },
